@@ -151,3 +151,14 @@ label input,label select,label textarea { text-transform:none; letter-spacing:no
 .talent-grid .has-prerequisite:before{height:19px;top:-20px}.talent-grid .talent-node:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 @media(max-width:700px){.talent-grid{gap:16px 6px}.talent-grid .talent-node{padding:9px 5px;min-height:96px}.talent-grid .talent-node p{display:none}.talent-grid h3{font-size:.875rem;line-height:1.25;overflow-wrap:anywhere;margin:9px 0 0}.talent-grid .eyebrow{font-size:.875rem;letter-spacing:0}.talent-grid .talent-status{font-size:.7rem}.talent-grid .has-prerequisite:before{height:17px;top:-18px}}
 @media(max-width:400px){.talent-grid h3{font-size:.75rem;letter-spacing:0;overflow-wrap:normal;word-break:normal}}
+
+/* Touch highlights must not use Safari's default blue; keyboard focus stays visible. */
+*{-webkit-tap-highlight-color:transparent}
+:focus:not(:focus-visible){outline:none}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+main:focus,dialog:focus{outline:none}
+.favour-card{display:block;text-align:left;min-width:0;padding:0;margin:0}
+.favour-card .tag{display:inline-block;margin:0 0 16px}
+.favour-card h3{display:block;margin:0 0 14px;line-height:1.4}
+.favour-card p{display:block;margin:0 0 16px;line-height:1.6;max-width:65ch}
+.favour-card p:last-child{margin-bottom:0;padding-top:16px;border-top:1px solid var(--line)}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "ling-3.2.0",
+  "release": "ling-3.2.1",
   "character": {
     "id": "ling",
     "name": "Ling",
@@ -328,10 +328,10 @@
     "rads": 0,
     "criticalInjuries": "",
     "caps": 1019,
-    "xp": 10,
+    "xp": 0,
     "totalXp": 130,
     "earnedXp": 20,
-    "spentXp": 120,
+    "spentXp": 130,
     "destinyRemaining": 1,
     "destinyMaximum": 1,
     "obligation": 10,
@@ -343,7 +343,7 @@
         "name": "Quick Draw",
         "rank": 1,
         "cost": 5,
-        "notes": "Once per round on his turn, ready or holster one accessible weapon as an incidental. A second pistol still takes a maneuver."
+        "notes": "Draw or holster one accessible weapon or item as an incidental on your turn. Improved Quick Draw permits two activations per round."
       },
       {
         "id": "B1",
@@ -365,13 +365,21 @@
         "rank": 1,
         "cost": 5,
         "notes": "When making a Cool or Vigilance initiative check, suffer strain up to your total ranks in Rapid Reaction and add an equal number of Successes. Out-of-turn incidental. At rank 1: up to 1 strain for 1 Success."
+      },
+      {
+        "name": "Improved Quick Draw",
+        "rank": 1,
+        "notes": "Activate Quick Draw twice per round instead of once. Both accessible pistols can be drawn as incidentals on your turn.",
+        "id": "D2",
+        "cost": 10
       }
     ],
     "acquiredTalentNodes": [
       "B1",
       "D1",
       "A1",
-      "C1"
+      "C1",
+      "D2"
     ],
     "weapons": [
       {
@@ -536,7 +544,7 @@
       "checkpoint": "Rivas delivered alive and the 1,000-cap bounty paid. The 800-cap pouch was exchanged for one future Bishop TJ favour; the claim is settled. Back downstairs with a purchased beer.",
       "startingXp": 110,
       "earnedXp": 20,
-      "spentXp": 120
+      "spentXp": 130
     },
     "xpLedger": [
       {
@@ -708,6 +716,18 @@
             "node": "C1",
             "name": "Rapid Reaction",
             "cost": 5
+          }
+        ],
+        "cost": 10
+      },
+      {
+        "id": "P143-improved-quick-draw",
+        "label": "Improved Quick Draw purchase",
+        "purchases": [
+          {
+            "node": "D2",
+            "name": "Improved Quick Draw",
+            "cost": 10
           }
         ],
         "cost": 10
