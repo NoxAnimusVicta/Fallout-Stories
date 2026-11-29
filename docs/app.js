@@ -1,13 +1,14 @@
-import {watchUpdates} from './updates.js?v=3.7.1';
-import {SPECIAL,specialScore,specialName,specialDescriptor} from './special.js?v=3.7.1';
-import {talentColumns} from './class-reference.js?v=3.7.1';
-import {SKILLS,radPenalty,effectiveStrain,suitFor,suitActive,attribute,skillPool,skillCharacteristic,validateCharacter} from './rules.js?v=3.7.1';
+import {socialRecords} from './social.js?v=3.7.2';
+import {watchUpdates} from './updates.js?v=3.7.2';
+import {SPECIAL,specialScore,specialName,specialDescriptor} from './special.js?v=3.7.2';
+import {talentColumns} from './class-reference.js?v=3.7.2';
+import {SKILLS,radPenalty,effectiveStrain,suitFor,suitActive,attribute,skillPool,skillCharacteristic,validateCharacter} from './rules.js?v=3.7.2';
 const $=s=>document.querySelector(s),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NAV=[['character','Character'],['talents','Talents'],['inventory','Inventory'],['social','Social'],['assets','Assets'],['journal','Journal']];
 let tab=location.hash.slice(1)||'character';
 let publishedRecord;
 try {
- const response=await fetch('./character.json?v=3.7.1',{cache:'no-cache'});
+ const response=await fetch('./character.json?v=3.7.2',{cache:'no-cache'});
  if(!response.ok)throw Error('Record unavailable');
  publishedRecord=await response.json();validateCharacter(publishedRecord.character);
 } catch(error) {
@@ -28,11 +29,7 @@ function healthDetails(){return `<section class="panel wide-section"><h2>Injurie
 function talentsView(){const bought=new Set(c.acquiredTalentNodes);return `${title(c.career,c.specialization+' Talents')}<p class="small muted">Tap a talent for its full rules.</p><div class="talent-scroll" aria-label="Talent grid"><div class="talent-grid">${Array.from({length:5},(_,row)=>talentColumns.map((col,i)=>{const owned=bought.has('ABCD'[i]+(row+1));return `<button type="button" data-action="talent-detail" data-column="${i}" data-row="${row}" class="talent-node ${owned?'acquired':''} ${row?'has-prerequisite':''}"><span class="eyebrow">${(row+1)*5} XP<span class="talent-status">${owned?'Acquired':'Unowned'}</span></span><h3>${esc(col[row].name)}</h3></button>`;}).join('')).join('')}</div></div>`;}
 function inventoryView(){return title('Carried Possessions','Inventory',`<span class="tag amber">${c.caps} CAPS</span>`)+c.weapons.map(w=>`<section class="panel wide-section"><h2>${esc(w.name)}</h2>${dice(skillPool(c,w.skill))}<div class="weapon-data"><span>Damage<b>${w.damage}</b></span><span>Critical<b>${w.crit}</b></span><span>Range<b>${esc(w.range)}</b></span></div>${w.qualities&&w.qualities!=='None'?`<p>${esc(w.qualities)}</p>`:''}<p class="small muted">${esc(w.location)} · ${esc(w.condition)}</p>${w.ammo?`<div class="ammo-line"><strong>${esc(w.supply+(w.loadedOnly?' · Loaded only':!w.ready&&w.supply!=='Empty'?' · Reload needed':''))}</strong><span>${esc(w.ammo)}</span></div>`:''}</section>`).join('')+['On you','Stored'].map(group=>{const items=c.inventory.filter(i=>group==='Stored'?i.location.includes('room'):!i.location.includes('room'));return items.length?`<section class="panel wide-section"><h2>${group==='Stored'?'Stored at The Last Resort':'Clothing & Equipment'}</h2>${items.map(i=>`<article class="record-row"><div><h3>${esc(i.name)}</h3>${i.notes?`<p>${esc(i.notes)}</p>`:''}</div><strong>${i.cigarettesRemaining!==undefined?i.cigarettesRemaining+' left':'×'+i.quantity}</strong></article>`).join('')}</section>`:'';}).join('');}
 function journalView(){return `${title('Campaign Log','Journal')}<section class="panel"><h2>${esc(c.storyDate)}</h2><p>${esc(c.location)}</p></section>${[...c.journal].reverse().map(j=>`<article class="journal-entry"><span class="eyebrow">${esc(j.date)}</span><h2>${esc(j.title)}</h2><p>${esc(j.body)}</p></article>`).join('')}`;}
-function socialView(){return title('People & Connections','Social')+`<section class="panel"><h2>Contacts</h2>${[
- ['Vern','The Last Resort','Owner and job broker. Arranges the Bishop favour.'],
- ['Marta','La Mesa cockfights','Helped locate Pacheco. Entrusted with his watch for Beto and paid for delivery.'],
- ['Armería Duarte','Centro','Bought the recovered 10mm pistol and supplied ammunition for both pipe pistols.']
-].map(([name,place,note])=>`<article class="favour-card"><span class="eyebrow">${esc(place)}</span><h3>${esc(name)}</h3><p>${esc(note)}</p></article>`).join('')}</section><section class="panel wide-section"><h2>Favours</h2>${(c.favours||[]).map(f=>`<article class="favour-card"><span class="tag">${esc(f.status)}</span><h3>${esc(f.owedBy)}</h3><p>${esc(f.terms)}</p></article>`).join('')||'<p>No favours held.</p>'}</section>`;}
+function socialView(){return title('People & Connections','Social')+socialRecords(c.favours);}
 function assetsView(){return title('Property & Vehicles','Assets')+`<section class="panel"><h2>Property & Vehicles</h2><p>None owned.</p></section>`;}
 function render(){
  if(tab==='health')tab='character';
@@ -51,11 +48,11 @@ const actions={
 document.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(b&&!b.disabled)actions[b.dataset.action]?.(b);});
 $('#close-dialog').onclick=()=>$('#detail').close();
 window.addEventListener('hashchange',()=>{tab=location.hash.slice(1);render();window.scrollTo({top:0});});
-$('#save-status').textContent='Ling · v3.7.1';
+$('#save-status').textContent='Ling · v3.7.2';
 function installHelp(){modal('Install on iPhone',`<img class="install-icon" src="./assets/blue-v3-512.png" alt="Yellow radiation symbol on blue"><h2>Fallout Stories on Your iPhone</h2><ol class="install-steps"><li>Open this site in Safari.</li><li>Tap Share, then Add to Home Screen.</li><li>Keep Open as Web App enabled if shown, then tap Add.</li><li>Open the icon. Ling’s published record loads automatically.</li></ol><p id="offline-status" class="offline-status">Checking offline preparation…</p><p class="small muted">Open online to receive updates before playing offline.</p>`);checkOffline();}
-async function checkOffline(){const el=$('#offline-status');try{const reg=await navigator.serviceWorker.getRegistration('./');const paths=['./index.html','./app.js?v=3.7.1','./rules.js?v=3.7.1','./styles.css?v=3.7.1','./character.json?v=3.7.1','./class-reference.js?v=3.7.1','./special.js?v=3.7.1'];const cached=await Promise.all(paths.map(path=>caches.match(new URL(path,location.href).href)));el.textContent=reg?.active&&cached.every(Boolean)?'Ready Offline':'Still preparing offline files. Stay online briefly, then reopen this panel.';}catch{el.textContent='Offline preparation needs the hosted HTTPS app or a local preview.';}}
+async function checkOffline(){const el=$('#offline-status');try{const reg=await navigator.serviceWorker.getRegistration('./');const paths=['./index.html','./app.js?v=3.7.2','./rules.js?v=3.7.2','./styles.css?v=3.7.2','./character.json?v=3.7.2','./class-reference.js?v=3.7.2','./special.js?v=3.7.2'];const cached=await Promise.all(paths.map(path=>caches.match(new URL(path,location.href).href)));el.textContent=reg?.active&&cached.every(Boolean)?'Ready Offline':'Still preparing offline files. Stay online briefly, then reopen this panel.';}catch{el.textContent='Offline preparation needs the hosted HTTPS app or a local preview.';}}
 $('#install-button').onclick=installHelp;
 render();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(reg=>reg.update()).catch(()=>{});
 
-watchUpdates('3.7.1');
+watchUpdates('3.7.2');
