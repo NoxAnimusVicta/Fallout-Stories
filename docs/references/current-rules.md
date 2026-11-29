@@ -1,6 +1,6 @@
 # Current Fallout campaign rules
 
-Current through Ling Session 2, release 3.2.0. Ronin-specific examples below are historical and do not describe Ling. This document and SPECIAL clarifications supersede conflicting wording in the bundled base conversion PDF. The economy PDF and 668-item source roster remain the economic authority. No Star Wars currency/prices or Force rules are imported.
+Audited P151 against the complete supplied SGR; release 3.3.0. Ronin-specific examples below are historical and do not describe Ling. This document and SPECIAL clarifications supersede conflicting wording in the bundled base conversion PDF. The economy PDF and 668-item source roster retain baseline price provenance; SGR EDI governs new transactions. No Star Wars currency/prices or Force rules are imported.
 
 ## Latest accepted rules
 
@@ -8,7 +8,7 @@ Current through Ling Session 2, release 3.2.0. Ronin-specific examples below are
 
 - All otherwise unspent Advantage outside combat recovers 1 strain each unless the player specifies otherwise. Includes the end-of-encounter recovery check; replaces, does not stack with, its older two-Advantage rate. Minimum strain 0. In combat, the player chooses spends.
 - After an encounter, make one Simple Cool or Discipline check: recover 1 strain per Success, plus the default above. Adequate full sleep clears strain; a session boundary or drink does not.
-- Session XP: 5 for management/downtime; 10–15 for significant combat/objectives; 20–25 for exceptional sessions; 25 gameplay maximum. No XP per die roll, kill or message. Training awards stay in separate ledgers. Ling Sessions 1 and 2 each award 10 unrestricted XP once. Session 1 XP paid for Grit and Rapid Reaction; Session 2 leaves 10 available. Ronin’s separate historical award does not transfer.
+- Session XP: 5 for management/downtime; 10–15 for significant combat/objectives; 20–25 for exceptional sessions; 25 gameplay maximum. No XP per die roll, kill or message. Training awards stay in separate ledgers. Ling Sessions 1 and 2 each award 10 unrestricted XP once. Session 1 XP paid for Grit and Rapid Reaction; Session 2 XP subsequently paid for Improved Quick Draw D2; 0 available, 130 total and 130 spent. Ronin’s separate historical award does not transfer.
 - SPECIAL is doubled display only. Blade Technique uses Agility for checks AND Melee damage contribution. Both Piloting skills use Perception. See [SPECIAL clarifications](special.md).
 - Personal Destiny refreshes at gameplay-session start only. No shared pool, flip, reload refresh or session-end refill.
 - Distinct Personal/Vehicle range bands; weapon range scale and damage scale are independent. Power armor silhouette 2, personal movement, vehicle Armour/hull. Each 10 Pierce ignores 1 Armour; lesser Pierce does not. After Armour blocks 10 damage per point, positive remainder rounds UP to whole hull trauma (Armour 1: 11–19 damage causes 1 hull trauma).
@@ -27,7 +27,7 @@ Campaign edition | 22 November 2026
 
 This edition adopts the agreed training, injury, recovery and equipment-condition framework adapted from Standard Galactica Ruleset (SGR). These are Fallout campaign rules, not official EotE rules. EotE remains the baseline where this document makes no replacement. The separately published Fallout Campaign Economy remains the pricing authority.
 
-Rules priority: this edition's campaign amendments supersede conflicting earlier conversion text. SGR itself is a design source, not an automatic import of every rule, price, setting assumption or GM instruction.
+Rules priority: explicit user-approved Fallout amendments, then SGR, then EotE where unchanged. P150 supersedes the earlier treatment of SGR as merely a design source. P151 resolves the earlier exclusions in SGR Audit.
 
 Character creation retains normal EotE costs and the six existing characteristics, adding Luck as a seventh characteristic starting at 1. Raising Luck uses the existing starting XP budget at new rank x 10; no extra starting XP is awarded. Maximum Luck is 6. Native synth construction does not impose a purchased-implant Luck penalty.
 
@@ -35,9 +35,9 @@ Ronin: Brawn 2, Agility 3, Intellect 2, Cunning 2, Willpower 3, Presence 2, Luck
 
 Talent grids retain vertical progression: any top-row talent may be bought; deeper talents require the one directly above. No horizontal or diagonal unlocks. Ranked instances are separate purchases. Dedication grants its stated increase directly, without an additional training gate.
 
-Retained foundations: silhouette-2 power armor, whole penetrating hull trauma rounded upward, suit physical characteristics, tracked ammunition, daily stimpak diminishing returns, existing radiation and chem dependence. The bundled base conversion preserves those foundations; the sections below supply the adopted systems.
+Retained foundations: silhouette-2 power armor, whole penetrating hull trauma rounded upward, suit physical characteristics, tracked ammunition, monthly stimpak diminishing returns, existing radiation and chem dependence. The bundled base conversion preserves those foundations; the sections below supply the adopted systems.
 
-Not adopted: Force powers, SGR adjacency, armor-bypassing component shots, Multi-Scale damage, monthly stimpak resets, automatic conversion of Star Wars prices to caps, or SGR's narrative launcher ammunition.
+Excluded by explicit Fallout decisions: Force content, SGR orthogonal talent adjacency, automatic conversion of credits to caps, and narrative-only launcher ammunition. Component targeting, Multi-Scale on explicitly qualified profiles, monthly stimpak resets, EDI, Obligation growth, reputation and operations are active SGR systems. See [SGR Audit](sgr-audit.md) for coverage, contradictions and conversion boundaries.
 
 Luck and personal Destiny
 
@@ -51,7 +51,7 @@ No skills derive from Luck. Luck training XP can only improve Luck. Raising it f
 
 Purchased cybernetic augmentation costs 1 effective Luck per implant, minimum 0; base Luck before implant penalties limits implant count. Track base Luck, implant penalties and effective Luck separately. Further characteristic advancement raises base Luck at its normal new-base-rank cost. It can offset penalties; it does not create a separate cheap effective-rank advancement track. Ronin's native synth body carries no implant penalty.
 
-Obligation retains the existing campaign's EotE procedure. The SGR growing solo-Obligation system is not adopted by these amendments. No injury, training failure or dependence automatically adds Obligation.
+Obligation uses SGR narrative pressure, not EotE strain penalties. At session start roll d100 against cumulative obligation ranges, choose a Focused Obligation, or take Breathing Room when permitted. At session end a triggered/focused obligation resets to 5; every other obligation grows by 5. A clean roll or skipped roll grows every obligation by 5. Do not skip when the resulting total would reach 100. Active threads gain complications rather than duplicate threads. Removal requires resolving the narrative source. Types and new obligations are agreed through play. P151 preserves the recorded Loyalty 10 as the migration baseline; no retroactive growth or reroll of closed sessions. Apply growth from the next session onward.
 
 Record Luck and Destiny remaining/maximum on the companion. NPC pools remain GM records. Session refreshes and spends are recorded by the GM; the player companion remains read-only.
 
@@ -61,7 +61,7 @@ Declare one skill or one owned specialization before a training block. Each mont
 
 Holistic: 3 training XP per successful month, compatible with employment and recovery. Focused: 5 XP per successful month, no active income. Dangerous: 10 XP per successful month, genuine hazards and no active income. Managed assets may operate at every tier. At block end award an additional 1 unrestricted session XP per completed month, even on failed training months.
 
-Roll the trained skill, or an associated specialization skill agreed before training. For tree training use the higher of the target talent's row and the highest row already acquired. For skill training use the target rank. The following pools are complete base opposition (P = Difficulty, R = Challenge):
+Roll the trained skill, or the highest associated skill of the declared specialization. For tree training use the higher of the target talent's row and the highest row already acquired. For skill training use the target rank. The following pools are complete base opposition (P = Difficulty, R = Challenge):
 
 Target 1: Holistic automatic; Focused 1P; Dangerous 2P.
 Target 2: Holistic 1P; Focused 2P; Dangerous 3P.
@@ -69,7 +69,7 @@ Target 3: Holistic 1R 1P; Focused 1R 2P; Dangerous 1R 3P.
 Target 4: Holistic 2R 1P; Focused 2R 2P; Dangerous 2R 3P.
 Target 5: Holistic 3R 1P; Focused 3R 2P; Dangerous 3R 3P.
 
-Keep three ledgers: unrestricted session XP; training XP locked to a named skill/tree; and characteristic training XP locked to a named characteristic and its normally associated skills. Never transfer training XP between these ledgers. Skill and talent purchases retain EotE costs and campaign prerequisites. No monthly point awards bypass prerequisites.
+Keep three ledgers: unrestricted session XP; training XP locked to a named skill/tree; and characteristic training XP locked to a named characteristic and its normally associated skills. Never transfer training XP between these ledgers. Career skill ranks cost new rank × 5; SGR non-career ranks cost twice that (new rank × 10). Talent purchases retain row costs and vertical prerequisites. Starting allocation and past purchases are preserved. No monthly point awards bypass prerequisites.
 
 Normal gameplay awards remain 5 XP for management/downtime sessions, 10-15 for substantial objectives/combat, and 20-25 for exceptional sessions; 25 is the gameplay award ceiling. Training awards are recorded separately. Do not manufacture new sessions just to refill Destiny during a continuous training block.
 
@@ -91,31 +91,31 @@ Injuries and training restrictions
 
 Track wounds, critical injuries and temporary effects separately. Critical injuries persist until treated even when their immediate combat effect expires. Each unresolved critical adds +10 to later critical rolls. Healing wounds does not remove these records, and stabilization is not a cure.
 
-Use the EotE critical table and normal activation requirements. Each hit can cause one purchased critical; additional activations increase its roll by +10. Vicious, Lethal Blows and existing-injury modifiers apply normally. Crossing from at/below the wound threshold to above it causes the normal automatic critical. Add the uncapped accumulated wounds above threshold as an excess-damage modifier to that automatic roll only. Do not add it to every unrelated later critical.
+Use the SGR critical table and normal activation requirements. Each hit can cause one purchased critical; additional activations increase its roll by +10. Vicious, Lethal Blows and existing-injury modifiers apply normally. Crossing from at/below the wound threshold to above it causes the normal automatic critical. Add the uncapped accumulated wounds above threshold as an excess-damage modifier to that automatic roll only. Do not add it to every unrelated later critical.
 
 Example: threshold 12, already 8 wounds, then 9 wounds after soak produces 17 total. The threshold-triggered critical adds +5 excess damage, plus other applicable modifiers. Against a suit, vehicle damage remains hull trauma; it does not become occupant wounds merely to trigger this rule.
 
 Treatment uses Medicine against the critical's listed severity. Each critical permits one treatment attempt per week; an earlier retry needs a specifically established advanced treatment facility/procedure, not merely another doctor. Success clears the injury's unresolved-critical modifier. Permanent losses still require replacement, rehabilitation or an explicit restorative procedure; ordinary healing does not regrow limbs.
 
-Record: injury name, date, severity, present effect, effect expiry, untreated/stabilized/healed status, treatment attempts and next eligible attempt. An expired combat effect does not spontaneously recur. If a lingering symptom is appropriate, establish its trigger and mechanical consequence when recording the injury, not retroactively during a later encounter.
+Record: injury name, date, severity, present effect, effect expiry, untreated/stabilized/healed status, treatment attempts and next eligible attempt. The immediate effect can expire while the untreated injury persists. SGR permits associated symptoms to recur under relevant stress. If a lingering symptom is appropriate, establish its trigger and mechanical consequence when recording the injury, not retroactively during a later encounter.
 
-Training restrictions apply only when the injury interferes with the activity. For affected Focused or rolled Holistic training: add 1 Setback while wounded below half threshold, 2 at/above half; add 1 per relevant critical. Holistic target-rank-1 training remains automatic if the activity is feasible. An impossible activity must be replaced or postponed.
+SGR injury restrictions apply to all training, not only physically related practice. For Focused or rolled Holistic training: add 1 Setback while wounded below half threshold, 2 at/above half; add 1 per active critical. Holistic target-rank-1 training remains automatic if the activity is feasible. An impossible activity must be replaced or postponed.
 
-For affected Dangerous training: each wound adds 1 Setback; every complete three wounds also upgrades opposition once; each relevant critical adds one more upgrade, without also applying its Focused-training Setback. These are severe risks, declared before commitment. Apply the injury's normal effects where relevant without counting an identical penalty twice.
+For Dangerous training: each wound adds 1 Setback; every complete three wounds also upgrades opposition once; each active critical adds one more upgrade, without also applying its Focused-training Setback. These are severe risks, declared before commitment. Apply the injury's normal effects where relevant without counting an identical penalty twice.
 
 Recovery and medical care
 
 Strain: after an encounter, make a Simple Cool or Discipline check. Recover 1 strain per net Success and 1 per otherwise unspent net Advantage under the player’s outside-combat default; a Triumph's included Success counts once, with a separate appropriate benefit. During ordinary checks, one Advantage may recover one strain where spending is applicable. Adequate full sleep restores all strain. Stimpaks do not heal strain.
 
-Wounds: adequate nightly rest restores 1 wound. Holistic training permits natural healing. Focused training prevents it only when the activity aggravates the injury or prevents adequate rest; establish this before the block. Dangerous training prevents natural healing during active training. Shelter, food, water and uninterrupted sleep matter; months of untreated dangerous practice are not free recovery time.
+Wounds: adequate nightly rest restores 1 wound. Holistic training permits natural healing. Focused training prevents natural healing throughout the training period, including mental training. Dangerous training prevents natural healing during active training. Shelter, food, water and uninterrupted sleep matter; months of untreated dangerous practice are not free recovery time.
 
-Stimpaks: retain 5/4/3/2/1/0 wound recovery for successive doses, with diminishing returns resetting after 24 hours under the existing EotE rule. No calendar-month reset. A ready dose takes one maneuver to administer. Track consumed doses and supplies. Stimpaks do not cure critical injuries, radiation or dependence.
+Stimpaks: retain 5/4/3/2/1/0 wound recovery for successive doses, with diminishing returns resetting on the first of each in-world month. Sleep and a 24-hour interval do not reset the count. A ready dose takes one maneuver to administer. Track consumed doses and supplies. Stimpaks do not cure critical injuries, radiation or dependence.
 
-First aid: retain EotE Medicine difficulty and limits rather than SGR's blanket Average difficulty. A patient at or below half wound threshold is Easy, above half is Average, and above threshold is Hard. Each Success heals one wound; each Advantage heals one strain. One wound-healing attempt per patient per encounter. Appropriate medical equipment is required to avoid the usual equipment penalties; no automatic generic medkit bonus is added by this amendment.
+First aid: Average Medicine, once per patient per encounter; each Success heals 1 wound. Requires a medpac or equivalent medical supplies; a medpac adds 1 Boost. Otherwise-unspent Advantage follows the player’s strain-recovery default. Critical treatment is a separate severity-based check, not automatically included.
 
-Revival: wound healing that brings a wound-incapacitated character to or below threshold restores consciousness unless another condition prevents it. On their next turn they have no action and may take only one maneuver, costing 2 strain; incidentals remain available. If unable to voluntarily suffer that strain, they cannot take that maneuver. Normal turns resume afterward. Wound healing does not reverse strain incapacitation.
+Revival: wound healing that brings a wound-incapacitated character strictly below threshold restores consciousness unless another condition prevents it. On their next turn they have no action and may take only one maneuver, costing 2 strain; incidentals remain available. If unable to voluntarily suffer that strain, they cannot take that maneuver. Normal turns resume afterward. Wound healing does not reverse strain incapacitation.
 
-Bleeding Out: retain its immediate wound/strain and further-critical consequences until stabilized. A successful first-aid Medicine action, using the greater of ordinary wound-treatment difficulty and the injury's severity, can stabilize bleeding even if wounds remain high. Healing to or below wound threshold also stabilizes it. Stabilization stops the immediate bleed but does not heal the critical or restore consciousness by itself. Do not restart bleeding without an established trigger or new injury.
+Bleeding Out: suffer the listed wound/strain and further-critical consequences until stabilized. Wound healing to or below threshold stops bleeding; a successful Medicine check that leaves wounds above threshold does not stabilize it. The critical remains until treated. SGR permits recurrence under exertion or further injury; disclose the recorded trigger and apply it consistently, not as retroactive punishment.
 
 Radiation and dependence retain the original conversion rules. Ordinary food, sleep and medical wound treatment do not remove Rads. Clinical services replace bacta narratively; no automatic bacta-equivalent healing rate or Star Wars price is imported. Infiltrator synths receive ordinary biological treatment.
 
@@ -125,15 +125,39 @@ Adopt a separate equipment-condition record: undamaged, minor, moderate, major, 
 
 Personal weapons: minor adds 1 Setback; moderate upgrades difficulty once; major does both; destroyed is unusable. Replace rather than cumulatively stack these check penalties. Personal armor loses 1/2/3 points of its armor-provided soak at minor/moderate/major, minimum zero contribution; moderate also disables one stated armor quality, major all such qualities. Never subtract biological Brawn or talent soak. Destroyed armor gives no protection.
 
-Repair one step at a time: minor to undamaged Average Mechanics; moderate to minor Hard; major to moderate Daunting; destroyed to major Daunting upgraded once, only if recoverable. Missing tools/facilities add appropriate Setback. Success restores that step. Materials use 5%, 15%, 30% or 60% of the intact item's established campaign value respectively; specialist labor uses the existing Fallout economy service basis. These percentages are campaign estimates, not game-confirmed prices. Quote time and total cost before work; do not import SGR's flat credit labor fees.
+Repair one step at a time: minor to undamaged Average Mechanics; moderate to minor Hard; major to moderate Daunting; destroyed to major Daunting upgraded once, only if recoverable. Missing tools/facilities add appropriate Setback. Success restores that step. Materials use 5%, 15%, 30% or 60% of the intact item's established campaign value respectively; specialist labor uses the existing Fallout economy service basis. These percentages come from SGR, not Fallout game prices. Quote time and total cost before work; do not import SGR's flat credit labor fees.
 
-Vehicles and power armor keep their existing hull, system strain and critical tracks. Track structural condition separately when an established incident damages the structure. Personal-armor soak-loss rules do not reduce vehicle Armour. Do not import SGR's blanket condition drops at both thresholds or its ship repair tariffs. The current vehicle repair rules remain authoritative until a specific condition effect is assigned to a vehicle profile.
+Vehicles and power armor keep their existing hull, system strain and critical tracks. Track structural condition separately when an established incident damages the structure. Personal-armor soak-loss rules do not reduce vehicle Armour. P148 supersedes the former deferral: apply the condition triggers, category-specific penalties and overhaul rules in Condition.md; retain separate hull/system/critical tracks.
 
-Assets can include property, vehicles, power armor and managed enterprises. Training expenses include agreed food, shelter, instructors, supplies and maintenance. Managers may run assets during training; no free profits are invented for an asset without established income, operating costs and a named manager. SGR's business tiers and territorial resource economy are optional future modules, not silently active rules.
+Assets can include property, vehicles, power armor and managed enterprises. Training expenses include agreed food, shelter, instructors, supplies and maintenance. Managers may run assets during training; no free profits are invented for an asset without established income, operating costs and a named manager. SGR operations and territorial systems govern applicable projects; monetary and planetary-scale inputs require explicit Fallout calibration, not credit-to-cap substitution. Owning a business is distinct from governing territory. See the audit for detailed scope and unresolved source parameters.
 
-Record personal NPC disposition separately from faction reputation. Establish factions, affiliations and relationships through play; unrelated independent groups share no automatic reputation. Numerical SGR reputation cascades are deferred, rather than imported without a Fallout faction model.
+Record personal NPC disposition separately from faction reputation. Establish factions, affiliations and relationships through play; unrelated independent groups share no automatic reputation. Use SGR numerical reputation and independent NPC disposition prospectively. Preserve played relationships; do not manufacture historical first-impression rolls. The audit specifies hierarchy and non-recursive propagation.
 
 Cloning and synth production remain specialist setting infrastructure. Price and establish body production, templates, facilities, staff and training separately when a project enters play. Imprinted information does not automatically grant trained skill ranks, judgment or a restored player identity. This is not a resurrection entitlement.
 
-Sources: supplied EotE Core Rulebook; existing Fallout conversion and 668-item economy; supplied Standard_Galactica_Ruleset.md, especially XP Allocation, Characteristic Training, General Combat & Recovery, Critical Injuries, Condition & Value, and Luck & Destiny. The adopted amendments above resolve conflicts explicitly. No claim of a completed numerical audit of the entire SGR catalogue is made.
+Sources: supplied EotE Core Rulebook; existing Fallout conversion and 668-item economy; supplied Standard_Galactica_Ruleset.md, especially XP Allocation, Characteristic Training, General Combat & Recovery, Critical Injuries, Condition & Value, and Luck & Destiny. The adopted amendments above resolve conflicts explicitly. P151 completes the supplied ruleset review. SGR Audit records coverage and source ambiguities; its scope does not claim re-verification of every Fallout catalogue entry or the separate SGR Stat Blocks file.
 S0014 superseding amendment: Separate Personal and Vehicle range scales are locked in as described in the SPECIAL clarification linked above. Blade Technique may substitute Agility for Melee checks AND the characteristic contribution to Melee damage. Use half displayed SPECIAL. Ronin katana base damage becomes 5; no effect on Brawl, soak or thresholds. This is explicitly approved Fallout homebrew beyond printed Ataru Technique.
+
+## Vehicle prices — P145
+
+The civilian TJ price table in [Vehicle Prices](vehicle-prices.md) is adopted. Prices are final retail quotes without a second shop multiplier. Condition definitions and inclusions apply; military vehicles and aircraft remain individually priced. No purchase or operating-cost rule is implied.
+
+## P148 — Condition and vehicle prices
+
+[Condition](condition.md) now governs condition effects and price grades. Vehicle Prices.md and Military Vehicle Price Proposals.md contain the adopted recalculated benchmarks; their former three-tier tables are superseded.
+
+## P151 — Combat, weight and reference corrections
+
+SGR initiative belongs to individuals; allied slots are not interchangeable. Quick Draw is ranked: one incidental draw/holster per rank per round, and higher ranks act first in a one-on-one standoff (ties roll Cool). This does not replace group/ambush initiative. Ling retains his purchased Improved Quick Draw: two activations at rank 1; do not turn that improvement into an extra Quick Draw rank or standoff priority.
+
+SGR engaged attacks: Melee/Brawl Average, Ranged Light Hard, Ranged Heavy Daunting; add the two-weapon increase when applicable. A turret's specific engaged-target firing-arc permission overrides the general Gunnery prohibition only where its mounting actually permits the shot. Fear checks use Cool or Discipline against the established threat; fail = strain per net Failure, Despair = encounter trauma. Cover, weather and footing modify checks where relevant. No automatic extra action from cinematic description.
+
+Called component shots use Aim: one maneuver adds 2 Setback, two consecutive maneuvers reduce this to 1 Setback; these replace ordinary Aim Boosts. Component damage bypasses soak/Armour and does not also damage the general wound/hull pool. Minor durability = ceiling(10% threshold), minimum 1; Major = ceiling(25%), minimum 2. Accumulated damage must exceed durability. Personal weapons use personal damage against accessible vehicle components without dividing by 10. An inaccessible internal component cannot be targeted through intact plating merely by naming it. Head/helmet results disable the identified component; no automatic free critical or declared instant death. General hull attacks still use agreed scale conversion. Multi-Scale applies only to a profile explicitly bearing that quality, not every explosive or every gun; no Blast at vehicle scale. Existing Fallout profiles do not acquire it merely from a similar Star Wars item name.
+
+Vehicle movement: Fly/Drive changes bands by max(1, own current Speed − target Speed); power armor retains personal movement. Speed 3–4 upgrades Piloting once; 5–6 upgrades Piloting twice and incoming combat checks once; 7+ upgrades Piloting three times and incoming attacks twice. Gain the Advantage needs Silhouette 1–4 and Speed 4+: on success double-upgrade own attacks and opposing attacks' difficulty until countered at +1 difficulty. Other vehicle actions, collisions, crews and batteries use SGR Part 8, with Air/Surface Piloting governed by Perception. Starship propulsion, orbit escape and hyperspace fuel grids are not terrestrial travel rules.
+
+Carry capacity is Strength/2 × 15 kg: Ling 30 kg. SGR equipment encumbrance converts 1:1 to kg, cargo capacity ×10 to kg. Previously omitted small/worn-item masses must be established before asserting a precise total; old 4/7 encumbrance is not a complete measured weight. Up to twice capacity is short-distance hauling without a roll, not sustained combat-effective carriage. Above twice capacity requires contextual Athletics.
+
+Use the SGR critical table, including Discouraging Wound removing a point from that character’s personal Destiny pool. Slowed Down moves the next individual turn to the end of allied turns; it does not enable slot swapping. A Triumph includes a Success and a Despair includes a Failure for cancellation; their separate events never cancel each other.
+
+No Force powers, Star Wars materials or technology are created by a reskin. Robots, implants and cloning use relevant SGR procedures when supported by actual Fallout facilities and researched profiles; ordinary biological healing for the agreed infiltrator synth remains unchanged. Ballistic attacks and flamethrowers cannot be Reflected.

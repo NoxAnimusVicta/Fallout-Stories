@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "ling-3.2.1",
+  "release": "ling-3.3.0",
   "character": {
     "id": "ling",
     "name": "Ling",
@@ -400,12 +400,14 @@
         "reload": "internal magazine",
         "auto": false,
         "qualities": "None",
-        "condition": "Undamaged mechanically; battered appearance",
+        "condition": "Good / Used · Undamaged",
         "location": "Shoulder holster",
         "value": 20,
         "referenceShop": 60,
         "action": "Semiautomatic",
-        "reloadNotes": "Fixed five-round internal magazine, loaded from top using a stripper clip or loose rounds. No detachable magazines. Prepared clip: one maneuver; loose-round refill: one action. No prepared clips currently carried."
+        "reloadNotes": "Fixed five-round internal magazine, loaded from top using a stripper clip or loose rounds. No detachable magazines. Prepared clip: one maneuver; loose-round refill: one action. No prepared clips currently carried.",
+        "conditionStep": "undamaged",
+        "priceCondition": "good"
       },
       {
         "id": "ling-pipe-2",
@@ -425,12 +427,14 @@
         "reload": "internal magazine",
         "auto": false,
         "qualities": "None",
-        "condition": "Undamaged mechanically; battered appearance",
+        "condition": "Good / Used · Undamaged",
         "location": "Shoulder holster",
         "value": 20,
         "referenceShop": 60,
         "action": "Semiautomatic",
-        "reloadNotes": "Fixed five-round internal magazine, loaded from top using a stripper clip or loose rounds. No detachable magazines. Prepared clip: one maneuver; loose-round refill: one action. No prepared clips currently carried."
+        "reloadNotes": "Fixed five-round internal magazine, loaded from top using a stripper clip or loose rounds. No detachable magazines. Prepared clip: one maneuver; loose-round refill: one action. No prepared clips currently carried.",
+        "conditionStep": "undamaged",
+        "priceCondition": "good"
       }
     ],
     "ammo": {
@@ -526,7 +530,7 @@
       }
     ],
     "encumbrance": 4,
-    "encumbranceThreshold": 7,
+    "encumbranceThreshold": 30,
     "assets": [],
     "trainingXp": {},
     "sessionStatus": "Session 2 complete — at The Last Resort bar, 08:54; no further time advanced",
@@ -698,7 +702,7 @@
         "id": "ling-session-02",
         "title": "Esteban Rivas",
         "date": "2 January 2275 · Session 2",
-        "body": "After breakfast, followed the Bishop bounty lead to Memo at El Rey. Bought cigarettes and a lighter, paid an information tip, and obtained the upholstery-workshop lead. Bluffed the guards into believing he was the expected extraction operative. Rivas followed him to The Last Resort and paid an 800-cap extraction fee. Ling delivered him alive to Vern’s staff without firing a shot. Emilio Vargas verified the target and paid the 1,000-cap bounty.\n\nExchanged the separate 800-cap pouch for one future favour from the Bishop family’s TJ branch, witnessed by Vern. The pouch dispute is closed; Ling owes nothing. Returned downstairs and bought a beer for 15 caps. Session award: 10 XP, available."
+        "body": "After breakfast, followed the Bishop bounty lead to Memo at El Rey. Bought cigarettes and a lighter, paid an information tip, and obtained the upholstery-workshop lead. Bluffed the guards into believing he was the expected extraction operative. Rivas followed him to The Last Resort and paid an 800-cap extraction fee. Ling delivered him alive to Vern’s staff without firing a shot. Emilio Vargas verified the target and paid the 1,000-cap bounty.\n\nExchanged the separate 800-cap pouch for one future favour from the Bishop family’s TJ branch, witnessed by Vern. The pouch dispute is closed; Ling owes nothing. Returned downstairs and bought a beer for 15 caps. Session award: 10 XP; subsequently spent on Improved Quick Draw."
       }
     ],
     "healthNotes": "Healing machete wound at his side: 2 wounds, no critical injury. Completed overnight rest restored 1 wound and cleared strain. The later capture encounter’s strain was recovered; current strain is 0/13. No new wound or medical treatment this morning. Suit remains cut and bloodstained, with no mechanical penalty.",
@@ -741,6 +745,19 @@
         "terms": "One future service of comparable weight within the TJ branch’s capabilities, chosen by Ling when needed. Nothing against the family. Request through Vern, who witnessed the agreement. The obligation survives a change of representative.",
         "settlement": "800 caps paid. The pouch claim is closed; Ling owes no reciprocal debt."
       }
-    ]
+    ],
+    "carryCapacityKg": 30,
+    "carriedWeightKg": null,
+    "weightNote": "30 kg combat-effective capacity. Complete carried weight not yet established; worn clothes and small items were omitted from the old encumbrance total.",
+    "medicalTracking": {
+      "stimpakMonth": "2275-01",
+      "stimpaksUsed": 0,
+      "reset": "First day of each in-world month"
+    },
+    "trainingPools": {
+      "skillsAndTrees": {},
+      "characteristics": {},
+      "qualifyingChecks": []
+    }
   }
 }

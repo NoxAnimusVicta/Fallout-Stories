@@ -8,7 +8,7 @@ export const SUITS=[
  {id:'enclave',name:'Enclave advanced',armour:3,hull:10,system:12,brawn:5,agility:3}
 ];
 export const CHEMS=[
- {name:'Stimpak',effect:'Heal 5 wounds, then 4, 3, 2, 1 on later doses that day. Track the daily count.',addictive:false},
+ {name:'Stimpak',effect:'Heal 5 wounds, then 4, 3, 2, 1 on later doses that month. Reset on the first day of the in-world month.',addictive:false},
  {name:'RadAway',effect:'Remove 3 Rads after one in-world hour.',addictive:false},
  {name:'Rad-X',effect:'Two Boost dice on radiation checks for one hour.',addictive:false},
  {name:'Addictol',effect:'Remove all chem dependence.',addictive:false},
@@ -38,7 +38,7 @@ export function fireWeapon(c,id,auto=false){const w=c.weapons.find(w=>w.id===id)
 export function reloadWeapon(c,id){const w=c.weapons.find(w=>w.id===id);if(!w)throw Error('Weapon not found.');const reserve=c.ammo[w.ammo]||0;const n=Math.min(w.capacity-w.loaded,reserve,w.reload==='individual'?2:Infinity);if(n<=0)throw Error('Magazine full or no matching ammunition in reserve.');w.loaded+=n;c.ammo[w.ammo]=reserve-n;return n;}
 export function quote(item,quantity=1,scarcity=1,discount=0){if(item.shop==null)throw Error('No routine shop price; agree a price with the GM.');return Math.ceil(item.shop*quantity*scarcity*(1-Math.min(.2,Math.max(0,discount))));}
 export function buy(c,item,quantity=1,scarcity=1,discount=0){const price=quote(item,quantity,scarcity,discount);if(c.caps<price)throw Error('Not enough caps.');c.caps-=price;if(item.category==='Ammunition')c.ammo[item.name]=(c.ammo[item.name]||0)+quantity;else{const existing=c.inventory.find(x=>x.catalogueId===item.id&&x.location==='On you');if(existing)existing.quantity+=quantity;else c.inventory.push({id:uid(),catalogueId:item.id,name:item.name,category:item.category,quantity,location:'On you',value:item.value,notes:''});}return price;}
-export function sell(c,id,quantity=1){const item=c.inventory.find(i=>i.id===id);if(!item||item.quantity<quantity)throw Error('Not enough items.');const price=Math.floor(item.value*quantity/2);item.quantity-=quantity;c.caps+=price;c.inventory=c.inventory.filter(i=>i.quantity>0);return price;}
+export function sell(){throw Error('SGR selling requires a recorded local market quote and Negotiation result; fixed half-base selling is superseded.');}
 export function useChem(c,name){const chem=CHEMS.find(x=>x.name===name);if(!chem)throw Error('No campaign rule for that chem.');const item=c.inventory.find(i=>i.name.toLowerCase()===name.toLowerCase()&&i.location==='On you'&&i.quantity>0);if(!item)throw Error(`No ${name} carried. Add or buy a dose first.`);item.quantity--;c.inventory=c.inventory.filter(i=>i.quantity>0);if(name==='Stimpak'){c.wounds=Math.max(0,c.wounds-Math.max(0,5-c.chems.stimpaks));c.chems.stimpaks++;}else if(name==='RadAway')c.chems.pendingRadAway++;else if(name==='Addictol'){c.chems.dependence='';c.chems.withdrawal=false;}else if(!c.chems.active.includes(name))c.chems.active.push(name);if(chem.addictive){c.chems.doses++;if(c.chems.dependence.toLowerCase().includes(name.toLowerCase()))c.chems.withdrawal=false;}return chem.effect;}
 export function validateCharacter(c){
  const num=(v,min=0,max=100000000)=>Number.isFinite(v)&&Number.isInteger(v)&&v>=min&&v<=max;

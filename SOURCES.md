@@ -2,7 +2,7 @@
 
 ## Campaign rules
 
-The adopted Fallout EotE Conversion v2 and Fallout Campaign Economy provide the baseline. Current accepted amendments are consolidated in docs/references/current-rules.md and docs/references/special.md and take precedence over older PDF wording. These are original conversion documents, not copies of the EotE sourcebook. The user's Edge of the Empire core rulebook supplies the underlying game engine; it is not distributed here.
+Explicit Fallout amendments take precedence, followed by the supplied Standard Galactica Ruleset, then unchanged EotE. The older conversion PDF is superseded where current rules differ. The Fallout Campaign Economy retains price-anchor provenance; SGR EDI governs new transactions. Current accepted amendments are consolidated in docs/references/current-rules.md and docs/references/special.md and take precedence over older PDF wording. These are original conversion documents, not copies of the EotE sourcebook. The user's Edge of the Empire core rulebook supplies the underlying game engine; it is not distributed here.
 
 The app uses the approved silhouette 2 wearable-vehicle approach, integer round-up hull damage after Armour, suit Brawn/Agility replacement and training override. Removing the Force does not remove the six EotE characteristics. SPECIAL is a doubled display of retained ratings, with the separately approved Blade Technique damage and Perception-based Piloting amendments.
 
@@ -21,7 +21,7 @@ The Pip-Boy phosphor accent is RGB (20, 255, 23), #14ff17, obtained by rounding 
 
 ## Session 1 advancement and state
 
-The supplied Standard_Galactica_Ruleset.md, XP Allocation → Session XP (lines3221–3223), establishes 5 /10–15 /20–25 XP bands and 25 maximum. Session 1 awarded 10 unrestricted XP, spent in Session 2 on Grit and Rapid Reaction. Session 2 awards another 10 for a major objective achieved through investigation and deception. The source ruleset is not redistributed. Current totals: 110 starting + 20 earned = 130; 120 spent and 10 available.
+The supplied Standard_Galactica_Ruleset.md, XP Allocation → Session XP (lines3221–3223), establishes 5 /10–15 /20–25 XP bands and 25 maximum. Session 1 awarded 10 unrestricted XP, spent in Session 2 on Grit and Rapid Reaction. Session 2 awards another 10 for a major objective achieved through investigation and deception. The source ruleset is not redistributed. Current totals: 110 starting + 20 earned = 130; 130 spent and 0 available.
 
 Weapon combat profiles are adopted EotE slugthrower profiles, with campaign-specific calibre/capacity. They are not claimed Fallout game damage conversions. The JSON weapon `cost` field means ammunition per attack, not item value. The played sale and expenses are itemized in docs/references/ling-session-01.md; no loot remains awaiting sale.
 
@@ -31,8 +31,10 @@ Public summaries contain played events and disclosed information only. Private n
 
 Human creation: EotE core pp.48,80,92–94. Gunslinger career skills and talents: Fly Casual pp.30–33. Published row/column placement retained; campaign vertical prerequisites replace connections. Core pp.210–211 govern two-weapon attacks. Each participating pistol expends one round under the tracked-ammunition campaign rule. The primary sourcebooks are not redistributed.
 
-Pistols use the core slugthrower pistol combat profile (p.160), with a campaign .38 configuration. P092 supersedes the original 12-round capacity: semiautomatic, five-round fixed internal magazines, stripper-clip or loose-round loading. Equipment and 20 caps were the starting allocation, not currency conversion. Current release 3.2.0 records 1,019 caps, 5 rounds in each pistol and 16 loose reserve. Oath 10 uses the solo campaign baseline. No extra XP from backstory or Obligation.
+Pistols use the core slugthrower pistol combat profile (p.160), with a campaign .38 configuration. P092 supersedes the original 12-round capacity: semiautomatic, five-round fixed internal magazines, stripper-clip or loose-round loading. Equipment and 20 caps were the starting allocation, not currency conversion. Current release 3.3.0 records 1,019 caps, 5 rounds in each pistol and 16 loose reserve. Oath 10 uses the solo campaign baseline. No extra XP from backstory or Obligation.
 
 ## Session 2 and TJ references
 
 See the public Session 2 ledger for exact played transactions and advancement. The favour is a campaign agreement, not a purchasable game item. The TJ guide distinguishes installed base OWB ownership from campaign districts, criminal influence and estimated housing prices. No private faction plans, NPC mechanics, observer saves or exact transcripts are included. Cigarettes use the existing catalogue; a working used flip lighter uses the Fallout 4 base-value comparison of 12 caps, with campaign retail 36: [Flip lighter](https://fallout.fandom.com/wiki/Flip_lighter_%28Fallout_4%29).
+
+P151: Complete supplied SGR review is documented in [SGR Audit](docs/references/sgr-audit.md). Explicit Fallout amendments > SGR > unchanged EotE. EDI governs future quotes and selling; historical receipts are preserved. Monthly stimpak recovery replaces the old daily window. Improved Quick Draw D2 has been purchased. Source catalogue values are retained; its legacy fixed resale shortcut is superseded.
