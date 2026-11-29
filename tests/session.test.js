@@ -7,7 +7,7 @@ const load=async()=>JSON.parse(await readFile(new URL('../docs/character.json',i
 test('current sheet preserves Ling build, talents and reconciled checkpoint',async()=>{
  const {character:c}=await load();validateCharacter(c);
  assert.equal(c.name,'Ling');assert.equal(c.career,'Smuggler');assert.equal(c.specialization,'Gunslinger');
- assert.equal(c.session.number,3);assert.equal(c.xp,0);assert.equal(c.totalXp,130);
+ assert.equal(c.session.number,3);assert.equal(c.session.status,'active');assert.equal(c.xp,0);assert.equal(c.totalXp,130);
  assert.equal(c.caps,38);assert.equal(c.wounds,0);assert.equal(c.strain,0);assert.equal(c.strainThreshold,13);assert.equal(c.woundThreshold,12);
  assert.equal(c.destinyRemaining,1);assert.equal(c.power.owned,false);
  assert.deepEqual(skillPool(c,'Ranged Light'),{ability:1,proficiency:2});
@@ -17,13 +17,13 @@ test('current sheet preserves Ling build, talents and reconciled checkpoint',asy
  assert.equal(c.favours.length,1);assert.equal(c.favours[0].status,'Available');
  assert.equal(c.inventory.find(i=>i.id==='ling-cigarettes').cigarettesRemaining,19);
  assert.equal(c.inventory.some(i=>i.id==='ling-beer'),false);
- assert.equal(c.weapons.length,2);for(const w of c.weapons){assert.equal(w.damage,4);assert.equal(w.capacity,5);assert.equal(w.auto,false);}
+ assert.equal(c.weapons.length,2);for(const w of c.weapons){assert.equal(w.damage,4);assert.equal(w.capacity,5);assert.equal(w.auto,false);assert.equal(w.supply,'Stocked');assert.equal(w.ready,true);assert.equal(w.loadedOnly,false);assert.equal('loaded' in w,false);assert.equal('cost' in w,false);}
  assert.ok(c.portrait.startsWith('data:image/jpeg;base64,'));
 });
 test('player payload omits internal bookkeeping, and UI does not render it',async()=>{
  const record=await load();const c=record.character;const app=await readFile(new URL('../docs/app.js',import.meta.url),'utf8');
- assert.equal(record.release,'ling-3.4.0');
- for(const k of ['creationLedger','xpLedger','advancementLedger','recoveryLog','trainingPools','weightNote','medicalTracking'])assert.equal(k in c,false,k);
+ assert.equal(record.release,'ling-3.5.0');
+ for(const k of ['ammo','ammoMigration','creationLedger','xpLedger','advancementLedger','recoveryLog','trainingPools','weightNote','medicalTracking'])assert.equal(k in c,false,k);
  for(const term of ['xpView','recoveryView','Reference Notes','Rules & References','editCharacter','editSkills','localStorage','setItem('])assert.equal(app.includes(term),false,term);
  assert.equal(c.notes,'');
  const publicText=JSON.stringify({...c,portrait:''});

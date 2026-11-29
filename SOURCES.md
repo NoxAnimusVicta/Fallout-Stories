@@ -21,17 +21,17 @@ The Pip-Boy phosphor accent is RGB (20, 255, 23), #14ff17, obtained by rounding 
 
 ## Session 1 advancement and state
 
-The supplied Standard_Galactica_Ruleset.md, XP Allocation → Session XP (lines3221–3223), establishes 5 /10–15 /20–25 XP bands and 25 maximum. Session 1 awarded 10 unrestricted XP, spent in Session 2 on Grit and Rapid Reaction. Session 2 awards another 10 for a major objective achieved through investigation and deception. The source ruleset is not redistributed. Current totals: 110 starting + 20 earned = 130; 130 spent and 0 available.
+The supplied Standard_Galactica_Ruleset.md, XP Allocation → Session XP (lines3221–3223), establishes 5 /10–15 /20–25 XP bands and 25 maximum. Session 1 awarded 10 unrestricted XP, spent in Session 2 on Grit and Rapid Reaction. Session 2 awards another 10 for a major objective achieved through investigation and deception. Session 3 remains open, with no award yet. The source ruleset is not redistributed. Current totals: 110 starting + 20 earned = 130; 130 spent and 0 available.
 
-Weapon combat profiles are adopted EotE slugthrower profiles, with campaign-specific calibre/capacity. They are not claimed Fallout game damage conversions. The JSON weapon `cost` field means ammunition per attack, not item value. The played sale and expenses are itemized in docs/references/ling-session-01.md; no loot remains awaiting sale.
+Weapon combat profiles are adopted EotE slugthrower profiles, with campaign-specific calibre/capacity. They are not claimed Fallout game damage conversions. Ordinary firearm supply now uses Stocked/Low/Critical/Empty. Magazine capacity sets replenishment cost, not a per-attack expenditure. The played sale and expenses are itemized in docs/references/ling-session-01.md; no loot remains awaiting sale.
 
 Public summaries contain played events and disclosed information only. Private narrator plans, full transcripts and raw source documents remain local.
 
 ## Ling — release 3.0.0
 
-Human creation: EotE core pp.48,80,92–94. Gunslinger career skills and talents: Fly Casual pp.30–33. Published row/column placement retained; campaign vertical prerequisites replace connections. Core pp.210–211 govern two-weapon attacks. Each participating pistol expends one round under the tracked-ammunition campaign rule. The primary sourcebooks are not redistributed.
+Human creation: EotE core pp.48,80,92–94. Gunslinger career skills and talents: Fly Casual pp.30–33. Published row/column placement retained; campaign vertical prerequisites replace connections. Core pp.210–211 govern two-weapon attacks. P172 supersedes the historical per-pistol round expenditure with abstract supply; both declared firing weapons count as used. The primary sourcebooks are not redistributed.
 
-Pistols use the core slugthrower pistol combat profile (p.160), with a campaign .38 configuration. P092 supersedes the original 12-round capacity: semiautomatic, five-round fixed internal magazines, stripper-clip or loose-round loading. Equipment and 20 caps were the starting allocation, not currency conversion. Current release 3.3.0 records 1,019 caps, 5 rounds in each pistol and 16 loose reserve. Oath 10 uses the solo campaign baseline. No extra XP from backstory or Obligation.
+Pistols use the core slugthrower pistol combat profile (p.160), with a campaign .38 configuration. P092 supersedes the original 12-round capacity: semiautomatic, five-round fixed internal magazines, stripper-clip or loose-round loading. Equipment and 20 caps were the starting allocation, not currency conversion. Historical release 3.3.0 recorded 1,019 caps and 26 total rounds. Release 3.5.0 records 38 caps and both pistols Stocked; existing spare supplies retain replenishment credit in the narrator ledger. Oath 10 uses the solo campaign baseline. No extra XP from backstory or Obligation.
 
 ## Session 2 and TJ references
 

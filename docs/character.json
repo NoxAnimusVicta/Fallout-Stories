@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "ling-3.4.0",
+  "release": "ling-3.5.0",
   "character": {
     "id": "ling",
     "name": "Ling",
@@ -395,8 +395,6 @@
         "hardPoints": 0,
         "ammo": ".38 Round",
         "capacity": 5,
-        "loaded": 5,
-        "cost": 1,
         "reload": "internal magazine",
         "auto": false,
         "qualities": "None",
@@ -405,7 +403,9 @@
         "value": 20,
         "action": "Semiautomatic",
         "conditionStep": "undamaged",
-        "ammoStatus": "Ready"
+        "supply": "Stocked",
+        "ready": true,
+        "loadedOnly": false
       },
       {
         "id": "ling-pipe-2",
@@ -420,8 +420,6 @@
         "hardPoints": 0,
         "ammo": ".38 Round",
         "capacity": 5,
-        "loaded": 5,
-        "cost": 1,
         "reload": "internal magazine",
         "auto": false,
         "qualities": "None",
@@ -430,12 +428,11 @@
         "value": 20,
         "action": "Semiautomatic",
         "conditionStep": "undamaged",
-        "ammoStatus": "Ready"
+        "supply": "Stocked",
+        "ready": true,
+        "loadedOnly": false
       }
     ],
-    "ammo": {
-      ".38 Round": 16
-    },
     "inventory": [
       {
         "name": "Patched charcoal suit, shirt, tie and leather boots",

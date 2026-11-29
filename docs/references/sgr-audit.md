@@ -1,3 +1,7 @@
+# Current status — release 3.5.0
+
+The P151 audit below is a dated audit baseline, not Ling's current checkpoint. Later accepted [current rules](current-rules.md) supersede its individual firearm-round accounting and add paired Auto-fire. Session 3 is open on 8 January 2275 at 08:00; 38 caps, no wounds or strain, 19 cigarettes, 0 available XP, both pistols Stocked. Earlier balances and migration statements below describe P151 only. The complete SGR audit itself is preserved.
+
 # SGR audit — P151
 
 Review date: 29 November 2026. Fiction remains 2 January 2275, 08:54. This is a full review of the supplied **Standard_Galactica_Ruleset.md**, not a claim that every Star Wars item has been converted or that every external citation has been independently revalidated. Exact source fingerprint and section inventory are retained locally in `source/sgr-audit-manifest.json`. The separate `SGR_Stat_Blocks.md` exists in Downloads; its contents are a separate source, not included in this full-ruleset coverage claim.

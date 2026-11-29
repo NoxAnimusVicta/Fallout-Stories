@@ -1,6 +1,6 @@
 # Current Fallout campaign rules
 
-Audited P151 against the complete supplied SGR; release 3.3.0. Ronin-specific examples below are historical and do not describe Ling. This document and SPECIAL clarifications supersede conflicting wording in the bundled base conversion PDF. The economy PDF and 668-item source roster retain baseline price provenance; SGR EDI governs new transactions. No Star Wars currency/prices or Force rules are imported.
+SGR audit P151, updated through P175; release 3.5.0. Ronin-specific examples below are historical and do not describe Ling. This document and SPECIAL clarifications supersede conflicting wording in the bundled base conversion PDF. The economy PDF and 668-item source roster retain baseline price provenance; SGR EDI governs new transactions. No Star Wars currency/prices or Force rules are imported.
 
 ## Latest accepted rules
 
@@ -12,7 +12,7 @@ Audited P151 against the complete supplied SGR; release 3.3.0. Ronin-specific ex
 - SPECIAL is doubled display only. Blade Technique uses Agility for checks AND Melee damage contribution. Both Piloting skills use Perception. See [SPECIAL clarifications](special.md).
 - Personal Destiny refreshes at gameplay-session start only. No shared pool, flip, reload refresh or session-end refill.
 - Distinct Personal/Vehicle range bands; weapon range scale and damage scale are independent. Power armor silhouette 2, personal movement, vehicle Armour/hull. Each 10 Pierce ignores 1 Armour; lesser Pierce does not. After Armour blocks 10 damage per point, positive remainder rounds UP to whole hull trauma (Armour 1: 11–19 damage causes 1 hull trauma).
-- Track loaded ammunition separately from shared reserves. Ordinary attacks spend their ammo cost even on a miss; each pistol committed to a dual attack spends one round even if the second hit is not activated.
+- P172 supersedes individual ordinary-firearm round tracking: use the abstract ammunition supply and shared-reserve rules below. Magazine capacity remains the pricing unit; attack rolls can represent multiple shots.
 
 - Ling’s pistols: semiautomatic, five-round fixed internal magazines. Each reload takes one action with loose rounds or one maneuver with a prepared stripper clip, freeing a hand as necessary. No prepared clips owned.
 - P095 accepted campaign extension: a sudden draw and attack against unsuspecting targets can grant one surprise attack before initiative with one Boost, even without a prior Stealth check. Quick Strike stacks and remains eligible in the first initiative round against a target that has not acted. This extends the written SGR stealth ambush rule; it does not grant repeated surprise during an ongoing fight.
@@ -35,7 +35,7 @@ Ronin: Brawn 2, Agility 3, Intellect 2, Cunning 2, Willpower 3, Presence 2, Luck
 
 Talent grids retain vertical progression: any top-row talent may be bought; deeper talents require the one directly above. No horizontal or diagonal unlocks. Ranked instances are separate purchases. Dedication grants its stated increase directly, without an additional training gate.
 
-Retained foundations: silhouette-2 power armor, whole penetrating hull trauma rounded upward, suit physical characteristics, tracked ammunition, monthly stimpak diminishing returns, existing radiation and chem dependence. The bundled base conversion preserves those foundations; the sections below supply the adopted systems.
+Retained foundations: silhouette-2 power armor, whole penetrating hull trauma rounded upward, suit physical characteristics, abstract firearm supply (P172; limited ordnance remains counted), monthly stimpak diminishing returns, existing radiation and chem dependence. The bundled base conversion preserves those foundations; the sections below supply the adopted systems.
 
 Excluded by explicit Fallout decisions: Force content, SGR orthogonal talent adjacency, automatic conversion of credits to caps, and narrative-only launcher ammunition. Component targeting, Multi-Scale on explicitly qualified profiles, monthly stimpak resets, EDI, Obligation growth, reputation and operations are active SGR systems. See [SGR Audit](sgr-audit.md) for coverage, contradictions and conversion boundaries.
 
@@ -127,7 +127,7 @@ Personal weapons: minor adds 1 Setback; moderate upgrades difficulty once; major
 
 Repair one step at a time: minor to undamaged Average Mechanics; moderate to minor Hard; major to moderate Daunting; destroyed to major Daunting upgraded once, only if recoverable. Missing tools/facilities add appropriate Setback. Success restores that step. Materials use 5%, 15%, 30% or 60% of the intact item's established campaign value respectively; specialist labor uses the existing Fallout economy service basis. These percentages come from SGR, not Fallout game prices. Quote time and total cost before work; do not import SGR's flat credit labor fees.
 
-Vehicles and power armor keep their existing hull, system strain and critical tracks. Track structural condition separately when an established incident damages the structure. Personal-armor soak-loss rules do not reduce vehicle Armour. P148 supersedes the former deferral: apply the condition triggers, category-specific penalties and overhaul rules in Condition.md; retain separate hull/system/critical tracks.
+Vehicles and power armor keep their existing hull, system strain and critical tracks. Track structural condition separately when an established incident damages the structure. Personal-armor soak-loss rules do not reduce vehicle Armour. P148 supersedes the former deferral: apply the condition triggers, category-specific penalties and overhaul rules in condition.md; retain separate hull/system/critical tracks.
 
 Assets can include property, vehicles, power armor and managed enterprises. Training expenses include agreed food, shelter, instructors, supplies and maintenance. Managers may run assets during training; no free profits are invented for an asset without established income, operating costs and a named manager. SGR operations and territorial systems govern applicable projects; monetary and planetary-scale inputs require explicit Fallout calibration, not credit-to-cap substitution. Owning a business is distinct from governing territory. See the audit for detailed scope and unresolved source parameters.
 
@@ -144,7 +144,7 @@ The civilian TJ price table in [Vehicle Prices](vehicle-prices.md) is adopted. P
 
 ## P148 — Condition and vehicle prices
 
-[Condition](condition.md) now governs condition effects and price grades. Vehicle Prices.md and Military Vehicle Price Proposals.md contain the adopted recalculated benchmarks; their former three-tier tables are superseded.
+[Condition](condition.md) now governs condition effects and price grades. Vehicle Prices.md and military-vehicle-prices.md contain the adopted recalculated benchmarks; their former three-tier tables are superseded.
 
 ## P151 — Combat, weight and reference corrections
 
@@ -161,3 +161,36 @@ Carry capacity is Strength/2 × 15 kg: Ling 30 kg. SGR equipment encumbrance con
 Use the SGR critical table, including Discouraging Wound removing a point from that character’s personal Destiny pool. Slowed Down moves the next individual turn to the end of allied turns; it does not enable slot swapping. A Triumph includes a Success and a Despair includes a Failure for cancellation; their separate events never cancel each other.
 
 No Force powers, Star Wars materials or technology are created by a reskin. Robots, implants and cloning use relevant SGR procedures when supported by actual Fallout facilities and researched profiles; ordinary biological healing for the agreed infiltrator synth remains unchanged. Ballistic attacks and flamethrowers cannot be Reflected.
+
+## P162 — Paired Auto-fire adopted
+
+Player approved the repeating paired-hit house rule after the P159/P161 balance studies. Both one-handed weapons must have Auto-fire and be declared firing automatically. Make one combined attack, with the normal two-weapon difficulty increase plus the Auto-fire increase (not upgrades). A successful check hits with the primary weapon. Activate the secondary weapon's initial hit for its normal cost: 2 Advantage or a Triumph; an applicable Paired Weapons attachment reduces that initial Advantage cost to1.
+
+Once both initial hits are activated, each further2Advantage spent on paired Auto-fire produces one additional hit from EACH weapon. Repeat while sufficient symbols remain; no once-per-attack cap. Each hit uses its own weapon's damage plus the check's net Successes, and applies soak separately. No double spending the same symbols. Paired activations cost2Advantage: automatic extension of individual activation-cost reductions to paired activations is not adopted. Ordinary single-weapon Auto-fire remains available under its normal rules. Specific future interactions involving reduced costs or Triumph spending on paired activations must be resolved explicitly rather than silently discounted.
+
+P172 supersedes the former ten-round expenditure and ten-loaded-round prerequisite for ordinary automatic firearms. Use abstract firearm supply below; both weapons declared firing count as used regardless of secondary-hit activation. Guns Blazing removes the normal two-weapon difficulty increase for its stated2strain, not the Auto-fire increase. Applies equally to PCs and NPCs.
+
+This adopts the combat interaction only, not the proposed Type80 purchase/profile, attachments, talents or upgrades. Ling's current pipe pistols are unchanged and lack Auto-fire. The two Superior interpretations in the P161 study are sensitivity cases, not both adopted rules; settle that specific source conflict before acquiring the relevant equipment. Included in release 3.5.0.
+
+
+## P172 — Abstract firearm ammunition and shared-reserve exhaustion
+
+Accepted P171 proposal with the player's P172 correction. Supersedes conflicting ordinary-firearm round tracking and fixed Auto-fire expenditure in older references. This is campaign homebrew, not a claim that all these mechanics are printed EotE rules. Historical ammunition expenditures are not rewritten.
+
+Per-firearm supply states: Stocked, Low, Critical, Empty. Ammo complications cost one Despair at Stocked; two Threat or one Despair at Low; one Threat or one Despair at Critical. Empty cannot fire until supplied. Symbols must actually be spent on ammunition; rolling Despair alone does not automatically deplete ammo or also apply another Despair consequence. The attack already rolled resolves normally.
+
+After a firefight, each firearm actually fired loses one supply step, stopping at Empty. Buying one full magazine's worth of its ammunition restores one step at the applicable ammunition retail price/EDI. Buying supplies requires actual access; no automatic purchase or remote replenishment. Guns merely drawn incur no charge. Both guns declared firing in a dual attack count even if the secondary hit was not activated. Replenishment cost is capacity times unit price for each firearm, not per hit or per attack. Ling's five-round .38 pistols each cost five rounds' worth per restored step. Finding compatible supplies can replenish instead of buying; resolve the amount when acquired.
+
+Ordinary Threat ammo complication: the affected gun runs dry and advances one supply step; reload at its established cost if reserves remain. At Critical, this makes it Empty. At Stocked, a Despair ammo complication ordinarily makes the affected gun Low and forces a reload.
+
+P172 exception: when already Low or Critical, spending a Despair on ammunition exhausts the compatible shared reserve outright. Every gun of that ammunition type declared firing in that attack becomes Empty. This includes both pistols in a dual attack even if the secondary hit was not activated. Other ammunition types are unaffected.
+
+A compatible gun not fired in that attack retains any ammunition already loaded, but becomes Critical with NO spare reserve. It may still fire; its next ammo complication empties it, and it cannot reload from the exhausted reserve. An already-empty gun gains nothing. This loaded-only Critical state is the sole extra flag needed to distinguish ammunition in a gun from shared spares; no exact chamber/round count is introduced. Switching guns or reloading does not restore supply. Do not charge an unfired fallback gun a post-fight step merely because this shared-reserve consequence marked it Critical.
+
+Example: both .38 pipe pistols Low, dual attack, ammunition Despair -> both Empty, no .38 reserve. If only pistol A was fired, A is Empty; loaded pistol B remains usable at Critical, with no .38 reload available. A Threat spend at Low instead advances the affected gun to Critical under the ordinary rule.
+
+Grenades and explicitly limited-use ordnance remain individually counted. Existing reload action/maneuver costs remain; a reload changes ready-to-fire status, not supply grade. Auto-fire/paired-hit difficulty and Advantage rules remain, but individual round expenditure does not. Earlier balance studies assumed tracked ammunition; their economic/reload conclusions are not a validation of this amendment.
+
+Migration P175: both previously loaded pistols enter the new system Stocked and ready. The sixteen already-owned spare .38 rounds are retained as prepaid replenishment credit, equivalent to three five-round supply steps plus one round toward the next. Credit is consumed only when replenishing, never per shot. It represents carried supplies and is lost if their compatible shared reserve is exhausted. No caps, time, XP or retroactive charges are applied. Historical round counts remain historical evidence, not active shot counters.
+
+Session 3 remains open at 8 January 2275, 08:00. No session-end XP award, Obligation growth or extra Destiny refresh has occurred. Rules documentation and app updates do not end a session.
