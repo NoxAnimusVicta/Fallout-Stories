@@ -33,7 +33,7 @@ The Bishop family’s TJ branch owes Ling **one future service of comparable wei
 
 Wounds **2/12** after one completed night’s rest healed 1 wound. Strain **0/13**: sleep cleared the previous 3, the El Rey encounter’s 2 were recovered, and the capture’s 2 were cleared by a Simple Cool check with 3 Successes. No critical injury, radiation, new medical treatment or new wound. Destiny **1/1**; session closure does not refresh it.
 
-No ammunition spent in Session 2: **5/5 each pistol + 16 loose reserve = 26 total**. Both semiautomatic .38 pistols are holstered and mechanically undamaged. No prepared stripper clips. Suit cut and bloodstaining remain cosmetic. Cigarette pack opened, three used; original count unspecified. Working lighter carried. Partial vodka remains in the rented room. One opened beer is at the bar. No pouch remains in inventory, and no property, vehicle or power armor is owned.
+No ammunition spent in Session 2: **5/5 each pistol + 16 loose reserve = 26 total**. Both semiautomatic .38 pistols are holstered and mechanically undamaged. No prepared stripper clips. Suit cut and bloodstaining remain cosmetic. Cigarette pack: 20 originally, three smoked, **17 remaining**. Working lighter carried. Partial vodka remains in the rented room. One opened beer is at the bar. No pouch remains in inventory, and no property, vehicle or power armor is owned.
 
 ## Played outcome
 

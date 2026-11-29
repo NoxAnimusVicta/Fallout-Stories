@@ -492,7 +492,9 @@
         "category": "Consumables",
         "location": "On you",
         "value": 12,
-        "notes": "Opened pack; three cigarettes used. Initial pack count was not established."
+        "notes": "20-cigarette pack; 3 smoked, 17 cigarettes remaining.",
+        "cigarettesRemaining": 17,
+        "packSize": 20
       },
       {
         "id": "ling-lighter",
