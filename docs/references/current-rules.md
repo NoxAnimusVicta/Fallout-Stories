@@ -1,6 +1,6 @@
 # Current Fallout campaign rules
 
-SGR audit P151, updated through P175; release 3.5.0. Ronin-specific examples below are historical and do not describe Ling. This document and SPECIAL clarifications supersede conflicting wording in the bundled base conversion PDF. The economy PDF and 668-item source roster retain baseline price provenance; SGR EDI governs new transactions. No Star Wars currency/prices or Force rules are imported.
+SGR audit P151, updated through P225; release 3.6.0. Ronin-specific examples below are historical and do not describe Ling. This document and SPECIAL clarifications supersede conflicting wording in the bundled base conversion PDF. The economy PDF and 668-item source roster retain baseline price provenance; SGR EDI governs new transactions. No Star Wars currency/prices or Force rules are imported.
 
 ## Latest accepted rules
 
@@ -8,13 +8,13 @@ SGR audit P151, updated through P175; release 3.5.0. Ronin-specific examples bel
 
 - All otherwise unspent Advantage outside combat recovers 1 strain each unless the player specifies otherwise. Includes the end-of-encounter recovery check; replaces, does not stack with, its older two-Advantage rate. Minimum strain 0. In combat, the player chooses spends.
 - After an encounter, make one Simple Cool or Discipline check: recover 1 strain per Success, plus the default above. Adequate full sleep clears strain; a session boundary or drink does not.
-- Session XP: 5 for management/downtime; 10–15 for significant combat/objectives; 20–25 for exceptional sessions; 25 gameplay maximum. No XP per die roll, kill or message. Training awards stay in separate ledgers. Ling Sessions 1 and 2 each award 10 unrestricted XP once. Session 1 XP paid for Grit and Rapid Reaction; Session 2 XP subsequently paid for Improved Quick Draw D2; 0 available, 130 total and 130 spent. Ronin’s separate historical award does not transfer.
+- Session XP: 5 for management/downtime; 10–15 for significant combat/objectives; 20–25 for exceptional sessions; 25 gameplay maximum. No XP per die roll, kill or message. Training awards stay in separate ledgers. Ling Sessions 1 and 2 each award 10 unrestricted XP once. Session 1 XP paid for Grit and Rapid Reaction; Session 2 XP subsequently paid for Improved Quick Draw D2; Session 3 awards 10 XP at closure: 10 available, 140 total and 130 spent. Ronin’s separate historical award does not transfer.
 - SPECIAL is doubled display only. Blade Technique uses Agility for checks AND Melee damage contribution. Both Piloting skills use Perception. See [SPECIAL clarifications](special.md).
 - Personal Destiny refreshes at gameplay-session start only. No shared pool, flip, reload refresh or session-end refill.
 - Distinct Personal/Vehicle range bands; weapon range scale and damage scale are independent. Power armor silhouette 2, personal movement, vehicle Armour/hull. Each 10 Pierce ignores 1 Armour; lesser Pierce does not. After Armour blocks 10 damage per point, positive remainder rounds UP to whole hull trauma (Armour 1: 11–19 damage causes 1 hull trauma).
 - P172 supersedes individual ordinary-firearm round tracking: use the abstract ammunition supply and shared-reserve rules below. Magazine capacity remains the pricing unit; attack rolls can represent multiple shots.
 
-- Ling’s pistols: semiautomatic, five-round fixed internal magazines. Each reload takes one action with loose rounds or one maneuver with a prepared stripper clip, freeing a hand as necessary. No prepared clips owned.
+- Ling’s pistols: semiautomatic, five-round fixed internal magazines. P191 clarification: a mechanically required reload takes one maneuver per pistol, freeing a hand as necessary; narrative reloads within ordinary abstract combat impose no separate action or supply cost. No prepared clips owned.
 - P095 accepted campaign extension: a sudden draw and attack against unsuspecting targets can grant one surprise attack before initiative with one Boost, even without a prior Stealth check. Quick Strike stacks and remains eligible in the first initiative round against a target that has not acted. This extends the written SGR stealth ambush rule; it does not grant repeated surprise during an ongoing fight.
 
 ## Adopted training, injury and recovery framework
@@ -51,7 +51,7 @@ No skills derive from Luck. Luck training XP can only improve Luck. Raising it f
 
 Purchased cybernetic augmentation costs 1 effective Luck per implant, minimum 0; base Luck before implant penalties limits implant count. Track base Luck, implant penalties and effective Luck separately. Further characteristic advancement raises base Luck at its normal new-base-rank cost. It can offset penalties; it does not create a separate cheap effective-rank advancement track. Ronin's native synth body carries no implant penalty.
 
-Obligation uses SGR narrative pressure, not EotE strain penalties. At session start roll d100 against cumulative obligation ranges, choose a Focused Obligation, or take Breathing Room when permitted. At session end a triggered/focused obligation resets to 5; every other obligation grows by 5. A clean roll or skipped roll grows every obligation by 5. Do not skip when the resulting total would reach 100. Active threads gain complications rather than duplicate threads. Removal requires resolving the narrative source. Types and new obligations are agreed through play. P151 preserves the recorded Loyalty 10 as the migration baseline; no retroactive growth or reroll of closed sessions. Apply growth from the next session onward.
+Obligation uses SGR narrative pressure, not EotE strain penalties. At session start roll d100 against cumulative obligation ranges, choose a Focused Obligation, or take Breathing Room when permitted. At session end a triggered/focused obligation resets to 5; every other obligation grows by 5. A clean roll or skipped roll grows every obligation by 5. Do not skip when the resulting total would reach 100. Active threads gain complications rather than duplicate threads. Removal requires resolving the narrative source. Types and new obligations are agreed through play. The P151 Loyalty baseline was superseded by the agreed Old Life thread. Preserve historical rolls without retroactive triggers; apply the current thread’s growth at each session boundary.
 
 Record Luck and Destiny remaining/maximum on the companion. NPC pools remain GM records. Session refreshes and spends are recorded by the GM; the player companion remains read-only.
 
@@ -191,6 +191,31 @@ Example: both .38 pipe pistols Low, dual attack, ammunition Despair -> both Empt
 
 Grenades and explicitly limited-use ordnance remain individually counted. Existing reload action/maneuver costs remain; a reload changes ready-to-fire status, not supply grade. Auto-fire/paired-hit difficulty and Advantage rules remain, but individual round expenditure does not. Earlier balance studies assumed tracked ammunition; their economic/reload conclusions are not a validation of this amendment.
 
-Migration P175: both previously loaded pistols enter the new system Stocked and ready. The sixteen already-owned spare .38 rounds are retained as prepaid replenishment credit, equivalent to three five-round supply steps plus one round toward the next. Credit is consumed only when replenishing, never per shot. It represents carried supplies and is lost if their compatible shared reserve is exhausted. No caps, time, XP or retroactive charges are applied. Historical round counts remain historical evidence, not active shot counters.
+Historical migration P175 was superseded by P199: the old sixteen-round credit is not a second usable reserve. Both pistols were restocked for 30 caps on 8 January and remain Stocked.
 
-Session 3 remains open at 8 January 2275, 08:00. No session-end XP award, Obligation growth or extra Destiny refresh has occurred. Rules documentation and app updates do not end a session.
+## P191 — Narrative reload clarification
+
+Player clarification supersedes the older loose-round full-action pistol reload. Ordinary narrated shooting/reloading is part of abstract combat and creates no extra reload cost or supply loss without a mechanical ammunition complication. A mechanically required pipe-pistol reload takes one maneuver per pistol. End-of-firefight supply accounting remains unchanged. Narrative shot volume grants neither Auto-fire nor automatic cover reduction. No combat roll or expenditure resolved during this correction.
+
+
+## P192 — Player/author clarification: room 3 opener
+
+Supersedes P190/P191 refusal of an opening attack in this scene. Ling fires through the closed timber door before initiative; Pacheco is anticipating attempted entry and receives no preceding action. Resolve one combined pistol attack, Quick Strike eligible, then initiative. Narrative reload has no extra cost. Door/unseen position imposes two Setback total, not additional invented room cover. This specific adjudication does not establish universal automatic surprise whenever a combatant is defensive or cannot see an attacker. No rolls or resource changes occurred in the clarification exchange.
+
+
+## P199 — Reserve abstraction correction
+
+Supply grade already represents ammunition reserves. Ordinary narrative reloads do not reduce it. Supersedes P175 active sixteen-round prepaid credit and P198 offer to draw from it: retain that count only as migration history, never a second usable reserve or reimbursement. Restock after a firefight costs one magazine-equivalent per used gun to restore its lost supply step. Ling purchased both .38 replenishments for30caps P199,Low toStocked. Separate looted ammunition may still be sold or applied as actual new supply; no per-shot tracking revived.
+
+
+## Obligation — active threads
+
+Numerical Obligations represent specific unresolved plot threads, not abstract personality traits. Ling’s Old Life: Denver Triad is separate from the Shi-backed Red Dragon in TJ. Loyalty remains a trait. The Bishop favour is owed to Ling and is not his Obligation.
+
+Apply SGR session processing: untriggered threads grow by 5 at session end; a triggered thread resets to 5 while others grow. No strain-threshold penalty. Session 3 closes with Old Life at 15. No new encounter or retroactive trigger is created by this accounting.
+
+## Weather and session boundaries
+
+TJ weather follows the region’s seasonal pattern, with consistent conditions and passage of fronts between scenes. Radiation storms are separate from ordinary rain; nearby contaminated regions can affect TJ under suitable conditions. Most weather remains ordinary. Shelter and exposure avoidance matter; established radiation and chem rules apply without importing videogame damage rates. Future forecasts remain narrator material.
+
+Routine downtime ends with Ling waking the following morning unless otherwise requested. Full app/documentation update requests end the session unless the player explicitly keeps it open. Session 3 ended at 12 January 2275, 07:30: 10 XP awarded, no training XP, no next-session Destiny refresh. Days spent drinking are not separate sessions.

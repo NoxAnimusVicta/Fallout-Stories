@@ -16,7 +16,7 @@ Normal imports: manufactured guns, ammunition, chems, cigarette packs and replac
 | Essential major import | Applicable import price ×2 |
 | Property | Baseline × (11−EDI)/5; baseline EDI6 |
 
-Condition then applies once, followed by seller disposition for a purchase. See Condition.md. At sale, do not discount the market ceiling for friendship and then negotiate it again; use the market value and selling rules. Rare status requires an actual rarity assignment, not price alone. Round the final total to nearest cap, halves up. Quote quantity and condition before commitment.
+Condition then applies once, followed by seller disposition for a purchase. See condition.md. At sale, do not discount the market ceiling for friendship and then negotiate it again; use the market value and selling rules. Rare status requires an actual rarity assignment, not price alone. Round the final total to nearest cap, halves up. Quote quantity and condition before commitment.
 
 Historical receipts and already-posted bounties remain fixed. A pre-existing local quote can be transported between markets only after recording its source location, category and condition and reversing its original multiplier. Vehicle Serviceable values and district home prices are local finished quotes, not raw catalogue bases. No additional military retail markup is added to them. For a new vehicle quote use the source local price × destination/source EDI factor for the same category/condition.
 
@@ -45,3 +45,26 @@ Restricted acquisition uses Streetwise with location modification: EDI1–2 upgr
 Use Fallout cap inputs with SGR materials, skill and EDI procedures. When a service already has a final local tariff, retain that provenance and do not apply EDI again. At a new location apply the ratio of destination/source multipliers. Condition materials use the intact New-equivalent base and the item's import/local category; labor uses standard-import EDI and the quoted craftsman's rate. Do not charge both a flat job labor tariff and hourly labor for the same work.
 
 Operations founding costs and ordinary supplies use import EDI; property/leases use inverse property EDI. Criminal operation revenue uses import EDI; applicable legitimate location-based revenue uses property EDI. Each project must identify its baseline and whether quoted NET already includes staff, supplies and manager costs. Unconverted Star Wars fees are not cap quotes.
+
+## P153 — Player approval
+
+Player explicitly approved TJ general EDI5 and district values: Zona Río4; Centro5; Otay5; Zona Norte6; La Mesa6; Playas6; El Canal7. These are now established campaign ratings. Use the district rating when the location is known and general5 otherwise. The published 3.3.0 reference already contains these numerical values; this entry records subsequent approval, not a price or resource change. No time advanced.
+
+
+## Current Last Resort tariffs — Centro, EDI 5
+
+| Purchase | Caps |
+|---|---:|
+| Room, one night | 12 |
+| Beer | 15 |
+| Grilled radroach meal | 21 |
+| Purified water, 250 mL glass | 20 |
+| Packaged purified water | 60 |
+| Cigarettes, pack of 20 | 36 |
+| Vodka bottle | 15 |
+
+These are final local prices; do not apply EDI twice. Lodging uses the property formula: 10 × (11−5)/5 = 12. The room correction applies after the already-paid 8 January night; historical 10-cap receipts remain unchanged. Other listed retail prices use Centro’s import factor of 1.
+
+The glass price is the agreed bulk-water tariff, not a measurement of a Fallout tin. Estimated delivered bulk supply costs 1,200 caps per 20 L: 15 caps of water per 250 mL serving, sold for 20. The 5-cap difference is gross margin before other overheads, not guaranteed net profit. This is a campaign estimate with EDI already included; the withdrawn 10-cap glass is not an active price.
+
+One meal, five beers, one glass of purified water and one room night cost 128 caps per day. Three days cost 384; one cigarette pack adds 36, for 420 total. No new purchase occurs merely by consulting this table.

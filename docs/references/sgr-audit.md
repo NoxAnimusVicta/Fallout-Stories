@@ -1,6 +1,6 @@
-# Current status — release 3.5.0
+# Current status — release 3.6.0
 
-The P151 audit below is a dated audit baseline, not Ling's current checkpoint. Later accepted [current rules](current-rules.md) supersede its individual firearm-round accounting and add paired Auto-fire. Session 3 is open on 8 January 2275 at 08:00; 38 caps, no wounds or strain, 19 cigarettes, 0 available XP, both pistols Stocked. Earlier balances and migration statements below describe P151 only. The complete SGR audit itself is preserved.
+The P151 audit below is historical. Current rules supersede its tracked ammunition, pistol reload cost, Loyalty baseline and migration credit. Session 3 is complete on 12 January at 07:30: 27 caps, 8 cigarettes, 10 available XP, Old Life 15, no wounds or strain, both pistols Stocked. See [Session 3](ling-session-03.md) for current accounting.
 
 # SGR audit — P151
 
