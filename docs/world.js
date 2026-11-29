@@ -20,7 +20,7 @@ function record({name,role,location,preview,detail,label='Your history',art,land
 }
 function peopleView(){
  const groups=new Map();for(const p of people){const key=p.faction||'Independent';if(!groups.has(key))groups.set(key,[]);groups.get(key).push(p);}
- return [...groups].map(([name,members])=>`<details class="social-faction"><summary class="faction-heading"><h2>${esc(name)}</h2><span class="faction-count">${members.length} contacts</span><span class="faction-chevron" aria-hidden="true"></span></summary><div class="faction-body">${members.map(record).join('')}</div></details>`).join('');
+ return [...groups].map(([name,members])=>`<details class="social-faction"><summary class="faction-heading"><h2>${esc(name)}</h2><span class="faction-count">${members.length} ${members.length===1?'contact':'contacts'}</span><span class="faction-chevron" aria-hidden="true"></span></summary><div class="faction-body">${members.map(record).join('')}</div></details>`).join('');
 }
 export function worldRecords(character,section='people'){
  const sections=[['people','People'],['places','Places'],['ongoing','Ongoing']];if(!sections.some(([id])=>id===section))section='people';
