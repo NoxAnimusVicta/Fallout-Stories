@@ -1,8 +1,8 @@
 # Fallout Stories
 
-[Open Ling’s companion](https://noxanimusvicta.github.io/Fallout-Stories/?release=3.7.4#character)
+[Open Ling’s companion](https://noxanimusvicta.github.io/Fallout-Stories/?release=3.8.0#character)
 
-Release **3.7.4** is a compact, read-only character sheet: Character, Talents, Inventory, Social, Assets and Journal. Health, injuries and active effects are in Character. Social uses expandable faction groups with compact contact and favour records inspired by Dragon Ball Stories; Assets holds property and vehicles. Tap talents for their full rules. Ling opens automatically, with his aviator portrait and blue radiation icon.
+Release **3.8.0** is a compact, read-only character sheet: Character, Talents, Inventory, World, Assets and Journal. Health, injuries and active effects are in Character. World contains People grouped by faction, Places with expandable artwork, and Ongoing threads and favours; Assets holds property and vehicles. Tap talents for their full rules. Ling opens automatically, with his aviator portrait and blue radiation icon.
 
 Current checkpoint: **12 January 2275, 7:30 AM**, The Last Resort. **27 caps; 0/12 wounds; 0/13 strain; 0 available XP; 8 cigarettes.** Both pistols are Stocked. Session 3 is complete: 10 XP awarded; Old Life: Denver Triad is 15. Destiny remains 1/1; the next session has not started. No resources are changed by viewing the sheet.
 

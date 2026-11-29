@@ -1,0 +1,9 @@
+.world-view{max-width:960px;min-width:0}
+.world-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:22px;border-bottom:1px solid var(--line)}
+.world-tabs a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:12px 6px;text-decoration:none;color:var(--muted);border-bottom:3px solid transparent;font-size:.85rem;font-weight:600;text-transform:uppercase;letter-spacing:.035em}
+.world-tabs a[aria-current=page]{color:var(--green);border-color:var(--green);background:#14ff1714}
+.world-art{display:block;width:100%;padding:0;border:0;background:none;border-radius:3px;overflow:hidden}
+.world-art:hover{background:none}
+.social-portrait.world-landscape{max-width:none}
+.social-portrait figcaption{font-size:.75rem;color:var(--muted);margin-top:7px}
+@media(max-width:400px){.world-tabs a{font-size:.75rem;letter-spacing:0}}
