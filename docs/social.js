@@ -1,13 +1,13 @@
 // Player-known contacts only. Unrevealed NPC profiles stay outside the companion.
 const contacts = [
  {name:'Emilio Vargas', faction:'Bishop family', role:'Collections representative', location:'TJ branch', preview:'Your contact from the Rivas handover.', detail:'Accepted the 800-cap settlement in exchange for a comparable future service from the TJ branch, arranged through Vern.'},
- {name:'Vern', role:'Broker', location:'The Last Resort · Centro', preview:'Owner of The Last Resort and your contact for the Bishop favour.', detail:'Handled the Bishop business after you delivered Esteban Rivas. The favour is arranged through him.'},
+ {name:'Vern', art:'./assets/vern.jpg', role:'Broker', location:'The Last Resort · Centro', preview:'Owner of The Last Resort and your contact for the Bishop favour.', detail:'Handled the Bishop business after you delivered Esteban Rivas. The favour is arranged through him.'},
  {name:'Marta', role:'Local contact', location:'Cockfighting yard · La Mesa', preview:'Provided the lead that took you to Pacheco.', detail:'You left Pacheco’s watch with her for Beto to cover the damage, along with 10 caps for delivery.'},
  {name:'Armería Duarte', role:'Weapons dealer', location:'Centro', preview:'A local shop for selling weapons and replenishing ammunition.', detail:'Bought the recovered 10mm pistol and ammunition. You restocked both pipe pistols here.'}
 ];
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function record({name,role,location,preview,detail,label}) {
- return `<details class="social-record"><summary class="social-summary"><span class="social-role">${esc(role)}</span><h3>${esc(name)}</h3>${location?`<span class="social-context">${esc(location)}</span>`:''}<span class="social-preview">${esc(preview)}</span><span class="social-chevron" aria-hidden="true"></span></summary><div class="social-detail"><h4>${esc(label||'Your history')}</h4><p>${esc(detail)}</p></div></details>`;
+function record({name,role,location,preview,detail,label,art}) {
+ return `<details class="social-record"><summary class="social-summary"><span class="social-role">${esc(role)}</span><h3>${esc(name)}</h3>${location?`<span class="social-context">${esc(location)}</span>`:''}<span class="social-preview">${esc(preview)}</span><span class="social-chevron" aria-hidden="true"></span></summary><div class="social-detail">${art?`<figure class="social-portrait"><img src="${esc(art)}" alt="${esc(name)} at The Last Resort" loading="lazy" width="853" height="1280"></figure>`:''}<h4>${esc(label||'Your history')}</h4><p>${esc(detail)}</p></div></details>`;
 }
 export function socialRecords(favours=[]) {
  const groups=new Map();
