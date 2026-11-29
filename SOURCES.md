@@ -21,7 +21,7 @@ The Pip-Boy phosphor accent is RGB (20, 255, 23), #14ff17, obtained by rounding 
 
 ## Session 1 advancement and state
 
-The supplied Standard_Galactica_Ruleset.md, XP Allocation → Session XP (lines3221–3223), establishes 5 /10–15 /20–25 XP bands and 25 maximum. Session 1 awarded 10 unrestricted XP, spent in Session 2 on Grit and Rapid Reaction. Session 2 awards another 10 for a major objective achieved through investigation and deception. Session 3 awards 10 for the Pacheco combat and completed bounty; downtime is included, not a separate award. The source ruleset is not redistributed. Current totals: 110 starting + 30 earned = 140; 130 spent and 10 available.
+The supplied Standard_Galactica_Ruleset.md, XP Allocation → Session XP (lines3221–3223), establishes 5 /10–15 /20–25 XP bands and 25 maximum. Session 1 awarded 10 unrestricted XP, spent in Session 2 on Grit and Rapid Reaction. Session 2 awards another 10 for a major objective achieved through investigation and deception. Session 3 awards 10 for the Pacheco combat and completed bounty; downtime is included, not a separate award. The source ruleset is not redistributed. Current totals: 110 starting + 30 earned = 140; 140 spent and 0 available after purchasing Quick Strike C2 for 10 XP.
 
 Weapon combat profiles are adopted EotE slugthrower profiles, with campaign-specific calibre/capacity. They are not claimed Fallout game damage conversions. Ordinary firearm supply now uses Stocked/Low/Critical/Empty. Magazine capacity sets replenishment cost, not a per-attack expenditure. The played sale and expenses are itemized in docs/references/ling-session-01.md; no loot remains awaiting sale.
 

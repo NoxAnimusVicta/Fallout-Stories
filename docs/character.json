@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "ling-3.6.0",
+  "release": "ling-3.6.1",
   "character": {
     "id": "ling",
     "name": "Ling",
@@ -328,10 +328,10 @@
     "rads": 0,
     "criticalInjuries": "",
     "caps": 27,
-    "xp": 10,
+    "xp": 0,
     "totalXp": 140,
     "earnedXp": 30,
-    "spentXp": 130,
+    "spentXp": 140,
     "destinyRemaining": 1,
     "destinyMaximum": 1,
     "obligation": 15,
@@ -348,9 +348,9 @@
       {
         "id": "B1",
         "name": "Quick Strike",
-        "rank": 1,
-        "cost": 5,
-        "notes": "Add one Boost to combat checks against a target that has not yet acted in this encounter. Not a bonus that resets every round."
+        "rank": 2,
+        "cost": 15,
+        "notes": "Add one Boost per rank (two Boost at rank 2) to combat checks against a target that has not acted yet this encounter. Does not reset each round."
       },
       {
         "id": "A1",
@@ -379,7 +379,8 @@
       "D1",
       "A1",
       "C1",
-      "D2"
+      "D2",
+      "C2"
     ],
     "weapons": [
       {

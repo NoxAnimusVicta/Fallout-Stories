@@ -40,3 +40,7 @@ Both .38 pipe pistols are **Stocked and undamaged**, with holsters beside the be
 Marta’s lead took Ling to Pacheco in room 3 at the old icehouse in La Mesa. Ling killed him, left the watch toward the damage, sold the recovered firearm and ammunition at Armería Duarte, and replenished his pistols. The Last Resort received verification by telephone and paid the agreed 450 caps. Subsequent mornings were spent walking and tending the pistols, with afternoons drinking. He returned indoors early when the weather turned and wakes on 12 January with funds running low.
 
 This is a public summary of played events, not an exact transcript or a disclosure of narrator plans.
+
+## Post-session advancement
+
+Ling spent the 10 awarded XP on Quick Strike C2, row 2, bringing it to rank 2. Rapid Reaction C1 directly above was already owned, satisfying vertical progression. Current XP: 0 available, 140 spent, 140 total. Add two Boost to combat checks against a target that has not acted this encounter. Session 3 remains closed; no new session, time passage or Destiny refresh. Closing balances above remain the award-time record.
