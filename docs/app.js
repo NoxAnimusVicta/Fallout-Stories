@@ -1,14 +1,14 @@
-import {worldRecords} from './world.js?v=3.8.3';
-import {watchUpdates} from './updates.js?v=3.8.3';
-import {SPECIAL,specialScore,specialName,specialDescriptor} from './special.js?v=3.8.3';
-import {talentColumns} from './class-reference.js?v=3.8.3';
-import {SKILLS,radPenalty,effectiveStrain,suitFor,suitActive,attribute,skillPool,skillCharacteristic,validateCharacter} from './rules.js?v=3.8.3';
+import {worldRecords} from './world.js?v=3.9.0';
+import {watchUpdates} from './updates.js?v=3.9.0';
+import {SPECIAL,specialScore,specialName,specialDescriptor} from './special.js?v=3.9.0';
+import {talentColumns} from './class-reference.js?v=3.9.0';
+import {SKILLS,radPenalty,effectiveStrain,suitFor,suitActive,attribute,skillPool,skillCharacteristic,validateCharacter} from './rules.js?v=3.9.0';
 const $=s=>document.querySelector(s),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NAV=[['character','Character'],['talents','Talents'],['inventory','Inventory'],['world','World'],['assets','Assets'],['journal','Journal']];
 let tab=location.hash.slice(1)||'character';
 let publishedRecord;
 try {
- const response=await fetch('./character.json?v=3.8.3',{cache:'no-cache'});
+ const response=await fetch('./character.json?v=3.9.0',{cache:'no-cache'});
  if(!response.ok)throw Error('Record unavailable');
  publishedRecord=await response.json();validateCharacter(publishedRecord.character);
 } catch(error) {
@@ -30,7 +30,7 @@ function talentsView(){const bought=new Set(c.acquiredTalentNodes);return `${tit
 function inventoryView(){return title('Carried Possessions','Inventory',`<span class="tag amber">${c.caps} CAPS</span>`)+c.weapons.map(w=>`<section class="panel wide-section"><h2>${esc(w.name)}</h2>${dice(skillPool(c,w.skill))}<div class="weapon-data"><span>Damage<b>${w.damage}</b></span><span>Critical<b>${w.crit}</b></span><span>Range<b>${esc(w.range)}</b></span></div>${w.qualities&&w.qualities!=='None'?`<p>${esc(w.qualities)}</p>`:''}<p class="small muted">${esc(w.location)} · ${esc(w.condition)}</p>${w.ammo?`<div class="ammo-line"><strong>${esc(w.supply+(w.loadedOnly?' · Loaded only':!w.ready&&w.supply!=='Empty'?' · Reload needed':''))}</strong><span>${esc(w.ammo)}</span></div>`:''}</section>`).join('')+['On you','Stored'].map(group=>{const items=c.inventory.filter(i=>group==='Stored'?i.location.includes('room'):!i.location.includes('room'));return items.length?`<section class="panel wide-section"><h2>${group==='Stored'?'Stored at The Last Resort':'Clothing & Equipment'}</h2>${items.map(i=>`<article class="record-row"><div><h3>${esc(i.name)}</h3>${i.notes?`<p>${esc(i.notes)}</p>`:''}</div><strong>${i.cigarettesRemaining!==undefined?i.cigarettesRemaining+' left':'×'+i.quantity}</strong></article>`).join('')}</section>`:'';}).join('');}
 function journalView(){return `${title('Campaign Log','Journal')}<section class="panel"><h2>${esc(c.storyDate)}</h2><p>${esc(c.location)}</p></section>${[...c.journal].reverse().map(j=>`<article class="journal-entry"><span class="eyebrow">${esc(j.date)}</span><h2>${esc(j.title)}</h2><p>${esc(j.body)}</p></article>`).join('')}`;}
 function worldView(){return title('Field notes','World')+worldRecords(c,location.hash.split('/')[1]||'people');}
-function assetsView(){return title('Property & Vehicles','Assets')+`<section class="panel"><h2>Property & Vehicles</h2><p>None owned.</p></section>`;}
+function assetsView(){return title('Property & Vehicles','Assets')+`<section class="panel"><h2>Property & Vehicles</h2>${c.assets?.length?c.assets.map(a=>`<article class="record-row"><div><h3>${esc(a.name)}</h3><span class="tag">${esc(a.status)}</span><p>${esc(a.description)}</p></div></article>`).join(''):'<p>None owned.</p>'}</section>`;}
 function render(){
  tab=tab.split('/')[0];if(tab==='social')tab='world';
  if(tab==='health')tab='character';
@@ -50,11 +50,11 @@ const actions={
 document.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(b&&!b.disabled)actions[b.dataset.action]?.(b);});
 $('#close-dialog').onclick=()=>$('#detail').close();
 window.addEventListener('hashchange',()=>{tab=location.hash.slice(1);render();window.scrollTo({top:0});});
-$('#save-status').textContent='Ling · v3.8.3';
+$('#save-status').textContent='Ling · v3.9.0';
 function installHelp(){modal('Install on iPhone',`<img class="install-icon" src="./assets/blue-v3-512.png" alt="Yellow radiation symbol on blue"><h2>Fallout Stories on Your iPhone</h2><ol class="install-steps"><li>Open this site in Safari.</li><li>Tap Share, then Add to Home Screen.</li><li>Keep Open as Web App enabled if shown, then tap Add.</li><li>Open the icon. Ling’s published record loads automatically.</li></ol><p id="offline-status" class="offline-status">Checking offline preparation…</p><p class="small muted">Open online to receive updates before playing offline.</p>`);checkOffline();}
-async function checkOffline(){const el=$('#offline-status');try{const reg=await navigator.serviceWorker.getRegistration('./');const paths=['./index.html','./app.js?v=3.8.3','./rules.js?v=3.8.3','./styles.css?v=3.8.3','./character.json?v=3.8.3','./class-reference.js?v=3.8.3','./special.js?v=3.8.3'];const cached=await Promise.all(paths.map(path=>caches.match(new URL(path,location.href).href)));el.textContent=reg?.active&&cached.every(Boolean)?'Ready Offline':'Still preparing offline files. Stay online briefly, then reopen this panel.';}catch{el.textContent='Offline preparation needs the hosted HTTPS app or a local preview.';}}
+async function checkOffline(){const el=$('#offline-status');try{const reg=await navigator.serviceWorker.getRegistration('./');const paths=['./index.html','./app.js?v=3.9.0','./rules.js?v=3.9.0','./styles.css?v=3.9.0','./character.json?v=3.9.0','./class-reference.js?v=3.9.0','./special.js?v=3.9.0'];const cached=await Promise.all(paths.map(path=>caches.match(new URL(path,location.href).href)));el.textContent=reg?.active&&cached.every(Boolean)?'Ready Offline':'Still preparing offline files. Stay online briefly, then reopen this panel.';}catch{el.textContent='Offline preparation needs the hosted HTTPS app or a local preview.';}}
 $('#install-button').onclick=installHelp;
 render();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(reg=>reg.update()).catch(()=>{});
 
-watchUpdates('3.8.3');
+watchUpdates('3.9.0');
