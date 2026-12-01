@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "ling-3.10.0",
+  "release": "ling-3.10.1",
   "character": {
     "id": "ling",
     "name": "Ling",
@@ -201,12 +201,12 @@
         }
       },
       "Ranged Light": {
-        "rank": 2,
+        "rank": 3,
         "career": true,
         "attribute": "Agility",
         "pool": {
-          "proficiency": 2,
-          "ability": 1
+          "proficiency": 3,
+          "ability": 0
         }
       },
       "Resilience": {
@@ -321,17 +321,17 @@
     "wounds": 0,
     "woundThreshold": 12,
     "strain": 0,
-    "strainThreshold": 13,
+    "strainThreshold": 14,
     "soak": 2,
     "defenceMelee": 0,
     "defenceRanged": 0,
     "rads": 0,
     "criticalInjuries": "",
     "caps": 127,
-    "xp": 25,
+    "xp": 0,
     "totalXp": 165,
     "earnedXp": 55,
-    "spentXp": 140,
+    "spentXp": 165,
     "destinyRemaining": 1,
     "destinyMaximum": 1,
     "obligation": 5,
@@ -355,8 +355,8 @@
       {
         "id": "A1",
         "name": "Grit",
-        "rank": 1,
-        "cost": 5,
+        "rank": 2,
+        "cost": 15,
         "notes": "Passive, ranked: +1 strain threshold per purchased rank."
       },
       {
@@ -380,7 +380,8 @@
       "A1",
       "C1",
       "D2",
-      "C2"
+      "C2",
+      "B2"
     ],
     "weapons": [
       {
@@ -437,7 +438,7 @@
         "name": "Patched charcoal suit, shirt, tie and leather boots",
         "quantity": 1,
         "encumbrance": 0,
-        "notes": "Patched and dust-stained; cut at the side.",
+        "notes": "Patched and dust-stained, with the old machete cut at the side and an unrepaired bullet hole with bloodstaining from the Otay weighbridge gunfight. Still wearable.",
         "id": "ling-kit-0",
         "category": "Apparel",
         "location": "Carried / worn",

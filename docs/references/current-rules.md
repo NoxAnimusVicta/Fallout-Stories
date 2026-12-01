@@ -248,3 +248,5 @@ Apply SGR Range Band Tracking: listed weapon ranges are effective ranges, not ha
 Session 4 closed at 14 January 2275, 07:30. Ling receives 25 unrestricted XP, left unspent. Danny and Vincent each receive and spend 20 XP: Danny raises Awareness and Vigilance to rank 2; Vincent raises Awareness and Medicine to rank 2, each career rank costing 10. No additional training, time, Destiny refresh or Session 5 opening occurs.
 
 A new gun bought without ammunition starts Empty. Full replenishment requires three supply steps; existing Stocked supply is not transferred across calibres. P327 used replacement-equivalent value of remaining supply when selling Ling’s old ammunition, negotiated with the gun lot. This values an abstract reserve, not additional loaded rounds. His new pair cost 202 caps plus 432 for full 10mm supplies; the old pair and their supply sold for 99.
+
+P333 advancement after Session 4: Ling spends all25XP on Grit B2 (second rank,10XP; B1 owned) and career Ranged Light rank3 (15XP). Current0available/165spent/165total; strain threshold14; Ranged Light pool3Proficiency. Session4 closure figures above are historical award-time values.
