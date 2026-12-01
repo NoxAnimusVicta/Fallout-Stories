@@ -12,7 +12,7 @@ The app uses the approved silhouette 2 wearable-vehicle approach, integer round-
 
 Primary reference compilation: [Independent Fallout Wiki](https://fallout.wiki/). Cross-check compilation: [Gamer Guides Fallout 4 database](https://www.gamerguides.com/fallout-4/database). Exact item/table links remain on every record; consult those rather than interpreting these home pages as item citations. Services, wages and unconfirmed estimates are in the separate economy PDF, clearly distinguished from confirmed item values.
 
-No Fallout 4 combat stats are automatically converted into EotE weapon profiles. The radiation icon is original SVG artwork with PNG derivatives. Ling’s supplied aviator portrait is retained unchanged. No other companion’s character or campaign content is bundled. UI structure was informed by [Cyberpunk Stories](https://github.com/NoxAnimusVicta/Cyberpunk-Stories); its private campaign content and character were not copied.
+No Fallout 4 combat stats are automatically converted into EotE weapon profiles. The radiation icon is original SVG artwork with PNG derivatives. Ling’s supplied aviator portrait is retained unchanged. No other campaign’s character or private content is bundled. UI structure was informed by [Cyberpunk Stories](https://github.com/NoxAnimusVicta/Cyberpunk-Stories); its private campaign content and character were not copied.
 
 
 ## Interface palette
@@ -21,9 +21,9 @@ The Pip-Boy phosphor accent is RGB (20, 255, 23), #14ff17, obtained by rounding 
 
 ## Session 1 advancement and state
 
-The supplied Standard_Galactica_Ruleset.md, XP Allocation → Session XP (lines3221–3223), establishes 5 /10–15 /20–25 XP bands and 25 maximum. Session 1 awarded 10 unrestricted XP, spent in Session 2 on Grit and Rapid Reaction. Session 2 awards another 10 for a major objective achieved through investigation and deception. Session 3 awards 10 for the Pacheco combat and completed bounty; downtime is included, not a separate award. The source ruleset is not redistributed. Current totals: 110 starting + 30 earned = 140; 140 spent and 0 available after purchasing Quick Strike C2 for 10 XP.
+The supplied Standard_Galactica_Ruleset.md, XP Allocation → Session XP (lines3221–3223), establishes 5 /10–15 /20–25 XP bands and 25 maximum. Session 1 awarded 10 unrestricted XP, spent in Session 2 on Grit and Rapid Reaction. Session 2 awards another 10 for a major objective achieved through investigation and deception. Session 3 awards 10 for the Pacheco combat and completed bounty; downtime is included, not a separate award. The source ruleset is not redistributed. At the end of Session 3: 110 starting + 30 earned = 140, all spent. Session 4 adds 25: 165 total, 140 spent, 25 available. Danny and Vincent each earn and spend 20, reaching 130 total. See the Session 4 ledger for career-skill purchases. The SGR triggered Obligation reset takes Old Life from 15 to 5; no next-session Destiny refresh.
 
-Weapon combat profiles are adopted EotE slugthrower profiles, with campaign-specific calibre/capacity. They are not claimed Fallout game damage conversions. Ordinary firearm supply now uses Stocked/Low/Critical/Empty. Magazine capacity sets replenishment cost, not a per-attack expenditure. The played sale and expenses are itemized in docs/references/ling-session-01.md; no loot remains awaiting sale.
+The crew’s pipe pistols use the EotE slugthrower profile. Ling and Vincent’s 10mm pistols now use the standard blaster-pistol combat profile, reskinned as ballistic weapons without a stun setting, with campaign-specific calibre/capacity. They are not claimed Fallout game damage conversions. Ordinary firearm supply now uses Stocked/Low/Critical/Empty. Magazine capacity sets replenishment cost, not a per-attack expenditure. Played sales and expenses are itemized in the dated session ledgers; the Session 4 ledger controls current balances.
 
 Public summaries contain played events and disclosed information only. Private narrator plans, full transcripts and raw source documents remain local.
 
@@ -40,3 +40,10 @@ See the public Session 2 ledger for exact played transactions and advancement. T
 P151: Complete supplied SGR review is documented in [SGR Audit](docs/references/sgr-audit.md). Explicit Fallout amendments > SGR > unchanged EotE. EDI governs future quotes and selling; historical receipts are preserved. Monthly stimpak recovery replaces the old daily window. Improved Quick Draw D2 has been purchased. Source catalogue values are retained; its legacy fixed resale shortcut is superseded.
 
 Session 3 receipts, current tariffs and played-event summary are in the separate public references. Current reloads are narrative/free or one maneuver per pistol when mechanically forced. Weather consistency and radiation-storm handling are campaign adaptations; hidden forecasts, observer saves and exact transcripts remain local.
+
+
+## Session 4 equipment and art
+
+Current handgun profiles use EotE Core Table 5-5, printed page 160 (PDF page 169), with descriptions on pages 161–162. Economic prices use the established Fallout 4 baseline, never EotE credit-price ratios or raw New Vegas values multiplied by the Fallout 4 markup. The 9mm and .357 prices are explicit estimates; see handguns.md and handgun-prices.json for anchors. Older played receipts remain historical.
+
+The new supplied Ling and Vincent 10mm portraits, Taller Moreno exterior and Otay weighbridge illustration are retained byte-for-byte. Artwork is not evidence of additional owned equipment. Unmet characters and private observer records are excluded.

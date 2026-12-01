@@ -171,12 +171,12 @@ export const companions=[
         }
       },
       "Awareness": {
-        "rank": 1,
+        "rank": 2,
         "career": true,
         "attribute": "Cunning",
         "pool": {
-          "proficiency": 1,
-          "ability": 2
+          "proficiency": 2,
+          "ability": 1
         }
       },
       "Piloting Air": {
@@ -261,12 +261,12 @@ export const companions=[
         }
       },
       "Vigilance": {
-        "rank": 1,
+        "rank": 2,
         "career": true,
         "attribute": "Willpower",
         "pool": {
-          "proficiency": 1,
-          "ability": 1
+          "proficiency": 2,
+          "ability": 0
         }
       },
       "Knowledge Education": {
@@ -494,7 +494,7 @@ export const companions=[
       "B1",
       "D1"
     ],
-    "wounds": 0,
+    "wounds": 2,
     "woundThreshold": 12,
     "strain": 0,
     "strainThreshold": 12,
@@ -503,14 +503,14 @@ export const companions=[
     "defenceRanged": 0,
     "rads": 0,
     "criticalInjuries": [],
-    "healthNotes": "No current injuries.",
+    "healthNotes": "Two wounds remaining; no critical injuries.",
     "destinyRemaining": 1,
     "destinyMaximum": 1,
-    "caps": 9,
+    "caps": 253,
     "xp": 0,
-    "totalXp": 110,
-    "spentXp": 110,
-    "earnedXp": 0,
+    "totalXp": 130,
+    "spentXp": 130,
+    "earnedXp": 20,
     "carryCapacityKg": 30,
     "weapons": [
       {
@@ -522,24 +522,20 @@ export const companions=[
         "range": "Short",
         "scale": "personal",
         "rangeScale": "personal",
-        "encumbrance": 1,
         "hardPoints": 0,
+        "encumbrance": 1,
         "ammo": ".38 Round",
         "capacity": 5,
         "reload": "internal magazine",
         "auto": false,
         "qualities": "None",
         "condition": "Good / Used · Undamaged",
-        "location": "Belt holster",
-        "value": 20,
-        "referenceShop": 60,
-        "action": "Semiautomatic",
-        "reloadNotes": "Fixed internal magazine; narrative reload free. Mechanically forced reload one maneuver per pistol (P191). No prepared clips owned.",
         "conditionStep": "undamaged",
-        "priceCondition": "good",
         "supply": "Stocked",
         "ready": true,
-        "loadedOnly": false
+        "loadedOnly": false,
+        "action": "Semiautomatic",
+        "location": "Holstered or securely stowed beside bedroll"
       }
     ],
     "inventory": [
@@ -547,10 +543,11 @@ export const companions=[
       "Canvas shoulder bag",
       "Belt holster",
       "Used lighter",
-      "2 cigarettes"
+      "One sealed stimpak, unused",
+      "20 cigarettes remaining"
     ],
-    "location": "Garage · La Mesa outskirts",
-    "storyDate": "2275-01-12 13:40"
+    "location": "Taller Moreno sleeping area",
+    "storyDate": "2275-01-14 07:30"
   },
   {
     "id": "vincent-chan",
@@ -559,7 +556,7 @@ export const companions=[
     "career": "Explorer",
     "specialization": "Scout",
     "role": "Reconnaissance · Survival · Armed support",
-    "art": null,
+    "art": "./assets/vincent-10mm-p331.jpg",
     "attributes": {
       "Brawn": 3,
       "Agility": 3,
@@ -688,12 +685,12 @@ export const companions=[
         }
       },
       "Medicine": {
-        "rank": 1,
+        "rank": 2,
         "career": true,
         "attribute": "Intellect",
         "pool": {
-          "proficiency": 1,
-          "ability": 1
+          "proficiency": 2,
+          "ability": 0
         }
       },
       "Melee": {
@@ -724,12 +721,12 @@ export const companions=[
         }
       },
       "Awareness": {
-        "rank": 1,
+        "rank": 2,
         "career": true,
         "attribute": "Cunning",
         "pool": {
-          "proficiency": 1,
-          "ability": 2
+          "proficiency": 2,
+          "ability": 1
         }
       },
       "Piloting Air": {
@@ -1054,23 +1051,23 @@ export const companions=[
       "B2",
       "C1"
     ],
-    "wounds": 5,
+    "wounds": 0,
     "woundThreshold": 13,
-    "strain": 2,
+    "strain": 0,
     "strainThreshold": 13,
     "soak": 3,
     "defenceMelee": 0,
     "defenceRanged": 0,
     "rads": 0,
     "criticalInjuries": [],
-    "healthNotes": "Bruising, swollen eye and sore ribs; no diagnosed critical injury.",
+    "healthNotes": "No current wounds or critical injuries.",
     "destinyRemaining": 1,
     "destinyMaximum": 1,
-    "caps": 0,
+    "caps": 244,
     "xp": 0,
-    "totalXp": 110,
-    "spentXp": 110,
-    "earnedXp": 0,
+    "totalXp": 130,
+    "spentXp": 130,
+    "earnedXp": 20,
     "carryCapacityKg": 45,
     "weapons": [
       {
@@ -1082,32 +1079,52 @@ export const companions=[
         "range": "Short",
         "scale": "personal",
         "rangeScale": "personal",
-        "encumbrance": 1,
         "hardPoints": 0,
+        "encumbrance": 1,
         "ammo": ".38 Round",
         "capacity": 5,
         "reload": "internal magazine",
         "auto": false,
         "qualities": "None",
         "condition": "Good / Used · Undamaged",
-        "location": "Belt holster",
-        "value": 20,
-        "referenceShop": 60,
-        "action": "Semiautomatic",
-        "reloadNotes": "Fixed internal magazine; narrative reload free. Mechanically forced reload one maneuver per pistol (P191). No prepared clips owned.",
         "conditionStep": "undamaged",
-        "priceCondition": "good",
         "supply": "Stocked",
         "ready": true,
-        "loadedOnly": false
+        "loadedOnly": false,
+        "action": "Semiautomatic",
+        "location": "Holstered or securely stowed beside bedroll"
+      },
+      {
+        "id": "sosa-10mm-recovered",
+        "name": "10mm pistol",
+        "skill": "Ranged Light",
+        "damage": 6,
+        "crit": 3,
+        "range": "Medium",
+        "scale": "personal",
+        "rangeScale": "personal",
+        "hardPoints": 3,
+        "encumbrance": 1,
+        "ammo": "10mm Round",
+        "capacity": 12,
+        "auto": false,
+        "qualities": [],
+        "condition": "Good / Used · Undamaged",
+        "conditionStep": "undamaged",
+        "supply": "Stocked",
+        "ready": true,
+        "loadedOnly": false,
+        "action": "Semiautomatic",
+        "location": "Holstered or securely stowed beside bedroll"
       }
     ],
     "inventory": [
       "Stained shirt, trousers and boots; suit jacket missing",
-      "Belt holster"
+      "Belt holster",
+      "18 cigarettes remaining"
     ],
-    "location": "Garage · La Mesa outskirts",
-    "storyDate": "2275-01-12 13:40"
+    "location": "Taller Moreno sleeping area",
+    "storyDate": "2275-01-14 07:30"
   }
 ];
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

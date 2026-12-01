@@ -1,6 +1,6 @@
 # Current Fallout campaign rules
 
-SGR audit P151, updated through P225; release 3.6.0. Ronin-specific examples below are historical and do not describe Ling. This document and SPECIAL clarifications supersede conflicting wording in the bundled base conversion PDF. The economy PDF and 668-item source roster retain baseline price provenance; SGR EDI governs new transactions. No Star Wars currency/prices or Force rules are imported.
+SGR audit P151, reconciled through Session 4 closure P331; release 3.10.0. Ronin-specific examples below are historical and do not describe Ling. This document and SPECIAL clarifications supersede conflicting wording in the bundled base conversion PDF. The economy PDF and 668-item source roster retain baseline price provenance; SGR EDI governs new transactions. No Star Wars currency/prices or Force rules are imported.
 
 ## Latest accepted rules
 
@@ -8,13 +8,13 @@ SGR audit P151, updated through P225; release 3.6.0. Ronin-specific examples bel
 
 - All otherwise unspent Advantage outside combat recovers 1 strain each unless the player specifies otherwise. Includes the end-of-encounter recovery check; replaces, does not stack with, its older two-Advantage rate. Minimum strain 0. In combat, the player chooses spends.
 - After an encounter, make one Simple Cool or Discipline check: recover 1 strain per Success, plus the default above. Adequate full sleep clears strain; a session boundary or drink does not.
-- Session XP: 5 for management/downtime; 10–15 for significant combat/objectives; 20–25 for exceptional sessions; 25 gameplay maximum. No XP per die roll, kill or message. Training awards stay in separate ledgers. Ling Sessions 1 and 2 each award 10 unrestricted XP once. Session 1 XP paid for Grit and Rapid Reaction; Session 2 XP subsequently paid for Improved Quick Draw D2; Session 3 awards 10 XP at closure: The 10 XP were then spent on Quick Strike C2 (rank 2): 0 available, 140 total and 140 spent. Ronin’s separate historical award does not transfer.
+- Session XP: 5 for management/downtime; 10–15 for significant combat/objectives; 20–25 for exceptional sessions; 25 gameplay maximum. No XP per die roll, kill or message. Training awards stay in separate ledgers. Ling Sessions 1 and 2 each award 10 unrestricted XP once. Session 1 XP paid for Grit and Rapid Reaction; Session 2 XP subsequently paid for Improved Quick Draw D2; Session 3 awards 10 XP at closure: The 10 XP were then spent on Quick Strike C2 (rank 2): after Session 3, 0 available, 140 total and 140 spent. Session 4 awards 25 XP: 25 available, 165 total and 140 spent. Ronin’s separate historical award does not transfer.
 - SPECIAL is doubled display only. Blade Technique uses Agility for checks AND Melee damage contribution. Both Piloting skills use Perception. See [SPECIAL clarifications](special.md).
 - Personal Destiny refreshes at gameplay-session start only. No shared pool, flip, reload refresh or session-end refill.
 - Distinct Personal/Vehicle range bands; weapon range scale and damage scale are independent. Power armor silhouette 2, personal movement, vehicle Armour/hull. Each 10 Pierce ignores 1 Armour; lesser Pierce does not. After Armour blocks 10 damage per point, positive remainder rounds UP to whole hull trauma (Armour 1: 11–19 damage causes 1 hull trauma).
 - P172 supersedes individual ordinary-firearm round tracking: use the abstract ammunition supply and shared-reserve rules below. Magazine capacity remains the pricing unit; attack rolls can represent multiple shots.
 
-- Ling’s pistols: semiautomatic, five-round fixed internal magazines. P191 clarification: a mechanically required reload takes one maneuver per pistol, freeing a hand as necessary; narrative reloads within ordinary abstract combat impose no separate action or supply cost. No prepared clips owned.
+- Ling’s current pistols: two semiautomatic 10mm pistols with 12-round detachable magazines, D6/Crit3/Medium/HP3. His former five-round pipe pistols were sold. Danny and Vincent’s retained pipe pistols still have five-round fixed magazines. P191 clarification: a mechanically required reload takes one maneuver per pistol, freeing a hand as necessary; narrative reloads within ordinary abstract combat impose no separate action or supply cost. No prepared clips owned.
 - P095 accepted campaign extension: a sudden draw and attack against unsuspecting targets can grant one surprise attack before initiative with one Boost, even without a prior Stealth check. Quick Strike stacks and remains eligible in the first initiative round against a target that has not acted. This extends the written SGR stealth ambush rule; it does not grant repeated surprise during an ongoing fight.
 
 ## Adopted training, injury and recovery framework
@@ -127,7 +127,7 @@ Personal weapons: minor adds 1 Setback; moderate upgrades difficulty once; major
 
 Repair one step at a time: minor to undamaged Average Mechanics; moderate to minor Hard; major to moderate Daunting; destroyed to major Daunting upgraded once, only if recoverable. Missing tools/facilities add appropriate Setback. Success restores that step. Materials use 5%, 15%, 30% or 60% of the intact item's established campaign value respectively; specialist labor uses the existing Fallout economy service basis. These percentages come from SGR, not Fallout game prices. Quote time and total cost before work; do not import SGR's flat credit labor fees.
 
-Vehicles and power armor keep their existing hull, system strain and critical tracks. Track structural condition separately when an established incident damages the structure. Personal-armor soak-loss rules do not reduce vehicle Armour. P148 supersedes the former deferral: apply the condition triggers, category-specific penalties and overhaul rules in condition.md; retain separate hull/system/critical tracks.
+Vehicles and power armor keep their existing hull, system strain and critical tracks. Track structural condition separately when an established incident damages the structure. Personal-armor soak-loss rules do not reduce vehicle Armour. P148 supersedes the former deferral: apply the condition triggers, category-specific penalties and overhaul rules in Condition.md; retain separate hull/system/critical tracks.
 
 Assets can include property, vehicles, power armor and managed enterprises. Training expenses include agreed food, shelter, instructors, supplies and maintenance. Managers may run assets during training; no free profits are invented for an asset without established income, operating costs and a named manager. SGR operations and territorial systems govern applicable projects; monetary and planetary-scale inputs require explicit Fallout calibration, not credit-to-cap substitution. Owning a business is distinct from governing territory. See the audit for detailed scope and unresolved source parameters.
 
@@ -170,7 +170,7 @@ Once both initial hits are activated, each further2Advantage spent on paired Aut
 
 P172 supersedes the former ten-round expenditure and ten-loaded-round prerequisite for ordinary automatic firearms. Use abstract firearm supply below; both weapons declared firing count as used regardless of secondary-hit activation. Guns Blazing removes the normal two-weapon difficulty increase for its stated2strain, not the Auto-fire increase. Applies equally to PCs and NPCs.
 
-This adopts the combat interaction only, not the proposed Type80 purchase/profile, attachments, talents or upgrades. Ling's current pipe pistols are unchanged and lack Auto-fire. The two Superior interpretations in the P161 study are sensitivity cases, not both adopted rules; settle that specific source conflict before acquiring the relevant equipment. Included in release 3.5.0.
+This adopts the combat interaction only, not the proposed Type80 purchase/profile, attachments, talents or upgrades. Ling’s current 10mm pistols and the crew’s retained pipe pistols lack Auto-fire. The two Superior interpretations in the P161 study are sensitivity cases, not both adopted rules; settle that specific source conflict before acquiring the relevant equipment. Included in release 3.5.0.
 
 
 ## P172 — Abstract firearm ammunition and shared-reserve exhaustion
@@ -179,7 +179,7 @@ Accepted P171 proposal with the player's P172 correction. Supersedes conflicting
 
 Per-firearm supply states: Stocked, Low, Critical, Empty. Ammo complications cost one Despair at Stocked; two Threat or one Despair at Low; one Threat or one Despair at Critical. Empty cannot fire until supplied. Symbols must actually be spent on ammunition; rolling Despair alone does not automatically deplete ammo or also apply another Despair consequence. The attack already rolled resolves normally.
 
-After a firefight, each firearm actually fired loses one supply step, stopping at Empty. Buying one full magazine's worth of its ammunition restores one step at the applicable ammunition retail price/EDI. Buying supplies requires actual access; no automatic purchase or remote replenishment. Guns merely drawn incur no charge. Both guns declared firing in a dual attack count even if the secondary hit was not activated. Replenishment cost is capacity times unit price for each firearm, not per hit or per attack. Ling's five-round .38 pistols each cost five rounds' worth per restored step. Finding compatible supplies can replenish instead of buying; resolve the amount when acquired.
+After a firefight, each firearm actually fired loses one supply step, stopping at Empty. Buying one full magazine's worth of its ammunition restores one step at the applicable ammunition retail price/EDI. Buying supplies requires actual access; no automatic purchase or remote replenishment. Guns merely drawn incur no charge. Both guns declared firing in a dual attack count even if the secondary hit was not activated. Replenishment cost is capacity times unit price for each firearm, not per hit or per attack. Five-round .38 pistols cost five rounds’ worth per restored step (15 caps in Centro); Ling’s 12-round 10mm pistols cost 72 caps per step each. Finding compatible supplies can replenish instead of buying; resolve the amount when acquired.
 
 Ordinary Threat ammo complication: the affected gun runs dry and advances one supply step; reload at its established cost if reserves remain. At Critical, this makes it Empty. At Stocked, a Despair ammo complication ordinarily makes the affected gun Low and forces a reload.
 
@@ -191,7 +191,7 @@ Example: both .38 pipe pistols Low, dual attack, ammunition Despair -> both Empt
 
 Grenades and explicitly limited-use ordnance remain individually counted. Existing reload action/maneuver costs remain; a reload changes ready-to-fire status, not supply grade. Auto-fire/paired-hit difficulty and Advantage rules remain, but individual round expenditure does not. Earlier balance studies assumed tracked ammunition; their economic/reload conclusions are not a validation of this amendment.
 
-Historical migration P175 was superseded by P199: the old sixteen-round credit is not a second usable reserve. Both pistols were restocked for 30 caps on 8 January and remain Stocked.
+Historical migration P175 was superseded by P199: the old sixteen-round credit is not a second usable reserve. The former pipe pistols were restocked for 30 caps on 8 January; this is a historical receipt, not a current equipment record.
 
 ## P191 — Narrative reload clarification
 
@@ -212,10 +212,39 @@ Supply grade already represents ammunition reserves. Ordinary narrative reloads 
 
 Numerical Obligations represent specific unresolved plot threads, not abstract personality traits. Ling’s Old Life: Denver Triad is separate from the Shi-backed Red Dragon in TJ. Loyalty remains a trait. The Bishop favour is owed to Ling and is not his Obligation.
 
-Apply SGR session processing: untriggered threads grow by 5 at session end; a triggered thread resets to 5 while others grow. No strain-threshold penalty. Session 3 closes with Old Life at 15. No new encounter or retroactive trigger is created by this accounting.
+Apply SGR session processing: untriggered threads grow by 5 at session end; a triggered thread resets to 5 while others grow. No strain-threshold penalty. Session 3 closed with Old Life at 15; after triggering in Session 4 it resets to 5 at closure. No new encounter or retroactive trigger is created by this accounting.
 
 ## Weather and session boundaries
 
 TJ weather follows the region’s seasonal pattern, with consistent conditions and passage of fronts between scenes. Radiation storms are separate from ordinary rain; nearby contaminated regions can affect TJ under suitable conditions. Most weather remains ordinary. Shelter and exposure avoidance matter; established radiation and chem rules apply without importing videogame damage rates. Future forecasts remain narrator material.
 
 Routine downtime ends with Ling waking the following morning unless otherwise requested. Full app/documentation update requests end the session unless the player explicitly keeps it open. Session 3 ended at 12 January 2275, 07:30: 10 XP awarded, no training XP, no next-session Destiny refresh. Days spent drinking are not separate sessions.
+
+
+## P228 — Standard ghoul recovery and ferality
+
+Player-authored Fallout house rules, applying to standard ghouls including standard non-feral NPCs. Recover1strain at end of each combat round, once per round, minimum0; no added per-second out-of-combat accounting. Qualifying rest restores1additional wound/day (normally2total); existing restrictions on qualifying rest remain. Reduce recovery/treatment difficulty for healable permanent injuries by1 to minimumSimple (remove one Difficulty die, not a Challenge downgrade). Existing treatment intervals otherwise remain. Intact severed limbs can be reattached after days unrefrigerated using basic stitching and function nextday; this explicit restorative exception removes that limb-loss disability and associated critical once healed. No regrowth of missing/destroyed parts, resurrection, automatic unrelated-critical clearance, or combat wound regeneration granted.
+
+Physical longevity does not stop cumulative mental decline; regeneration does not fix it. Given enough time all ghouls eventually become feral in this campaign. Earlier regained lucidity/function (including standard non-feral NPCs) does not reset underlying accumulated deterioration. No mandatory anti-feral drugs or invented age-trigger roll. This is campaign biology, not settled game canon or real-world dementia medicine. Glowing-ghoul benefits/drawbacks not yet specified.
+
+P231: Standard ghouls have -2 displayed SPECIAL Charisma (-1 underlying Presence), minimum 2 displayed / 1 underlying. Supersedes P229. Applies to standard ghouls generally. Discrimination depends on established local attitudes, not a universal extra social penalty. It is a contextual disadvantage, not demonstrated mathematical compensation for regeneration. No complete ghoul starting-XP package has been finalized.
+
+
+P231 radiation immunity: Standard ghouls suffer no radiation damage, Rad accumulation or radiation penalties. Each point of radiation damage/Rads that exposure would otherwise inflict instead recovers 1 strain, minimum 0 strain. Resolve exposure at the normal established interval; no new per-second ticks or stored healing. This can stack with their normal 1 strain per combat round recovery. Separate physical, heat or blast damage from the same source still applies normally; radiation does not heal wounds under this rule.
+
+
+## P299 — Rapid Reaction timing
+
+Declare Rapid Reaction and its strain expenditure before the initiative roll, not after inspecting the result. P299 corrects the P298 omission: Ling intended rank1 use, so add1Success and suffer1strain without rerolling. This is a correction to that roll, not permission for future post-roll selection. Improved Quick Draw drew both pistols at the onset of this fight, before Ling's first turn; those two activations are used for round1. No free attack, aim, or surprise follows from the draw.
+
+
+## P300 — Effective range correction
+
+Apply SGR Range Band Tracking: listed weapon ranges are effective ranges, not hard firing prohibitions. Beyond effective range upgrades difficulty. At Medium with a Short-range pistol, use Average upgraded once (1Challenge1Difficulty). Do not revert to base EotE maximum-range exclusion. P302 supersedes the earlier round-one account: Danny and Vincent were already armed, used two movement maneuvers for 2 strain to reach Short and retained their actions to fire. Historical rolls remain in the private ledger. NPC companions should use available strain sensibly to carry out orders rather than forfeit useful attacks merely to conserve full strain.
+
+
+## Session 4 closure and new-calibre ammunition
+
+Session 4 closed at 14 January 2275, 07:30. Ling receives 25 unrestricted XP, left unspent. Danny and Vincent each receive and spend 20 XP: Danny raises Awareness and Vigilance to rank 2; Vincent raises Awareness and Medicine to rank 2, each career rank costing 10. No additional training, time, Destiny refresh or Session 5 opening occurs.
+
+A new gun bought without ammunition starts Empty. Full replenishment requires three supply steps; existing Stocked supply is not transferred across calibres. P327 used replacement-equivalent value of remaining supply when selling Ling’s old ammunition, negotiated with the gun lot. This values an abstract reserve, not additional loaded rounds. His new pair cost 202 caps plus 432 for full 10mm supplies; the old pair and their supply sold for 99.

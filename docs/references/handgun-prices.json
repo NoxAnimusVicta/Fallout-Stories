@@ -1,0 +1,75 @@
+{
+  "sourceExchange": "P326",
+  "status": "Active: existing Fallout4-baseline economic documentation applied",
+  "document": "economy.pdf",
+  "method": "FO4 value or explicitly estimated FO4-equivalent base x3 retail x applicable EDI x SGR condition x disposition. Round final amount half up. Centro1,Good/Used.75,Neutral1.",
+  "scope": "Four current unmodified handguns. No new global exchange rate, no EotE-price-derived economy. Estimates remain separate from confirmed668-item roster.",
+  "items": {
+    "9mm pistol": {
+      "baseEquivalent": 35,
+      "newRetail": 105,
+      "goodUsedCentro": 79,
+      "status": "Estimate",
+      "anchors": [
+        {
+          "item": "Fallout4 pipe pistol",
+          "value": 20
+        },
+        {
+          "item": "Fallout4 base10mm I301",
+          "value": 45
+        }
+      ],
+      "rationale": "Ordinary factory-made civilian semiautomatic; positioned above improvised pipe construction and below the base10mm service pistol.35 is GM estimate within20-45 bracket, not a conversion of NewVegas100, not proven production cost or supply shortage."
+    },
+    "10mm pistol": {
+      "baseEquivalent": 45,
+      "newRetail": 135,
+      "goodUsedCentro": 101,
+      "status": "Selected Fallout4 base profile",
+      "anchors": [
+        {
+          "item": "Catalogue I301",
+          "value": 45
+        }
+      ],
+      "rationale": "Restore the documented unmodified base profile; do not use equipped50 or NewVegas750."
+    },
+    ".357 Magnum revolver": {
+      "baseEquivalent": 40,
+      "newRetail": 120,
+      "goodUsedCentro": 90,
+      "status": "Estimate",
+      "anchors": [
+        {
+          "item": "Fallout4 pipe revolver pistol",
+          "value": 25
+        },
+        {
+          "item": "Fallout4 plain .44 pistol",
+          "value": 99
+        }
+      ],
+      "rationale": "Ordinary unmodified civilian single-action six-shooter; above improvised revolver construction, toward lower end of25-99 bracket rather than premium heavy .44.40 is GM estimate, not a measured manufacturing cost or a claim simpler weapons must always cost less. Base10mm45 provides an additional ordinary-sidearm cross-check."
+    },
+    ".44 revolver": {
+      "baseEquivalent": 99,
+      "newRetail": 297,
+      "goodUsedCentro": 223,
+      "status": "Source-checked Fallout4 plain .44 profile",
+      "anchors": [
+        {
+          "item": "Fallout4 .44 pistol",
+          "value": 99
+        }
+      ],
+      "rationale": "Retain verified plain .44 profile; no unique weapon or attachment premium."
+    }
+  },
+  "sources": [
+    "https://www.gamerguides.com/fallout-4/database/weapons/pistols",
+    "https://fallout-archive.fandom.com/wiki/Pipe_pistol",
+    "https://fallout-archive.fandom.com/wiki/Pipe_revolver_pistol"
+  ],
+  "precedence": "P326 supersedes P317 mixed-game quotes and P322/P324 methods. Original PDF value baseline stays authoritative; laterSGR barter/condition/ammo rules continue superseding older PDF mechanics. No historical transaction, resources or combat changed."
+}

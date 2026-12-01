@@ -50,7 +50,7 @@ export function validateCharacter(c){
  for(const [s] of SKILLS)if(!num(c.skills?.[s]?.rank,0,5)||typeof c.skills[s].career!=='boolean')throw Error('Invalid skill ranks.');
  for(const key of ['wounds','woundThreshold','strain','strainThreshold','soak','defenceMelee','defenceRanged','rads','caps','xp','totalXp','luckPlayer','luckGM','obligation'])if(!num(c[key]))throw Error(`Invalid ${key}.`);
  for(const key of ['background','species','career','specialization','location','storyDate','obligationNotes','motivation','criticalInjuries','notes'])if(!str(c[key]))throw Error(`Invalid ${key}.`);
- if(!str(c.portrait,3000000)||c.portrait&&!/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(c.portrait))throw Error('Invalid portrait.');
+ if(!str(c.portrait,3000000)||c.portrait&&!/^data:image\/(png|jpeg|webp);base64,[A-Za-z0-9+/=]+$/.test(c.portrait)&&!/^\.\/assets\/[A-Za-z0-9_-]+\.(png|jpg|jpeg|webp)$/.test(c.portrait))throw Error('Invalid portrait.');
  if(!c.power||!SUITS.some(s=>s.id===c.power.profile)||!num(c.power.hull)||!num(c.power.system)||!str(c.power.core)||!str(c.power.criticals))throw Error('Invalid power armour.');
  for(const k of ['owned','equipped','powered','trained'])if(typeof c.power[k]!=='boolean')throw Error('Invalid power armour state.');
  if(!c.chems||!Array.isArray(c.chems.active)||c.chems.active.some(n=>!CHEMS.some(x=>x.name===n))||!num(c.chems.pendingRadAway)||!num(c.chems.stimpaks)||!num(c.chems.doses)||!str(c.chems.dependence)||typeof c.chems.withdrawal!=='boolean')throw Error('Invalid chem state.');
