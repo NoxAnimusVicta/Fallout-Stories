@@ -1,4 +1,4 @@
-import {companionSheet} from './companions.js?v=3.11.2';
+import {companionSheet} from './companions.js?v=3.11.3';
 // Deliberate player-known projection; narrator dossiers are never bundled here.
 const people = [
  {name:'Danny Lau',sheet:'danny-lau',art:'./assets/danny-lau.jpg',faction:'Denver Triad',role:'Pilot · Crew',location:'Taller Moreno · La Mesa outskirts',preview:'Driver from your old family; now working with you.',detail:'Came looking for you with Vincent to start an independent operation. Worked the Sosa, El Tuerto, Camacho and Mercer jobs with you. Now carries a .357 revolver and is based at Taller Moreno.'},

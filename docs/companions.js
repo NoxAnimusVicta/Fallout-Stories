@@ -336,6 +336,18 @@ export const companions=[
         "rank": 1,
         "node": "D1",
         "text": "Active, incidental, unranked. Once per round, mount or dismount a vehicle or beast, or enter a cockpit or weapon station on a vehicle, as an incidental instead of a maneuver."
+      },
+      {
+        "name": "Full Throttle",
+        "rank": 1,
+        "node": "A1",
+        "text": "Active, action, unranked. While piloting, make a Hard (three Difficulty dice) Piloting Surface or Piloting Air check as appropriate. Success raises the vehicle's top speed by one for rounds equal to the underlying Perception rating (displayed SPECIAL Perception divided by two): three rounds for Danny. This raises maximum speed; normal acceleration rules still apply."
+      },
+      {
+        "name": "Rapid Recovery",
+        "rank": 1,
+        "node": "D2",
+        "text": "Passive, ranked. When recovering strain after an encounter ends, recover one additional strain per rank. This is an end-of-encounter recovery benefit, not recovery every round or with every Advantage spent."
       }
     ],
     "talentGrid": [
@@ -344,7 +356,7 @@ export const companions=[
           "id": "A1",
           "name": "Full Throttle",
           "cost": 5,
-          "owned": false,
+          "owned": true,
           "prerequisite": null
         },
         {
@@ -395,7 +407,7 @@ export const companions=[
           "id": "D2",
           "name": "Rapid Recovery",
           "cost": 10,
-          "owned": false,
+          "owned": true,
           "prerequisite": "D1"
         }
       ],
@@ -492,7 +504,9 @@ export const companions=[
     ],
     "acquiredTalentNodes": [
       "B1",
-      "D1"
+      "D1",
+      "A1",
+      "D2"
     ],
     "wounds": 0,
     "woundThreshold": 12,
@@ -507,9 +521,9 @@ export const companions=[
     "destinyRemaining": 1,
     "destinyMaximum": 1,
     "caps": 1231,
-    "xp": 15,
+    "xp": 0,
     "totalXp": 145,
-    "spentXp": 130,
+    "spentXp": 145,
     "earnedXp": 35,
     "carryCapacityKg": 30,
     "weapons": [
@@ -892,6 +906,12 @@ export const companions=[
         "rank": 1,
         "node": "B2",
         "text": "Passive, ranked. Add one Boost die per rank to combat checks against targets that have not acted yet in the encounter. This is checked for each target; it is not restricted to one attack per encounter. The campaign surprise opener and first initiative turn can both qualify."
+      },
+      {
+        "name": "Natural Hunter",
+        "rank": 1,
+        "node": "B3",
+        "text": "Active, incidental, unranked. Once per session, reroll one Awareness or Vigilance check. This is one shared use across the two skills, not one use of each. Awareness is the campaign name for the original Perception skill."
       }
     ],
     "talentGrid": [
@@ -967,7 +987,7 @@ export const companions=[
           "id": "B3",
           "name": "Natural Hunter",
           "cost": 15,
-          "owned": false,
+          "owned": true,
           "prerequisite": "B2"
         },
         {
@@ -1049,7 +1069,8 @@ export const companions=[
     "acquiredTalentNodes": [
       "B1",
       "B2",
-      "C1"
+      "C1",
+      "B3"
     ],
     "wounds": 0,
     "woundThreshold": 13,
@@ -1064,9 +1085,9 @@ export const companions=[
     "destinyRemaining": 1,
     "destinyMaximum": 1,
     "caps": 1294,
-    "xp": 15,
+    "xp": 0,
     "totalXp": 145,
-    "spentXp": 130,
+    "spentXp": 145,
     "earnedXp": 35,
     "carryCapacityKg": 45,
     "weapons": [
