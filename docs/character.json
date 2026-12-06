@@ -336,7 +336,7 @@
     "destinyMaximum": 1,
     "obligation": 5,
     "obligationType": "Old Life: Denver Triad",
-    "obligationNotes": "Old Life: Denver Triad — 5. Danny and Vincent are your crew. Ray sent men after them; you killed the spokesman and sent the surviving messenger back with a warning. Ray’s response is unresolved. This old Denver family is separate from TJ’s Shi-backed Red Dragon.",
+    "obligationNotes": "Old Life: Denver Triad â€” 5. Danny and Vincent are your crew. Ray sent men after them; you killed the spokesman and sent the surviving messenger back with a warning. Rayâ€™s response is unresolved. This old Denver family is separate from TJâ€™s Shi-backed Red Dragon.",
     "talents": [
       {
         "id": "D1",
@@ -510,7 +510,7 @@
         "id": "crew-kitbag-carried",
         "name": "Worn canvas kitbag",
         "quantity": 1,
-        "notes": "One of the crew’s two salvaged bags.",
+        "notes": "One of the crewâ€™s two salvaged bags.",
         "location": "Carried",
         "category": "Equipment",
         "value": 0
@@ -589,7 +589,7 @@
       },
       {
         "id": "downtime",
-        "date": "2–8 January 2275",
+        "date": "2â€“8 January 2275",
         "title": "The Last Resort",
         "body": "Six days of drinking, smoking and resting. The wound has healed; funds are running low."
       },
@@ -597,18 +597,18 @@
         "id": "pacheco",
         "date": "8 January 2275",
         "title": "Pacheco",
-        "body": "Marta’s lead led to room 3 in La Mesa. Killed Pacheco, left his watch toward the damage, sold the recovered pistol and ammunition, and restocked both pipe pistols. Collected the 450-cap bounty at The Last Resort."
+        "body": "Martaâ€™s lead led to room 3 in La Mesa. Killed Pacheco, left his watch toward the damage, sold the recovered pistol and ammunition, and restocked both pipe pistols. Collected the 450-cap bounty at The Last Resort."
       },
       {
         "id": "jan9-12",
-        "date": "9–12 January 2275",
+        "date": "9â€“12 January 2275",
         "title": "Back to the Routine",
         "body": "Morning walks and pistol upkeep, afternoons drinking at The Last Resort. Headed indoors early when the weather turned. Awake in the same room on 12 January, with 27 caps and eight cigarettes left."
       },
       {
         "date": "12 January 2275",
         "title": "Danny and Vincent",
-        "body": "Reunited with Danny and Vincent, who deliberately sought you out. Called in the Bishop favour for Vincent, his pistol and Meza’s handover. Formed a crew and claimed Taller Moreno on the La Mesa outskirts.",
+        "body": "Reunited with Danny and Vincent, who deliberately sought you out. Called in the Bishop favour for Vincent, his pistol and Mezaâ€™s handover. Formed a crew and claimed Taller Moreno on the La Mesa outskirts.",
         "id": "session4-denver-family"
       },
       {
@@ -627,7 +627,7 @@
         "id": "new-sidearms",
         "date": "13 January 2275",
         "title": "New Sidearms",
-        "body": "Paid Danny and Vincent 300 caps each. Sold the recovered guns and ammunition, restocked the crew, then traded your own pipe pistols for two 10mm pistols with full supplies. Teresa Beltrán quoted new suits; no order placed."
+        "body": "Paid Danny and Vincent 300 caps each. Sold the recovered guns and ammunition, restocked the crew, then traded your own pipe pistols for two 10mm pistols with full supplies. Teresa BeltrÃ¡n quoted new suits; no order placed."
       },
       {
         "id": "jan14",
@@ -638,8 +638,8 @@
       {
         "id": "ray-contact",
         "date": "14 January 2275",
-        "title": "Ray’s Men",
-        "body": "Confronted Ray’s two men outside The Last Resort. Killed the spokesman and sent the surviving messenger away with a warning. Danny took the recovered .357 revolver."
+        "title": "Rayâ€™s Men",
+        "body": "Confronted Rayâ€™s two men outside The Last Resort. Killed the spokesman and sent the surviving messenger away with a warning. Danny took the recovered .357 revolver."
       },
       {
         "id": "camacho",
@@ -651,7 +651,7 @@
         "id": "mercer",
         "date": "15 January 2275",
         "title": "Wade Mercer",
-        "body": "Vern checked that Mercer had no Yakuza escort or protection deal. Followed the old passage enquiries through Acosta and Ofelia to the motel behind the Otay brickworks. Drew Mercer downstairs, killed him and collected the 1,500-cap Red Dragon bounty. Paid Danny and Vincent 450 each, sold the revolver and armour, and restocked everyone’s ammunition."
+        "body": "Vern checked that Mercer had no Yakuza escort or protection deal. Followed the old passage enquiries through Acosta and Ofelia to the motel behind the Otay brickworks. Drew Mercer downstairs, killed him and collected the 1,500-cap Red Dragon bounty. Paid Danny and Vincent 450 each, sold the revolver and armour, and restocked everyoneâ€™s ammunition."
       },
       {
         "id": "jan16",
@@ -664,7 +664,7 @@
     "favours": [
       {
         "id": "bishop-tj-favour",
-        "owedBy": "Bishop family · TJ branch",
+        "owedBy": "Bishop family Â· TJ branch",
         "status": "Fulfilled",
         "terms": "One comparable service from the TJ branch, chosen by Ling and arranged through Vern. Cannot be used against the family; remains owed if their representative changes."
       }
@@ -673,15 +673,15 @@
     "carriedWeightKg": null,
     "sharedStores": [
       {
-        "name": "Pooled caps · Danny carries",
+        "name": "Pooled caps Â· Danny carries",
         "quantity": "94"
       },
       {
-        "name": "Pork n’ Beans · sealed cans",
+        "name": "Pork nâ€™ Beans Â· sealed cans",
         "quantity": "4"
       },
       {
-        "name": "Nuka-Cola · shared sealed bottles",
+        "name": "Nuka-Cola Â· shared sealed bottles",
         "quantity": "2"
       },
       {
@@ -713,19 +713,19 @@
         "quantity": "1"
       },
       {
-        "name": "Salvaged cigarettes · Danny’s bag",
+        "name": "Salvaged cigarettes Â· Dannyâ€™s bag",
         "quantity": "13"
       },
       {
-        "name": "Pocket lighters · Danny’s bag",
+        "name": "Pocket lighters Â· Dannyâ€™s bag",
         "quantity": "2"
       },
       {
-        "name": "Belt knives · Danny’s bag",
+        "name": "Belt knives Â· Dannyâ€™s bag",
         "quantity": "2"
       },
       {
-        "name": "Ice plant notebook · Danny’s bag",
+        "name": "Ice plant notebook Â· Dannyâ€™s bag",
         "quantity": "1"
       },
       {
@@ -746,7 +746,7 @@
       },
       {
         "name": "Canvas kitbags",
-        "quantity": "2 · Ling and Vincent"
+        "quantity": "2 Â· Ling and Vincent"
       }
     ]
   }

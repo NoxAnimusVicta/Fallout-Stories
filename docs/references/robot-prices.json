@@ -16,8 +16,8 @@
   "robots": [
     {
       "id": "R001",
-      "name": "Eyebot — communications",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Eyebot â€” communications",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 1500,
       "rarity": 3,
       "restricted": false,
@@ -45,8 +45,8 @@
     },
     {
       "id": "R002",
-      "name": "Eyebot — armed scout",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Eyebot â€” armed scout",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 2400,
       "rarity": 5,
       "restricted": false,
@@ -75,7 +75,7 @@
     {
       "id": "R003",
       "name": "Bare Protectron automatron",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 1800,
       "rarity": 3,
       "restricted": false,
@@ -106,8 +106,8 @@
     },
     {
       "id": "R004",
-      "name": "Protectron — utility",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Protectron â€” utility",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 2400,
       "rarity": 3,
       "restricted": false,
@@ -135,8 +135,8 @@
     },
     {
       "id": "R005",
-      "name": "Protectron — police",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Protectron â€” police",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 3000,
       "rarity": 4,
       "restricted": true,
@@ -164,8 +164,8 @@
     },
     {
       "id": "R006",
-      "name": "Protectron — construction",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Protectron â€” construction",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 3000,
       "rarity": 3,
       "restricted": false,
@@ -193,8 +193,8 @@
     },
     {
       "id": "R007",
-      "name": "Protectron — fire brigade",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Protectron â€” fire brigade",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 3000,
       "rarity": 4,
       "restricted": false,
@@ -222,8 +222,8 @@
     },
     {
       "id": "R008",
-      "name": "Protectron — medical responder",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Protectron â€” medical responder",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 3600,
       "rarity": 5,
       "restricted": false,
@@ -251,8 +251,8 @@
     },
     {
       "id": "R009",
-      "name": "Protectron — brewing service",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Protectron â€” brewing service",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 4200,
       "rarity": 5,
       "restricted": false,
@@ -280,8 +280,8 @@
     },
     {
       "id": "R010",
-      "name": "Mister Handy — domestic",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Mister Handy â€” domestic",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 3600,
       "rarity": 4,
       "restricted": false,
@@ -309,8 +309,8 @@
     },
     {
       "id": "R011",
-      "name": "Miss Nanny — childcare/service",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Miss Nanny â€” childcare/service",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 4200,
       "rarity": 5,
       "restricted": false,
@@ -338,8 +338,8 @@
     },
     {
       "id": "R012",
-      "name": "Miss Nanny — medical conversion",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Miss Nanny â€” medical conversion",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 6000,
       "rarity": 6,
       "restricted": true,
@@ -367,8 +367,8 @@
     },
     {
       "id": "R013",
-      "name": "Mister Gutsy — plasma/flame configuration",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Mister Gutsy â€” plasma/flame configuration",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 6000,
       "rarity": 6,
       "restricted": true,
@@ -396,8 +396,8 @@
     },
     {
       "id": "R014",
-      "name": "Robobrain — standard",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Robobrain â€” standard",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 9000,
       "rarity": 7,
       "restricted": true,
@@ -425,8 +425,8 @@
     },
     {
       "id": "R015",
-      "name": "Assaultron — standard",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Assaultron â€” standard",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 12000,
       "rarity": 7,
       "restricted": true,
@@ -454,8 +454,8 @@
     },
     {
       "id": "R016",
-      "name": "Assaultron — stealth/Dominator configuration",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Assaultron â€” stealth/Dominator configuration",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 18000,
       "rarity": 8,
       "restricted": true,
@@ -483,8 +483,8 @@
     },
     {
       "id": "R017",
-      "name": "Sentry bot — standard",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Sentry bot â€” standard",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 24000,
       "rarity": 8,
       "restricted": true,
@@ -512,8 +512,8 @@
     },
     {
       "id": "R018",
-      "name": "Sentry bot — heavy assault configuration",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Sentry bot â€” heavy assault configuration",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 30000,
       "rarity": 9,
       "restricted": true,
@@ -541,8 +541,8 @@
     },
     {
       "id": "R019",
-      "name": "Securitron — Mk I",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Securitron â€” Mk I",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 18000,
       "rarity": 8,
       "restricted": true,
@@ -570,8 +570,8 @@
     },
     {
       "id": "R020",
-      "name": "Securitron — Mk II equivalent",
-      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "name": "Securitron â€” Mk II equivalent",
+      "status": "Estimate â€” adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 27000,
       "rarity": 10,
       "restricted": true,
@@ -816,7 +816,7 @@
     {
       "id": "S6",
       "url": "https://fallout.fandom.com/wiki/Trouble_Brewin%27",
-      "finding": "Buddy recovery/sale quest quotes200–400; other guides include150 and branching dialogue differs.",
+      "finding": "Buddy recovery/sale quest quotes200â€“400; other guides include150 and branching dialogue differs.",
       "use": "Conditional NPC acquisition/reward, not standardnewProtectronretail; exact low-end excluded."
     },
     {

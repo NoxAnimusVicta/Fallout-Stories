@@ -1,4 +1,4 @@
-# Fallout armoury — broad catalogue v1.0
+# Fallout armoury â€” broad catalogue v1.0
 
 Prepared for Ling's TJ campaign, P336. Prepared during Session 5 on 14 January 2275. No equipment acquired, stock created, prices retroactively charged or time advanced.
 
@@ -7,10 +7,10 @@ Prepared for Ling's TJ campaign, P336. Prepared during Session 5 on 14 January 2
 ## Governing documentation
 
 1. **current-rules.md**: accepted ammunition, two-weapon/Auto-fire, personal/vehicle scale and SGR precedence. It supersedes old conversion and economy mechanics.
-2. **Fallout Campaign Economy.pdf**, pp1,6–8 and item/source roster: Fallout4 common price baseline; normal retail =3× source value; at least two comparable FO4 anchors for estimates. The existing668-record roster is the foundation, not newly claimed research.
+2. **Fallout Campaign Economy.pdf**, pp1,6â€“8 and item/source roster: Fallout4 common price baseline; normal retail =3Ã— source value; at least two comparable FO4 anchors for estimates. The existing668-record roster is the foundation, not newly claimed research.
 3. **edi.md** and **condition.md**: current regional/district multipliers, condition, disposition and SGR sales. Do not use the economy PDF's superseded barter, condition or per-shot rules.
 4. **Handgun Prices.json / Handgun Profiles P320.json**: preserve P326 pistol prices and P320 mechanics. **Adopted Firearms.json** preserves the Desert Eagles separately below.
-5. Supplied **EotE Core Rulebook**, printed160–164 (PDF169–173): weapon templates; qualities checked against the preceding gear section. **Standard_Galactica_Ruleset.md**: skill classification, attachments, condition, counted thrown explosives and explicit Multi-Scale. Fallout's accepted counted limited ordnance overrides SGR's narrative missile supply.
+5. Supplied **EotE Core Rulebook**, printed160â€“164 (PDF169â€“173): weapon templates; qualities checked against the preceding gear section. **Standard_Galactica_Ruleset.md**: skill classification, attachments, condition, counted thrown explosives and explicit Multi-Scale. Fallout's accepted counted limited ordnance overrides SGR's narrative missile supply.
 
 ## Reading the catalogue
 
@@ -18,13 +18,13 @@ Damage is base personal-scale damage, plus net Successes; subtract soak separate
 
 L=Ranged Light, H=Ranged Heavy, G=Gunnery. Qualities are EotE/SGR qualities, not Fallout videogame perks. Cumbersome compares against underlying Brawn (half displayed Strength): each missing point **increases difficulty**, not upgrades it. HP is unused attachment capacity in this offered configuration; included benefits are not a second free attachment. Weapon weights are campaign SGR carry kilograms, not extracted Fallout pounds or precise real-world measurements.
 
-New and Good/Used prices assume **Centro EDI5, neutral seller**, weapon only, no ammunition. Good/Used is mechanically Undamaged. For a new market: ordinary rarity0–3 price×EDI/5; rare rarity4+ price×(EDI+5)/10; then condition and disposition once. Rarity assignments here are campaign estimates. Military access is separate; there is no invented blanket military markup.
+New and Good/Used prices assume **Centro EDI5, neutral seller**, weapon only, no ammunition. Good/Used is mechanically Undamaged. For a new market: ordinary rarity0â€“3 priceÃ—EDI/5; rare rarity4+ priceÃ—(EDI+5)/10; then condition and disposition once. Rarity assignments here are campaign estimates. Military access is separate; there is no invented blanket military markup.
 
 Condition factors: Pristine1.2; New1; Good/Used.75; Fair.5; Poor.30 default; Scrap.125 default. Round only the final total half-up. Fair adds1Setback; Poor upgrades once; Scrap upgrades once plus1Setback and risks permanent jam on Despair. Selling uses the SGR table in edi.md, never a guaranteed fraction of these asking prices.
 
 ## Ammunition and reloads
 
-For ordinary firearms, one fight costs **one supply step per gun fired**, regardless of attacks or number of hits. Replenish one step with one listed magazine-equivalent. Empty→Stocked costs three steps; Low→Stocked one. The table's restock amount is neither ammunition included in the gun price nor a per-attack charge. A carried magazine's capacity is an accounting specification, not a new bullet counter.
+For ordinary firearms, one fight costs **one supply step per gun fired**, regardless of attacks or number of hits. Replenish one step with one listed magazine-equivalent. Emptyâ†’Stocked costs three steps; Lowâ†’Stocked one. The table's restock amount is neither ammunition included in the gun price nor a per-attack charge. A carried magazine's capacity is an accounting specification, not a new bullet counter.
 
 Stocked ammunition complications cost Despair; Low2Threat/Despair; Critical1Threat/Despair. Spend symbols deliberately. Apply the accepted shared-calibre exhaustion exception on Despair when already Low/Critical. Ordinary narrative reloads are free; forced ordinary reloads cost one maneuver per gun. Smaller magazines are cheaper under this already-approved abstraction; do not invent per-shot tracking to compensate.
 
@@ -40,19 +40,19 @@ Two-handed SMGs use Ranged Heavy and cannot be freely dual-wielded. The compact1
 
 Laser/plasma weapons have no imported stun setting, automatic disintegration, energy-specific soak bypass or damage added twice. Heavy repeaters use portable Fallout power/fuel assemblies; the E-Web's external generator and three-action tripod setup are not inherited. Listed Cumbersome still applies. Ordinary guns, rifles and automatics have no Breach. No calibre automatically grants Pierce or Vicious.
 
-All new numeric profiles are explicit reskins/adjustments. At one net Success against soak4, ordinary pistols cause2–5 wounds, standard rifles4–6, and the heavy support tiers substantially more; Auto-fire still needs its harder check and symbol expenditure. The diagnostics in the companion JSON are arithmetic checks, **not a claim of exhaustive simulation or equal-cost optimization**. The prior attachment-aware Auto-fire study remains relevant: automatic Advantage and multiple hits can be powerful.
+All new numeric profiles are explicit reskins/adjustments. At one net Success against soak4, ordinary pistols cause2â€“5 wounds, standard rifles4â€“6, and the heavy support tiers substantially more; Auto-fire still needs its harder check and symbol expenditure. The diagnostics in the companion JSON are arithmetic checks, **not a claim of exhaustive simulation or equal-cost optimization**. The prior attachment-aware Auto-fire study remains relevant: automatic Advantage and multiple hits can be powerful.
 
 ## Sidearms
 
 | Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Restock caps |
 |---|---|---|---|---|---|---|---|---|
-| W001 Pipe pistol (Denver pattern) | L | 4 / 5 | Short | — | 0 / 1 | 5 / .38 | 60 / 45 | 15 |
-| W002 Pipe revolver | L | 5 / 4 | Short | — | 1 / 2 | 6 / .45 | 75 / 56 | 36 |
-| W003 9mm pistol | L | 5 / 4 | Medium | — | 2 / 1 | 13 / 9mm | 105 / 79 | 39 |
-| W004 10mm pistol | L | 6 / 3 | Medium | — | 3 / 1 | 12 / 10mm | 135 / 101 | 72 |
-| W005 .357 Magnum revolver | L | 6 / 3 | Medium | — | 3 / 1 | 6 / .357 | 120 / 90 | 36 |
-| W006 .44 revolver | L | 7 / 3 | Medium | — | 3 / 2 | 6 / .44 | 297 / 223 | 54 |
-| W007 .45 Auto pistol | L | 6 / 3 | Medium | — | 3 / 1 | 7 / .45 | 180 / 135 | 42 |
+| W001 Pipe pistol (Denver pattern) | L | 4 / 5 | Short | â€” | 0 / 1 | 5 / .38 | 60 / 45 | 15 |
+| W002 Pipe revolver | L | 5 / 4 | Short | â€” | 1 / 2 | 6 / .45 | 75 / 56 | 36 |
+| W003 9mm pistol | L | 5 / 4 | Medium | â€” | 2 / 1 | 13 / 9mm | 105 / 79 | 39 |
+| W004 10mm pistol | L | 6 / 3 | Medium | â€” | 3 / 1 | 12 / 10mm | 135 / 101 | 72 |
+| W005 .357 Magnum revolver | L | 6 / 3 | Medium | â€” | 3 / 1 | 6 / .357 | 120 / 90 | 36 |
+| W006 .44 revolver | L | 7 / 3 | Medium | â€” | 3 / 2 | 6 / .44 | 297 / 223 | 54 |
+| W007 .45 Auto pistol | L | 6 / 3 | Medium | â€” | 3 / 1 | 7 / .45 | 180 / 135 | 42 |
 | W008 Hunting revolver | L | 8 / 3 | Medium | Cumbersome 3 | 2 / 2 | 5 / .45-70 | 450 / 338 | 45 |
 | W009 12.7mm pistol | L | 8 / 3 | Medium | Cumbersome 3 | 2 / 2 | 7 / 12.7mm | 420 / 315 | 84 |
 | W010 Type 80 automatic pistol | L | 5 / 3 | Medium | Auto-fire; Inaccurate 1 | 2 / 1.16 | 20 / 7.62x25 | 300 / 225 | 120 |
@@ -71,14 +71,14 @@ All new numeric profiles are explicit reskins/adjustments. At one net Success ag
 | Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Restock caps |
 |---|---|---|---|---|---|---|---|---|
 | W015 Pipe rifle | H | 7 / 5 | Medium | Cumbersome 2 | 1 / 5 | 12 / .38 | 90 / 68 | 36 |
-| W016 Varmint rifle | H | 7 / 4 | Long | — | 3 / 3 | 5 / 5.56 | 135 / 101 | 30 |
-| W017 Hunting rifle | H | 8 / 3 | Long | — | 3 / 4 | 5 / .308 | 165 / 124 | 45 |
-| W018 Service rifle | H | 9 / 3 | Long | — | 4 / 4 | 20 / 5.56 | 300 / 225 | 120 |
-| W019 Combat rifle (.45 semiauto) | H | 9 / 3 | Long | — | 4 / 4 | 20 / .45 | 351 / 263 | 120 |
+| W016 Varmint rifle | H | 7 / 4 | Long | â€” | 3 / 3 | 5 / 5.56 | 135 / 101 | 30 |
+| W017 Hunting rifle | H | 8 / 3 | Long | â€” | 3 / 4 | 5 / .308 | 165 / 124 | 45 |
+| W018 Service rifle | H | 9 / 3 | Long | â€” | 4 / 4 | 20 / 5.56 | 300 / 225 | 120 |
+| W019 Combat rifle (.45 semiauto) | H | 9 / 3 | Long | â€” | 4 / 4 | 20 / .45 | 351 / 263 | 120 |
 | W020 Assault carbine (5mm) | H | 8 / 3 | Medium | Auto-fire | 3 / 3 | 24 / 5mm | 450 / 338 | 72 |
 | W021 Assault rifle (5.56 automatic) | H | 9 / 3 | Long | Auto-fire; Cumbersome 3 | 4 / 6 | 30 / 5.56 | 600 / 450 | 180 |
-| W022 Handmade rifle (semiauto) | H | 9 / 3 | Long | — | 4 / 4 | 10 / 7.62 rifle | 408 / 306 | 60 |
-| W023 Lever-action rifle | H | 9 / 3 | Long | — | 3 / 4 | 5 / .45-70 | 603 / 452 | 45 |
+| W022 Handmade rifle (semiauto) | H | 9 / 3 | Long | â€” | 4 / 4 | 10 / 7.62 rifle | 408 / 306 | 60 |
+| W023 Lever-action rifle | H | 9 / 3 | Long | â€” | 3 / 4 | 5 / .45-70 | 603 / 452 | 45 |
 | W024 Marksman carbine | H | 9 / 3 | Long | Accurate 1 | 3 / 4 | 20 / 5.56 | 570 / 428 | 120 |
 | W025 Sniper rifle (.308) | H | 10 / 3 | Extreme | Cumbersome 3; Prepare 1 | 3 / 5 | 5 / .308 | 660 / 495 | 45 |
 | W026 Anti-materiel rifle | H | 12 / 2 | Extreme | Cumbersome 5; Pierce 2; Prepare 1 | 3 / 8 | 8 / .50 rifle | 1050 / 788 | 96 |
@@ -106,9 +106,9 @@ All new numeric profiles are explicit reskins/adjustments. At one net Success ag
 
 | Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Restock caps |
 |---|---|---|---|---|---|---|---|---|
-| W036 Laser pistol | L | 6 / 3 | Medium | — | 3 / 1 | 30 / fusion cell | 207 / 155 | 270 |
-| W037 Short laser rifle | H | 9 / 3 | Medium | — | 4 / 3 | 30 / fusion cell | 231 / 173 | 270 |
-| W038 Plasma pistol | L | 7 / 3 | Medium | — | 3 / 2 | 30 / plasma | 369 / 277 | 450 |
+| W036 Laser pistol | L | 6 / 3 | Medium | â€” | 3 / 1 | 30 / fusion cell | 207 / 155 | 270 |
+| W037 Short laser rifle | H | 9 / 3 | Medium | â€” | 4 / 3 | 30 / fusion cell | 231 / 173 | 270 |
+| W038 Plasma pistol | L | 7 / 3 | Medium | â€” | 3 / 2 | 30 / plasma | 369 / 277 | 450 |
 | W039 Short plasma rifle | H | 10 / 3 | Medium | Cumbersome 3 | 4 / 5 | 30 / plasma | 462 / 347 | 450 |
 | W040 Gauss rifle | H | 12 / 2 | Long | Pierce 2; Cumbersome 3; Prepare 1 | 3 / 6 | 7 / 2mm | 684 / 513 | 210 |
 | W041 Gatling laser | G | 15 / 2 | Long | Auto-fire; Cumbersome 5; Pierce 2; Vicious 1 | 4 / 9 | 500 / core charge | 1500 / 1125 | 600 |
@@ -126,95 +126,95 @@ All new numeric profiles are explicit reskins/adjustments. At one net Success ag
 
 C/S/B refer to the existing roster evidence grades; none establishes regional availability. Selected-profile references describe the specified configuration only. Every Estimate states its two FO4 comparison anchors and judgment; no New Vegas price is multiplied into this economy.
 
-**W001 Pipe pistol (Denver pattern) — Source value with campaign configuration; base 20.** Anchors: FO4 pipe pistol20; I301. Existing five-round semiautomatic campaign pattern; not the twelve-round FO4 receiver. Mechanical basis: Slugthrower pistol, unchanged. Existing.
+**W001 Pipe pistol (Denver pattern) â€” Source value with campaign configuration; base 20.** Anchors: FO4 pipe pistol20; I301. Existing five-round semiautomatic campaign pattern; not the twelve-round FO4 receiver. Mechanical basis: Slugthrower pistol, unchanged. Existing.
 
-**W002 Pipe revolver — Source-checked selected profile; base 25.** Anchors: FO4 pipe revolver25. Plain FO4 revolver price; additional damage and better crit over crude pipe pistol are adaptation. Mechanical basis: Slugthrower pistol: +1 damage, crit4, HP1. Proposed campaign adaptation.
+**W002 Pipe revolver â€” Source-checked selected profile; base 25.** Anchors: FO4 pipe revolver25. Plain FO4 revolver price; additional damage and better crit over crude pipe pistol are adaptation. Mechanical basis: Slugthrower pistol: +1 damage, crit4, HP1. Proposed campaign adaptation.
 
-**W003 9mm pistol — Estimate; base 35.** Anchors: FO4 pipe pistol20; I301. P326 approved estimate between pipe20 and10mm45; preserve existing price. Mechanical basis: Light blaster pistol, no stun. Existing.
+**W003 9mm pistol â€” Estimate; base 35.** Anchors: FO4 pipe pistol20; I301. P326 approved estimate between pipe20 and10mm45; preserve existing price. Mechanical basis: Light blaster pistol, no stun. Existing.
 
-**W004 10mm pistol — Roster B; base 45.** Anchors: I301. Selected45 base profile, not equipped50; P320 profile retained. Mechanical basis: Blaster pistol, no stun. Existing.
+**W004 10mm pistol â€” Roster B; base 45.** Anchors: I301. Selected45 base profile, not equipped50; P320 profile retained. Mechanical basis: Blaster pistol, no stun. Existing.
 
-**W005 .357 Magnum revolver — Estimate; base 40.** Anchors: FO4 pipe revolver25; FO4 plain .4499. P326 approved estimate; ordinary civilian revolver, below premium .44. Mechanical basis: Blaster pistol, no stun. Existing.
+**W005 .357 Magnum revolver â€” Estimate; base 40.** Anchors: FO4 pipe revolver25; FO4 plain .4499. P326 approved estimate; ordinary civilian revolver, below premium .44. Mechanical basis: Blaster pistol, no stun. Existing.
 
-**W006 .44 revolver — Source-checked selected profile; base 99.** Anchors: FO4 plain .4499. P326 source-checked plain .44; not Kellogg's named pistol. Mechanical basis: Heavy blaster pistol, no stun. Existing.
+**W006 .44 revolver â€” Source-checked selected profile; base 99.** Anchors: FO4 plain .4499. P326 source-checked plain .44; not Kellogg's named pistol. Mechanical basis: Heavy blaster pistol, no stun. Existing.
 
-**W007 .45 Auto pistol — Estimate; base 60.** Anchors: I301; FO4 plain .4499. Estimate between ordinary10mm45 and heavy .4499; exact60 is judgment, not a New Vegas conversion. Mechanical basis: Blaster pistol, no stun. Proposed campaign adaptation.
+**W007 .45 Auto pistol â€” Estimate; base 60.** Anchors: I301; FO4 plain .4499. Estimate between ordinary10mm45 and heavy .4499; exact60 is judgment, not a New Vegas conversion. Mechanical basis: Blaster pistol, no stun. Proposed campaign adaptation.
 
-**W008 Hunting revolver — Estimate; base 150.** Anchors: FO4 plain .4499; I353. Estimate between .4499 and .45-70 lever rifle201; large-frame hunting sidearm. No free scope bonus. Mechanical basis: Heavy blaster pistol: +1 damage, Cumbersome3, HP2. Proposed campaign adaptation.
+**W008 Hunting revolver â€” Estimate; base 150.** Anchors: FO4 plain .4499; I353. Estimate between .4499 and .45-70 lever rifle201; large-frame hunting sidearm. No free scope bonus. Mechanical basis: Heavy blaster pistol: +1 damage, Cumbersome3, HP2. Proposed campaign adaptation.
 
-**W009 12.7mm pistol — Estimate; base 140.** Anchors: FO4 plain .4499; I307. Estimate above heavy revolver99 and below assault rifle182; uncommon heavy semiauto. Mechanical basis: Heavy blaster pistol: +1 damage, Cumbersome3, HP2. Proposed campaign adaptation.
+**W009 12.7mm pistol â€” Estimate; base 140.** Anchors: FO4 plain .4499; I307. Estimate above heavy revolver99 and below assault rifle182; uncommon heavy semiauto. Mechanical basis: Heavy blaster pistol: +1 damage, Cumbersome3, HP2. Proposed campaign adaptation.
 
-**W010 Type 80 automatic pistol — Estimate; base 100.** Anchors: FO4 plain .4499; I398. Revised FO4-based estimate near .4499 and SMG109; replaces no accepted purchase. Previous675 Good quote used FO3 anchors and remains a withdrawn proposal. Mechanical basis: IR-5 Intimidator, Dangerous Covenants41-42. Proposed campaign adaptation.
+**W010 Type 80 automatic pistol â€” Estimate; base 100.** Anchors: FO4 plain .4499; I398. Revised FO4-based estimate near .4499 and SMG109; replaces no accepted purchase. Previous675 Good quote used FO3 anchors and remains a withdrawn proposal. Mechanical basis: IR-5 Intimidator, Dangerous Covenants41-42. Proposed campaign adaptation.
 
-**W011 Improvised .38 SMG — Estimate; base 45.** Anchors: FO4 pipe pistol20; I398. Estimate above crude pistol20, below manufactured SMG109; stocked two-hand workshop pattern. Mechanical basis: IR-5: Heavy skill, shorter range, crit4, heavier. Proposed campaign adaptation.
+**W011 Improvised .38 SMG â€” Estimate; base 45.** Anchors: FO4 pipe pistol20; I398. Estimate above crude pistol20, below manufactured SMG109; stocked two-hand workshop pattern. Mechanical basis: IR-5: Heavy skill, shorter range, crit4, heavier. Proposed campaign adaptation.
 
-**W012 9mm SMG — Estimate; base 80.** Anchors: I301; I398. Estimate between factory sidearm45 and .45 SMG109; basic stocked9mm automatic. Mechanical basis: IR-5: remove Inaccurate, Heavy skill, HP3. Proposed campaign adaptation.
+**W012 9mm SMG â€” Estimate; base 80.** Anchors: I301; I398. Estimate between factory sidearm45 and .45 SMG109; basic stocked9mm automatic. Mechanical basis: IR-5: remove Inaccurate, Heavy skill, HP3. Proposed campaign adaptation.
 
-**W013 10mm SMG (compact) — Estimate; base 100.** Anchors: I301; I398. Estimate between10mm45 and .45 SMG109; compact one-hand profile trades reach/accuracy for portability. Mechanical basis: SE-14r: Short, Inaccurate1, no stun. Proposed campaign adaptation.
+**W013 10mm SMG (compact) â€” Estimate; base 100.** Anchors: I301; I398. Estimate between10mm45 and .45 SMG109; compact one-hand profile trades reach/accuracy for portability. Mechanical basis: SE-14r: Short, Inaccurate1, no stun. Proposed campaign adaptation.
 
-**W014 .45 submachine gun — Roster C; base 109.** Anchors: I398. FO4 ordinary drum-fed SMG109, not unique Spray n Pray. Mechanical basis: SE-14r: Heavy skill, HP3, weight4, no stun. Proposed campaign adaptation.
+**W014 .45 submachine gun â€” Roster C; base 109.** Anchors: I398. FO4 ordinary drum-fed SMG109, not unique Spray n Pray. Mechanical basis: SE-14r: Heavy skill, HP3, weight4, no stun. Proposed campaign adaptation.
 
-**W015 Pipe rifle — Estimate; base 30.** Anchors: FO4 pipe pistol20; I345. Estimate for a stocked improvised weapon between pistol20 and hunting rifle55; not Danny's pistol. Mechanical basis: Slugthrower rifle, unchanged. Proposed campaign adaptation.
+**W015 Pipe rifle â€” Estimate; base 30.** Anchors: FO4 pipe pistol20; I345. Estimate for a stocked improvised weapon between pistol20 and hunting rifle55; not Danny's pistol. Mechanical basis: Slugthrower rifle, unchanged. Proposed campaign adaptation.
 
-**W016 Varmint rifle — Estimate; base 45.** Anchors: FO4 pipe pistol20; I345. Estimate below hunting rifle55 and above improvised pistol20; small bolt-action utility rifle. Mechanical basis: Slugthrower rifle: crit4, Long, remove Cumbersome, HP3. Proposed campaign adaptation.
+**W016 Varmint rifle â€” Estimate; base 45.** Anchors: FO4 pipe pistol20; I345. Estimate below hunting rifle55 and above improvised pistol20; small bolt-action utility rifle. Mechanical basis: Slugthrower rifle: crit4, Long, remove Cumbersome, HP3. Proposed campaign adaptation.
 
-**W017 Hunting rifle — Roster C; base 55.** Anchors: I345. FO4 hunting rifle55. Scoped/advanced receivers are not included. Mechanical basis: Blaster rifle: damage8, HP3, no stun. Proposed campaign adaptation.
+**W017 Hunting rifle â€” Roster C; base 55.** Anchors: I345. FO4 hunting rifle55. Scoped/advanced receivers are not included. Mechanical basis: Blaster rifle: damage8, HP3, no stun. Proposed campaign adaptation.
 
-**W018 Service rifle — Estimate; base 100.** Anchors: I345; I320. Estimate between hunting55 and combat117; standard semiautomatic infantry rifle. Mechanical basis: Blaster rifle, no stun. Proposed campaign adaptation.
+**W018 Service rifle â€” Estimate; base 100.** Anchors: I345; I320. Estimate between hunting55 and combat117; standard semiautomatic infantry rifle. Mechanical basis: Blaster rifle, no stun. Proposed campaign adaptation.
 
-**W019 Combat rifle (.45 semiauto) — Roster C; base 117.** Anchors: I320. FO4 ordinary combat rifle117. Automatic receiver is a separate configuration. Mechanical basis: Blaster rifle, no stun. Proposed campaign adaptation.
+**W019 Combat rifle (.45 semiauto) â€” Roster C; base 117.** Anchors: I320. FO4 ordinary combat rifle117. Automatic receiver is a separate configuration. Mechanical basis: Blaster rifle, no stun. Proposed campaign adaptation.
 
-**W020 Assault carbine (5mm) — Estimate; base 150.** Anchors: I320; I307. Estimate between combat117 and assault182 for compact military automatic. Mechanical basis: Heavy blaster rifle: damage8, Medium, no Cumbersome, HP3. Proposed campaign adaptation.
+**W020 Assault carbine (5mm) â€” Estimate; base 150.** Anchors: I320; I307. Estimate between combat117 and assault182 for compact military automatic. Mechanical basis: Heavy blaster rifle: damage8, Medium, no Cumbersome, HP3. Proposed campaign adaptation.
 
-**W021 Assault rifle (5.56 automatic) — Estimate; base 200.** Anchors: I307; I342. Estimate: FO4 assault182 and handmade136 anchor military rifle price; automatic configuration premium18 above182 is explicit estimate. Mechanical basis: Heavy blaster rifle: damage9. Proposed campaign adaptation.
+**W021 Assault rifle (5.56 automatic) â€” Estimate; base 200.** Anchors: I307; I342. Estimate: FO4 assault182 and handmade136 anchor military rifle price; automatic configuration premium18 above182 is explicit estimate. Mechanical basis: Heavy blaster rifle: damage9. Proposed campaign adaptation.
 
-**W022 Handmade rifle (semiauto) — Roster C; base 136.** Anchors: I342. FO4 handmade136; generic western example is a campaign availability decision, not a Nuka-World plot import. Mechanical basis: Blaster rifle, no stun. Proposed campaign adaptation.
+**W022 Handmade rifle (semiauto) â€” Roster C; base 136.** Anchors: I342. FO4 handmade136; generic western example is a campaign availability decision, not a Nuka-World plot import. Mechanical basis: Blaster rifle, no stun. Proposed campaign adaptation.
 
-**W023 Lever-action rifle — Roster C; base 201.** Anchors: I353. FO4 lever-action201 retained even where cheaper rifles have similar combat stats. Mechanical basis: Blaster rifle: HP3, no stun. Proposed campaign adaptation.
+**W023 Lever-action rifle â€” Roster C; base 201.** Anchors: I353. FO4 lever-action201 retained even where cheaper rifles have similar combat stats. Mechanical basis: Blaster rifle: HP3, no stun. Proposed campaign adaptation.
 
-**W024 Marksman carbine — Estimate; base 190.** Anchors: I320; I307. Estimate190 above combat117/assault182 for selected precision configuration; includes sight benefit once. Mechanical basis: Blaster rifle: Accurate1, HP3, no stun. Proposed campaign adaptation.
+**W024 Marksman carbine â€” Estimate; base 190.** Anchors: I320; I307. Estimate190 above combat117/assault182 for selected precision configuration; includes sight benefit once. Mechanical basis: Blaster rifle: Accurate1, HP3, no stun. Proposed campaign adaptation.
 
-**W025 Sniper rifle (.308) — Estimate; base 220.** Anchors: I345; I339. Estimate220 near Gauss228, above basic hunting55, for precision rifle/optic package. Mechanical basis: Heavy blaster rifle: no Auto-fire, Extreme, Prepare1, HP3. Proposed campaign adaptation.
+**W025 Sniper rifle (.308) â€” Estimate; base 220.** Anchors: I345; I339. Estimate220 near Gauss228, above basic hunting55, for precision rifle/optic package. Mechanical basis: Heavy blaster rifle: no Auto-fire, Extreme, Prepare1, HP3. Proposed campaign adaptation.
 
-**W026 Anti-materiel rifle — Estimate; base 350.** Anchors: I339; I357. Estimate between Gauss228 and minigun382 for a specialist heavy precision weapon; ordinary ball ammunition, no explosive effect. Mechanical basis: Light repeater: +1 damage, crit2, Pierce2, Extreme, no Auto-fire, Cumbersome5, Prepare1. Proposed campaign adaptation.
+**W026 Anti-materiel rifle â€” Estimate; base 350.** Anchors: I339; I357. Estimate between Gauss228 and minigun382 for a specialist heavy precision weapon; ordinary ball ammunition, no explosive effect. Mechanical basis: Light repeater: +1 damage, crit2, Pierce2, Extreme, no Auto-fire, Cumbersome5, Prepare1. Proposed campaign adaptation.
 
-**W027 Single-barrel shotgun — Estimate; base 25.** Anchors: Double-barrel39; I345. Estimate below double-barrel39 and hunting55; simple one-barrel field gun. Mechanical basis: Slugthrower rifle: crit3, Short, Blast3, no Cumbersome. Proposed campaign adaptation.
+**W027 Single-barrel shotgun â€” Estimate; base 25.** Anchors: Double-barrel39; I345. Estimate below double-barrel39 and hunting55; simple one-barrel field gun. Mechanical basis: Slugthrower rifle: crit3, Short, Blast3, no Cumbersome. Proposed campaign adaptation.
 
-**W028 Double-barrel caravan shotgun — Source-checked selected profile; base 39.** Anchors: Double-barrel39. Selected ordinary FO4 short double-barrel39; caravan styling is adaptation. No free Linked attack. Mechanical basis: Flame projector: crit3, Blast4, no Burn, weight4. Proposed campaign adaptation.
+**W028 Double-barrel caravan shotgun â€” Source-checked selected profile; base 39.** Anchors: Double-barrel39. Selected ordinary FO4 short double-barrel39; caravan styling is adaptation. No free Linked attack. Mechanical basis: Flame projector: crit3, Blast4, no Burn, weight4. Proposed campaign adaptation.
 
-**W029 Lever-action shotgun — Estimate; base 70.** Anchors: Double-barrel39; I320. Estimate between double39 and combat rifle117 for manually repeating shotgun. Mechanical basis: Flame projector: crit3, Blast4, no Burn, weight4. Proposed campaign adaptation.
+**W029 Lever-action shotgun â€” Estimate; base 70.** Anchors: Double-barrel39; I320. Estimate between double39 and combat rifle117 for manually repeating shotgun. Mechanical basis: Flame projector: crit3, Blast4, no Burn, weight4. Proposed campaign adaptation.
 
-**W030 Hunting shotgun — Estimate; base 85.** Anchors: Double-barrel39; I320. Estimate between double39 and combat117; pump-action, unmodified tube. Mechanical basis: Flame projector: crit3, Blast4, no Burn, HP3. Proposed campaign adaptation.
+**W030 Hunting shotgun â€” Estimate; base 85.** Anchors: Double-barrel39; I320. Estimate between double39 and combat117; pump-action, unmodified tube. Mechanical basis: Flame projector: crit3, Blast4, no Burn, HP3. Proposed campaign adaptation.
 
-**W031 Combat shotgun — Estimate; base 90.** Anchors: Double-barrel39; I320. Estimate90 between39/117; disputed FO4 values65/94/87 are NOT averaged or marked confirmed. Mechanical basis: Flame projector: crit3, Blast4, no Burn, HP3. Proposed campaign adaptation.
+**W031 Combat shotgun â€” Estimate; base 90.** Anchors: Double-barrel39; I320. Estimate90 between39/117; disputed FO4 values65/94/87 are NOT averaged or marked confirmed. Mechanical basis: Flame projector: crit3, Blast4, no Burn, HP3. Proposed campaign adaptation.
 
-**W032 Riot shotgun — Estimate; base 150.** Anchors: I320; I307. Estimate between combat117 and assault182; specialised semiautomatic drum-fed shotgun. Greater price does not imply greater per-hit damage. Mechanical basis: Combat-shotgun adaptation: capacity12, weight5; no Auto-fire. Proposed campaign adaptation.
+**W032 Riot shotgun â€” Estimate; base 150.** Anchors: I320; I307. Estimate between combat117 and assault182; specialised semiautomatic drum-fed shotgun. Greater price does not imply greater per-hit damage. Mechanical basis: Combat-shotgun adaptation: capacity12, weight5; no Auto-fire. Proposed campaign adaptation.
 
-**W033 Light machine gun (5.56) — Estimate; base 300.** Anchors: I307; I357. Estimate between assault182 and minigun382 for belt/drum support gun. Mechanical basis: Light repeating blaster, unchanged. Proposed campaign adaptation.
+**W033 Light machine gun (5.56) â€” Estimate; base 300.** Anchors: I307; I357. Estimate between assault182 and minigun382 for belt/drum support gun. Mechanical basis: Light repeating blaster, unchanged. Proposed campaign adaptation.
 
-**W034 Minigun — Roster C; base 382.** Anchors: I357. FO4 minigun382. Price does not grant access or make its ammunition cheap. Mechanical basis: Heavy repeating blaster; portable Fallout assembly replaces external generator/tripod setup. Proposed campaign adaptation.
+**W034 Minigun â€” Roster C; base 382.** Anchors: I357. FO4 minigun382. Price does not grant access or make its ammunition cheap. Mechanical basis: Heavy repeating blaster; portable Fallout assembly replaces external generator/tripod setup. Proposed campaign adaptation.
 
-**W035 Flamer — Roster C; base 137.** Anchors: I332. FO4 flamer137; fuel units are economic inventory units, not litres. Mechanical basis: Flame projector, unchanged. Proposed campaign adaptation.
+**W035 Flamer â€” Roster C; base 137.** Anchors: I332. FO4 flamer137; fuel units are economic inventory units, not litres. Mechanical basis: Flame projector, unchanged. Proposed campaign adaptation.
 
-**W036 Laser pistol — Source-checked selected profile; base 69.** Anchors: Laser gun69. Selected FO4 pistol configuration69; not every laser configuration uses this price. Mechanical basis: Blaster pistol, no stun. Proposed campaign adaptation.
+**W036 Laser pistol â€” Source-checked selected profile; base 69.** Anchors: Laser gun69. Selected FO4 pistol configuration69; not every laser configuration uses this price. Mechanical basis: Blaster pistol, no stun. Proposed campaign adaptation.
 
-**W037 Short laser rifle — Source-checked selected profile; base 77.** Anchors: Prima short laser rifle77. Primary-guide configuration: standard capacitor, short barrel/stock, standard sights, no muzzle. Mechanical basis: Blaster carbine, no stun. Proposed campaign adaptation.
+**W037 Short laser rifle â€” Source-checked selected profile; base 77.** Anchors: Prima short laser rifle77. Primary-guide configuration: standard capacitor, short barrel/stock, standard sights, no muzzle. Mechanical basis: Blaster carbine, no stun. Proposed campaign adaptation.
 
-**W038 Plasma pistol — Source-checked selected profile; base 123.** Anchors: Plasma gun123. Selected plain pistol configuration123; no automatic disintegration or armour bypass. Mechanical basis: Heavy blaster pistol, no stun. Proposed campaign adaptation.
+**W038 Plasma pistol â€” Source-checked selected profile; base 123.** Anchors: Plasma gun123. Selected plain pistol configuration123; no automatic disintegration or armour bypass. Mechanical basis: Heavy blaster pistol, no stun. Proposed campaign adaptation.
 
-**W039 Short plasma rifle — Source-checked selected profile; base 154.** Anchors: Prima short plasma rifle154. Primary-guide configuration: standard capacitor, short barrel/stock and sights. Mechanical basis: Bowcaster damage/range: no Knockdown or cocking maneuver, HP4. Proposed campaign adaptation.
+**W039 Short plasma rifle â€” Source-checked selected profile; base 154.** Anchors: Prima short plasma rifle154. Primary-guide configuration: standard capacitor, short barrel/stock and sights. Mechanical basis: Bowcaster damage/range: no Knockdown or cocking maneuver, HP4. Proposed campaign adaptation.
 
-**W040 Gauss rifle — Roster C; base 228.** Anchors: I339. FO4 Gauss228; charging becomes Prepare1, not free rifle damage plus extra attack. Mechanical basis: Heavy blaster rifle: damage12/crit2, Pierce2, Prepare1, no Auto-fire. Proposed campaign adaptation.
+**W040 Gauss rifle â€” Roster C; base 228.** Anchors: I339. FO4 Gauss228; charging becomes Prepare1, not free rifle damage plus extra attack. Mechanical basis: Heavy blaster rifle: damage12/crit2, Pierce2, Prepare1, no Auto-fire. Proposed campaign adaptation.
 
-**W041 Gatling laser — Estimate; base 500.** Anchors: I357; I339. Estimate500 above minigun382/Gauss228 for sustained energy support. Disputed332/750/804 values not confirmed or averaged. Mechanical basis: Heavy repeating blaster; portable integrated core replaces external generator setup. Proposed campaign adaptation.
+**W041 Gatling laser â€” Estimate; base 500.** Anchors: I357; I339. Estimate500 above minigun382/Gauss228 for sustained energy support. Disputed332/750/804 values not confirmed or averaged. Mechanical basis: Heavy repeating blaster; portable integrated core replaces external generator setup. Proposed campaign adaptation.
 
-**W042 Recharger rifle — Estimate; base 120.** Anchors: Laser gun69; I339. Estimate between laser69 and Gauss228 for integral recharge equipment; weaker output pays for zero ammunition bill. Mechanical basis: Light blaster pistol: Heavy skill, damage6, Prepare1; recharge convention below. Proposed campaign adaptation.
+**W042 Recharger rifle â€” Estimate; base 120.** Anchors: Laser gun69; I339. Estimate between laser69 and Gauss228 for integral recharge equipment; weaker output pays for zero ammunition bill. Mechanical basis: Light blaster pistol: Heavy skill, damage6, Prepare1; recharge convention below. Proposed campaign adaptation.
 
-**W043 Grenade rifle (40mm) — Estimate; base 180.** Anchors: I334; I358. Estimate180 between a frag50 and missile launcher314; reusable grenade delivery system. Mechanical basis: Frag grenade payload, rifle skill/range, reloadable launcher. Proposed campaign adaptation.
+**W043 Grenade rifle (40mm) â€” Estimate; base 180.** Anchors: I334; I358. Estimate180 between a frag50 and missile launcher314; reusable grenade delivery system. Mechanical basis: Frag grenade payload, rifle skill/range, reloadable launcher. Proposed campaign adaptation.
 
-**W044 Missile launcher — Roster C; base 314.** Anchors: I358. FO4 single-tube launcher314, dumbfire round; no lock-on receiver included. Mechanical basis: Missile tube: remove Guided3, LimitedAmmo1 not6. Proposed campaign adaptation.
+**W044 Missile launcher â€” Roster C; base 314.** Anchors: I358. FO4 single-tube launcher314, dumbfire round; no lock-on receiver included. Mechanical basis: Missile tube: remove Guided3, LimitedAmmo1 not6. Proposed campaign adaptation.
 
-**W045 Fat Man — Roster C; base 500.** Anchors: I330. FO4 standard Fat Man500; no MIRV or legendary multiplier. Mechanical basis: Thermal detonator payload: crit2, no Vicious4, launcher handling/range. Proposed campaign adaptation.
+**W045 Fat Man â€” Roster C; base 500.** Anchors: I330. FO4 standard Fat Man500; no MIRV or legendary multiplier. Mechanical basis: Thermal detonator payload: crit2, no Vicious4, launcher handling/range. Proposed campaign adaptation.
 
 ## Ammunition anchors
 
@@ -246,7 +246,7 @@ C/S/B refer to the existing roster evidence grades; none establishes regional av
 | core charge | 0.4 | 1.2 | Derived: Fusion Core I017=200 for500charges. Derived economic division only; 500charges use one600-cap core, never500cores. |
 | recharge | 0 | 0 | Special: Integral recharger. No external consumable. Prepare1 between attacks represents recharge; power-system failures remain repair events. |
 
-Common/rare ammunition assignments for EDI are in the JSON. Rarity6: plasma,2mm,missiles,mini-nukes,cores and40mm. Others rarity3 for quoting this catalogue; these are proposed market assignments. No weapon-condition discount applies to fresh ammunition. .50 rifle,12.7mm pistol,.50AE,7.62 rifle and7.62×25 are distinct supplies even when prices coincide.
+Common/rare ammunition assignments for EDI are in the JSON. Rarity6: plasma,2mm,missiles,mini-nukes,cores and40mm. Others rarity3 for quoting this catalogue; these are proposed market assignments. No weapon-condition discount applies to fresh ammunition. .50 rifle,12.7mm pistol,.50AE,7.62 rifle and7.62Ã—25 are distinct supplies even when prices coincide.
 
 ## Preserved custom weapons and unresolved older proposals
 
@@ -260,10 +260,10 @@ Common/rare ammunition assignments for EDI are in the JSON. Rarity6: plasma,2mm,
 
 - [Riot shotgun](https://fallout.fandom.com/wiki/Riot_shotgun): semiautomatic, 12-round drum; no Auto-fire quality.
 
-- Local economic owner: Fallout Campaign Economy.pdf pp1,6–8; original668-record catalogue retained unchanged in docs/catalogue.json. Individual item URLs and both reference sites retained in the companion JSON for roster-derived entries.
+- Local economic owner: Fallout Campaign Economy.pdf pp1,6â€“8; original668-record catalogue retained unchanged in docs/catalogue.json. Individual item URLs and both reference sites retained in the companion JSON for roster-derived entries.
 - Local rules: current-rules.md; edi.md; condition.md; Handgun Prices.json; Handgun Profiles P320.json; Adopted Firearms.json; Type80 proposal.md; Dual Auto-fire Attachment Balance.md. Earlier superseded mechanical/economic paragraphs are historical.
-- EotE Core Rulebook supplied PDF: Table5-5 printed160/PDF169, gear qualities and descriptions160–164. New profiles list every material template adjustment; EotE credit costs do not determine caps.
-- [Dangerous Covenants](https://www.imadeyoursite.com/Edge/Dangerous%20Covenants.pdf), printed41–42, IR-5/SE-14r: previously inspected campaign research, not a newly claimed full-book review.
+- EotE Core Rulebook supplied PDF: Table5-5 printed160/PDF169, gear qualities and descriptions160â€“164. New profiles list every material template adjustment; EotE credit costs do not determine caps.
+- [Dangerous Covenants](https://www.imadeyoursite.com/Edge/Dangerous%20Covenants.pdf), printed41â€“42, IR-5/SE-14r: previously inspected campaign research, not a newly claimed full-book review.
 - [Fallout4 rifles table](https://www.gamerguides.com/fallout-4/database/weapons/rifles): configuration/capacity and roster cross-check.
 - [Fallout4 pistols table](https://www.gamerguides.com/fallout-4/database/weapons/pistols): plain .4499, pipe20/revolver25, capacities. Equipped10mm50 does not replace chosen base45.
 - [Prima official-guide rifle configurations](https://primagames.com/eguides/fallout-4-eguide/inv/guns/non-automatic-rifles): short laser rifle77 and short plasma rifle154 with named parts.

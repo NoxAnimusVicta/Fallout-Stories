@@ -8,13 +8,13 @@ SGR audit P151, reconciled through Session 5 closure P466; release 3.11.0. Ronin
 
 - All otherwise unspent Advantage outside combat recovers 1 strain each unless the player specifies otherwise. Includes the end-of-encounter recovery check; replaces, does not stack with, its older two-Advantage rate. Minimum strain 0. In combat, the player chooses spends.
 - After an encounter, make one Simple Cool or Discipline check: recover 1 strain per Success, plus the default above. Adequate full sleep clears strain; a session boundary or drink does not.
-- Session XP: 5 for management/downtime; 10–15 for significant combat/objectives; 20–25 for exceptional sessions; 25 gameplay maximum. No XP per die roll, kill or message. Training awards stay in separate ledgers. Ling Sessions 1 and 2 each award 10 unrestricted XP once. Session 1 XP paid for Grit and Rapid Reaction; Session 2 XP subsequently paid for Improved Quick Draw D2; Session 3 awards 10 XP at closure: The 10 XP were then spent on Quick Strike C2 (rank 2): after Session 3, 0 available, 140 total and 140 spent. Session 4 awards 25 XP: 25 available, 165 total and 140 spent. Ronin’s separate historical award does not transfer.
+- Session XP: 5 for management/downtime; 10â€“15 for significant combat/objectives; 20â€“25 for exceptional sessions; 25 gameplay maximum. No XP per die roll, kill or message. Training awards stay in separate ledgers. Ling Sessions 1 and 2 each award 10 unrestricted XP once. Session 1 XP paid for Grit and Rapid Reaction; Session 2 XP subsequently paid for Improved Quick Draw D2; Session 3 awards 10 XP at closure: The 10 XP were then spent on Quick Strike C2 (rank 2): after Session 3, 0 available, 140 total and 140 spent. Session 4 awards 25 XP: 25 available, 165 total and 140 spent. Roninâ€™s separate historical award does not transfer.
 - SPECIAL is doubled display only. Blade Technique uses Agility for checks AND Melee damage contribution. Both Piloting skills use Perception. See [SPECIAL clarifications](special.md).
 - Personal Destiny refreshes at gameplay-session start only. No shared pool, flip, reload refresh or session-end refill.
-- Distinct Personal/Vehicle range bands; weapon range scale and damage scale are independent. Power armor silhouette 2, personal movement, vehicle Armour/hull. Each 10 Pierce ignores 1 Armour; lesser Pierce does not. After Armour blocks 10 damage per point, positive remainder rounds UP to whole hull trauma (Armour 1: 11–19 damage causes 1 hull trauma).
+- Distinct Personal/Vehicle range bands; weapon range scale and damage scale are independent. Power armor silhouette 2, personal movement, vehicle Armour/hull. Each 10 Pierce ignores 1 Armour; lesser Pierce does not. After Armour blocks 10 damage per point, positive remainder rounds UP to whole hull trauma (Armour 1: 11â€“19 damage causes 1 hull trauma).
 - P172 supersedes individual ordinary-firearm round tracking: use the abstract ammunition supply and shared-reserve rules below. Magazine capacity remains the pricing unit; attack rolls can represent multiple shots.
 
-- Ling’s current pistols: two semiautomatic 10mm pistols with 12-round detachable magazines, D6/Crit3/Medium/HP3. His former five-round pipe pistols were sold. Danny now carries a .357 revolver; Vincent retains a five-round pipe pistol alongside his 10mm. P191 clarification: a mechanically required reload takes one maneuver per pistol, freeing a hand as necessary; narrative reloads within ordinary abstract combat impose no separate action or supply cost. No prepared clips owned.
+- Lingâ€™s current pistols: two semiautomatic 10mm pistols with 12-round detachable magazines, D6/Crit3/Medium/HP3. His former five-round pipe pistols were sold. Danny now carries a .357 revolver; Vincent retains a five-round pipe pistol alongside his 10mm. P191 clarification: a mechanically required reload takes one maneuver per pistol, freeing a hand as necessary; narrative reloads within ordinary abstract combat impose no separate action or supply cost. No prepared clips owned.
 - P095 accepted campaign extension: a sudden draw and attack against unsuspecting targets can grant one surprise attack before initiative with one Boost, even without a prior Stealth check. Quick Strike stacks and remains eligible in the first initiative round against a target that has not acted. This extends the written SGR stealth ambush rule; it does not grant repeated surprise during an ongoing fight.
 
 ## Adopted training, injury and recovery framework
@@ -51,7 +51,7 @@ No skills derive from Luck. Luck training XP can only improve Luck. Raising it f
 
 Purchased cybernetic augmentation costs 1 effective Luck per implant, minimum 0; base Luck before implant penalties limits implant count. Track base Luck, implant penalties and effective Luck separately. Further characteristic advancement raises base Luck at its normal new-base-rank cost. It can offset penalties; it does not create a separate cheap effective-rank advancement track. Ronin's native synth body carries no implant penalty.
 
-Obligation uses SGR narrative pressure, not EotE strain penalties. At session start roll d100 against cumulative obligation ranges, choose a Focused Obligation, or take Breathing Room when permitted. At session end a triggered/focused obligation resets to 5; every other obligation grows by 5. A clean roll or skipped roll grows every obligation by 5. Do not skip when the resulting total would reach 100. Active threads gain complications rather than duplicate threads. Removal requires resolving the narrative source. Types and new obligations are agreed through play. The P151 Loyalty baseline was superseded by the agreed Old Life thread. Preserve historical rolls without retroactive triggers; apply the current thread’s growth at each session boundary.
+Obligation uses SGR narrative pressure, not EotE strain penalties. At session start roll d100 against cumulative obligation ranges, choose a Focused Obligation, or take Breathing Room when permitted. At session end a triggered/focused obligation resets to 5; every other obligation grows by 5. A clean roll or skipped roll grows every obligation by 5. Do not skip when the resulting total would reach 100. Active threads gain complications rather than duplicate threads. Removal requires resolving the narrative source. Types and new obligations are agreed through play. The P151 Loyalty baseline was superseded by the agreed Old Life thread. Preserve historical rolls without retroactive triggers; apply the current threadâ€™s growth at each session boundary.
 
 Record Luck and Destiny remaining/maximum on the companion. NPC pools remain GM records. Session refreshes and spends are recorded by the GM; the player companion remains read-only.
 
@@ -69,7 +69,7 @@ Target 3: Holistic 1R 1P; Focused 1R 2P; Dangerous 1R 3P.
 Target 4: Holistic 2R 1P; Focused 2R 2P; Dangerous 2R 3P.
 Target 5: Holistic 3R 1P; Focused 3R 2P; Dangerous 3R 3P.
 
-Keep three ledgers: unrestricted session XP; training XP locked to a named skill/tree; and characteristic training XP locked to a named characteristic and its normally associated skills. Never transfer training XP between these ledgers. Career skill ranks cost new rank × 5; SGR non-career ranks cost twice that (new rank × 10). Talent purchases retain row costs and vertical prerequisites. Starting allocation and past purchases are preserved. No monthly point awards bypass prerequisites.
+Keep three ledgers: unrestricted session XP; training XP locked to a named skill/tree; and characteristic training XP locked to a named characteristic and its normally associated skills. Never transfer training XP between these ledgers. Career skill ranks cost new rank Ã— 5; SGR non-career ranks cost twice that (new rank Ã— 10). Talent purchases retain row costs and vertical prerequisites. Starting allocation and past purchases are preserved. No monthly point awards bypass prerequisites.
 
 Normal gameplay awards remain 5 XP for management/downtime sessions, 10-15 for substantial objectives/combat, and 20-25 for exceptional sessions; 25 is the gameplay award ceiling. Training awards are recorded separately. Do not manufacture new sessions just to refill Destiny during a continuous training block.
 
@@ -105,13 +105,13 @@ For Dangerous training: each wound adds 1 Setback; every complete three wounds a
 
 Recovery and medical care
 
-Strain: after an encounter, make a Simple Cool or Discipline check. Recover 1 strain per net Success and 1 per otherwise unspent net Advantage under the player’s outside-combat default; a Triumph's included Success counts once, with a separate appropriate benefit. During ordinary checks, one Advantage may recover one strain where spending is applicable. Adequate full sleep restores all strain. Stimpaks do not heal strain.
+Strain: after an encounter, make a Simple Cool or Discipline check. Recover 1 strain per net Success and 1 per otherwise unspent net Advantage under the playerâ€™s outside-combat default; a Triumph's included Success counts once, with a separate appropriate benefit. During ordinary checks, one Advantage may recover one strain where spending is applicable. Adequate full sleep restores all strain. Stimpaks do not heal strain.
 
 Wounds: adequate nightly rest restores 1 wound. Holistic training permits natural healing. Focused training prevents natural healing throughout the training period, including mental training. Dangerous training prevents natural healing during active training. Shelter, food, water and uninterrupted sleep matter; months of untreated dangerous practice are not free recovery time.
 
 Stimpaks: retain 5/4/3/2/1/0 wound recovery for successive doses, with diminishing returns resetting on the first of each in-world month. Sleep and a 24-hour interval do not reset the count. A ready dose takes one maneuver to administer. Track consumed doses and supplies. Stimpaks do not cure critical injuries, radiation or dependence.
 
-First aid: Average Medicine, once per patient per encounter; each Success heals 1 wound. Requires a medpac or equivalent medical supplies; a medpac adds 1 Boost. Otherwise-unspent Advantage follows the player’s strain-recovery default. Critical treatment is a separate severity-based check, not automatically included.
+First aid: Average Medicine, once per patient per encounter; each Success heals 1 wound. Requires a medpac or equivalent medical supplies; a medpac adds 1 Boost. Otherwise-unspent Advantage follows the playerâ€™s strain-recovery default. Critical treatment is a separate severity-based check, not automatically included.
 
 Revival: wound healing that brings a wound-incapacitated character strictly below threshold restores consciousness unless another condition prevents it. On their next turn they have no action and may take only one maneuver, costing 2 strain; incidentals remain available. If unable to voluntarily suffer that strain, they cannot take that maneuver. Normal turns resume afterward. Wound healing does not reverse strain incapacitation.
 
@@ -138,15 +138,15 @@ Cloning and synth production remain specialist setting infrastructure. Price and
 Sources: supplied EotE Core Rulebook; existing Fallout conversion and 668-item economy; supplied Standard_Galactica_Ruleset.md, especially XP Allocation, Characteristic Training, General Combat & Recovery, Critical Injuries, Condition & Value, and Luck & Destiny. The adopted amendments above resolve conflicts explicitly. P151 completes the supplied ruleset review. SGR Audit records coverage and source ambiguities; its scope does not claim re-verification of every Fallout catalogue entry or the separate SGR Stat Blocks file.
 S0014 superseding amendment: Separate Personal and Vehicle range scales are locked in as described in the SPECIAL clarification linked above. Blade Technique may substitute Agility for Melee checks AND the characteristic contribution to Melee damage. Use half displayed SPECIAL. Ronin katana base damage becomes 5; no effect on Brawl, soak or thresholds. This is explicitly approved Fallout homebrew beyond printed Ataru Technique.
 
-## Vehicle prices — P145
+## Vehicle prices â€” P145
 
 The civilian TJ price table in [Vehicle Prices](vehicle-prices.md) is adopted. Prices are final retail quotes without a second shop multiplier. Condition definitions and inclusions apply; military vehicles and aircraft remain individually priced. No purchase or operating-cost rule is implied.
 
-## P148 — Condition and vehicle prices
+## P148 â€” Condition and vehicle prices
 
 [Condition](condition.md) now governs condition effects and price grades. Vehicle Prices.md and military-vehicle-prices.md contain the adopted recalculated benchmarks; their former three-tier tables are superseded.
 
-## P151 — Combat, weight and reference corrections
+## P151 â€” Combat, weight and reference corrections
 
 SGR initiative belongs to individuals; allied slots are not interchangeable. Quick Draw is ranked: one incidental draw/holster per rank per round, and higher ranks act first in a one-on-one standoff (ties roll Cool). This does not replace group/ambush initiative. Ling retains his purchased Improved Quick Draw: two activations at rank 1; do not turn that improvement into an extra Quick Draw rank or standoff priority.
 
@@ -154,15 +154,15 @@ SGR engaged attacks: Melee/Brawl Average, Ranged Light Hard, Ranged Heavy Daunti
 
 Called component shots use Aim: one maneuver adds 2 Setback, two consecutive maneuvers reduce this to 1 Setback; these replace ordinary Aim Boosts. Component damage bypasses soak/Armour and does not also damage the general wound/hull pool. Minor durability = ceiling(10% threshold), minimum 1; Major = ceiling(25%), minimum 2. Accumulated damage must exceed durability. Personal weapons use personal damage against accessible vehicle components without dividing by 10. An inaccessible internal component cannot be targeted through intact plating merely by naming it. Head/helmet results disable the identified component; no automatic free critical or declared instant death. General hull attacks still use agreed scale conversion. Multi-Scale applies only to a profile explicitly bearing that quality, not every explosive or every gun; no Blast at vehicle scale. Existing Fallout profiles do not acquire it merely from a similar Star Wars item name.
 
-Vehicle movement: Fly/Drive changes bands by max(1, own current Speed − target Speed); power armor retains personal movement. Speed 3–4 upgrades Piloting once; 5–6 upgrades Piloting twice and incoming combat checks once; 7+ upgrades Piloting three times and incoming attacks twice. Gain the Advantage needs Silhouette 1–4 and Speed 4+: on success double-upgrade own attacks and opposing attacks' difficulty until countered at +1 difficulty. Other vehicle actions, collisions, crews and batteries use SGR Part 8, with Air/Surface Piloting governed by Perception. Starship propulsion, orbit escape and hyperspace fuel grids are not terrestrial travel rules.
+Vehicle movement: Fly/Drive changes bands by max(1, own current Speed âˆ’ target Speed); power armor retains personal movement. Speed 3â€“4 upgrades Piloting once; 5â€“6 upgrades Piloting twice and incoming combat checks once; 7+ upgrades Piloting three times and incoming attacks twice. Gain the Advantage needs Silhouette 1â€“4 and Speed 4+: on success double-upgrade own attacks and opposing attacks' difficulty until countered at +1 difficulty. Other vehicle actions, collisions, crews and batteries use SGR Part 8, with Air/Surface Piloting governed by Perception. Starship propulsion, orbit escape and hyperspace fuel grids are not terrestrial travel rules.
 
-Carry capacity is Strength/2 × 15 kg: Ling 30 kg. SGR equipment encumbrance converts 1:1 to kg, cargo capacity ×10 to kg. Previously omitted small/worn-item masses must be established before asserting a precise total; old 4/7 encumbrance is not a complete measured weight. Up to twice capacity is short-distance hauling without a roll, not sustained combat-effective carriage. Above twice capacity requires contextual Athletics.
+Carry capacity is Strength/2 Ã— 15 kg: Ling 30 kg. SGR equipment encumbrance converts 1:1 to kg, cargo capacity Ã—10 to kg. Previously omitted small/worn-item masses must be established before asserting a precise total; old 4/7 encumbrance is not a complete measured weight. Up to twice capacity is short-distance hauling without a roll, not sustained combat-effective carriage. Above twice capacity requires contextual Athletics.
 
-Use the SGR critical table, including Discouraging Wound removing a point from that character’s personal Destiny pool. Slowed Down moves the next individual turn to the end of allied turns; it does not enable slot swapping. A Triumph includes a Success and a Despair includes a Failure for cancellation; their separate events never cancel each other.
+Use the SGR critical table, including Discouraging Wound removing a point from that characterâ€™s personal Destiny pool. Slowed Down moves the next individual turn to the end of allied turns; it does not enable slot swapping. A Triumph includes a Success and a Despair includes a Failure for cancellation; their separate events never cancel each other.
 
 No Force powers, Star Wars materials or technology are created by a reskin. Robots, implants and cloning use relevant SGR procedures when supported by actual Fallout facilities and researched profiles; ordinary biological healing for the agreed infiltrator synth remains unchanged. Ballistic attacks and flamethrowers cannot be Reflected.
 
-## P162 — Paired Auto-fire adopted
+## P162 â€” Paired Auto-fire adopted
 
 Player approved the repeating paired-hit house rule after the P159/P161 balance studies. Both one-handed weapons must have Auto-fire and be declared firing automatically. Make one combined attack, with the normal two-weapon difficulty increase plus the Auto-fire increase (not upgrades). A successful check hits with the primary weapon. Activate the secondary weapon's initial hit for its normal cost: 2 Advantage or a Triumph; an applicable Paired Weapons attachment reduces that initial Advantage cost to1.
 
@@ -170,16 +170,16 @@ Once both initial hits are activated, each further2Advantage spent on paired Aut
 
 P172 supersedes the former ten-round expenditure and ten-loaded-round prerequisite for ordinary automatic firearms. Use abstract firearm supply below; both weapons declared firing count as used regardless of secondary-hit activation. Guns Blazing removes the normal two-weapon difficulty increase for its stated2strain, not the Auto-fire increase. Applies equally to PCs and NPCs.
 
-This adopts the combat interaction only, not the proposed Type80 purchase/profile, attachments, talents or upgrades. Ling’s current 10mm pistols and the crew’s retained pipe pistols lack Auto-fire. The two Superior interpretations in the P161 study are sensitivity cases, not both adopted rules; settle that specific source conflict before acquiring the relevant equipment. Included in release 3.5.0.
+This adopts the combat interaction only, not the proposed Type80 purchase/profile, attachments, talents or upgrades. Lingâ€™s current 10mm pistols and the crewâ€™s retained pipe pistols lack Auto-fire. The two Superior interpretations in the P161 study are sensitivity cases, not both adopted rules; settle that specific source conflict before acquiring the relevant equipment. Included in release 3.5.0.
 
 
-## P172 — Abstract firearm ammunition and shared-reserve exhaustion
+## P172 â€” Abstract firearm ammunition and shared-reserve exhaustion
 
 Accepted P171 proposal with the player's P172 correction. Supersedes conflicting ordinary-firearm round tracking and fixed Auto-fire expenditure in older references. This is campaign homebrew, not a claim that all these mechanics are printed EotE rules. Historical ammunition expenditures are not rewritten.
 
 Per-firearm supply states: Stocked, Low, Critical, Empty. Ammo complications cost one Despair at Stocked; two Threat or one Despair at Low; one Threat or one Despair at Critical. Empty cannot fire until supplied. Symbols must actually be spent on ammunition; rolling Despair alone does not automatically deplete ammo or also apply another Despair consequence. The attack already rolled resolves normally.
 
-After a firefight, each firearm actually fired loses one supply step, stopping at Empty. Buying one full magazine's worth of its ammunition restores one step at the applicable ammunition retail price/EDI. Buying supplies requires actual access; no automatic purchase or remote replenishment. Guns merely drawn incur no charge. Both guns declared firing in a dual attack count even if the secondary hit was not activated. Replenishment cost is capacity times unit price for each firearm, not per hit or per attack. Five-round .38 pistols cost five rounds’ worth per restored step (15 caps in Centro); Ling’s 12-round 10mm pistols cost 72 caps per step each. Finding compatible supplies can replenish instead of buying; resolve the amount when acquired.
+After a firefight, each firearm actually fired loses one supply step, stopping at Empty. Buying one full magazine's worth of its ammunition restores one step at the applicable ammunition retail price/EDI. Buying supplies requires actual access; no automatic purchase or remote replenishment. Guns merely drawn incur no charge. Both guns declared firing in a dual attack count even if the secondary hit was not activated. Replenishment cost is capacity times unit price for each firearm, not per hit or per attack. Five-round .38 pistols cost five roundsâ€™ worth per restored step (15 caps in Centro); Lingâ€™s 12-round 10mm pistols cost 72 caps per step each. Finding compatible supplies can replenish instead of buying; resolve the amount when acquired.
 
 Ordinary Threat ammo complication: the affected gun runs dry and advances one supply step; reload at its established cost if reserves remain. At Critical, this makes it Empty. At Stocked, a Despair ammo complication ordinarily makes the affected gun Low and forces a reload.
 
@@ -193,35 +193,35 @@ Grenades and explicitly limited-use ordnance remain individually counted. Existi
 
 Historical migration P175 was superseded by P199: the old sixteen-round credit is not a second usable reserve. The former pipe pistols were restocked for 30 caps on 8 January; this is a historical receipt, not a current equipment record.
 
-## P191 — Narrative reload clarification
+## P191 â€” Narrative reload clarification
 
 Player clarification supersedes the older loose-round full-action pistol reload. Ordinary narrated shooting/reloading is part of abstract combat and creates no extra reload cost or supply loss without a mechanical ammunition complication. A mechanically required pipe-pistol reload takes one maneuver per pistol. End-of-firefight supply accounting remains unchanged. Narrative shot volume grants neither Auto-fire nor automatic cover reduction. No combat roll or expenditure resolved during this correction.
 
 
-## P192 — Player/author clarification: room 3 opener
+## P192 â€” Player/author clarification: room 3 opener
 
 Supersedes P190/P191 refusal of an opening attack in this scene. Ling fires through the closed timber door before initiative; Pacheco is anticipating attempted entry and receives no preceding action. Resolve one combined pistol attack, Quick Strike eligible, then initiative. Narrative reload has no extra cost. Door/unseen position imposes two Setback total, not additional invented room cover. This specific adjudication does not establish universal automatic surprise whenever a combatant is defensive or cannot see an attacker. No rolls or resource changes occurred in the clarification exchange.
 
 
-## P199 — Reserve abstraction correction
+## P199 â€” Reserve abstraction correction
 
 Supply grade already represents ammunition reserves. Ordinary narrative reloads do not reduce it. Supersedes P175 active sixteen-round prepaid credit and P198 offer to draw from it: retain that count only as migration history, never a second usable reserve or reimbursement. Restock after a firefight costs one magazine-equivalent per used gun to restore its lost supply step. Ling purchased both .38 replenishments for30caps P199,Low toStocked. Separate looted ammunition may still be sold or applied as actual new supply; no per-shot tracking revived.
 
 
-## Obligation — active threads
+## Obligation â€” active threads
 
-Numerical Obligations represent specific unresolved plot threads, not abstract personality traits. Ling’s Old Life: Denver Triad is separate from the Shi-backed Red Dragon in TJ. Loyalty remains a trait. The Bishop favour is owed to Ling and is not his Obligation.
+Numerical Obligations represent specific unresolved plot threads, not abstract personality traits. Lingâ€™s Old Life: Denver Triad is separate from the Shi-backed Red Dragon in TJ. Loyalty remains a trait. The Bishop favour is owed to Ling and is not his Obligation.
 
 Apply SGR session processing: untriggered threads grow by 5 at session end; a triggered thread resets to 5 while others grow. No strain-threshold penalty. Session 3 closed with Old Life at 15; after triggering in Session 4 it resets to 5 at closure. No new encounter or retroactive trigger is created by this accounting.
 
 ## Weather and session boundaries
 
-TJ weather follows the region’s seasonal pattern, with consistent conditions and passage of fronts between scenes. Radiation storms are separate from ordinary rain; nearby contaminated regions can affect TJ under suitable conditions. Most weather remains ordinary. Shelter and exposure avoidance matter; established radiation and chem rules apply without importing videogame damage rates. Future forecasts remain narrator material.
+TJ weather follows the regionâ€™s seasonal pattern, with consistent conditions and passage of fronts between scenes. Radiation storms are separate from ordinary rain; nearby contaminated regions can affect TJ under suitable conditions. Most weather remains ordinary. Shelter and exposure avoidance matter; established radiation and chem rules apply without importing videogame damage rates. Future forecasts remain narrator material.
 
 Routine downtime ends with Ling waking the following morning unless otherwise requested. Full app/documentation update requests end the session unless the player explicitly keeps it open. Session 3 ended at 12 January 2275, 07:30: 10 XP awarded, no training XP, no next-session Destiny refresh. Days spent drinking are not separate sessions.
 
 
-## P228 — Standard ghoul recovery and ferality
+## P228 â€” Standard ghoul recovery and ferality
 
 Player-authored Fallout house rules, applying to standard ghouls including standard non-feral NPCs. Recover1strain at end of each combat round, once per round, minimum0; no added per-second out-of-combat accounting. Qualifying rest restores1additional wound/day (normally2total); existing restrictions on qualifying rest remain. Reduce recovery/treatment difficulty for healable permanent injuries by1 to minimumSimple (remove one Difficulty die, not a Challenge downgrade). Existing treatment intervals otherwise remain. Intact severed limbs can be reattached after days unrefrigerated using basic stitching and function nextday; this explicit restorative exception removes that limb-loss disability and associated critical once healed. No regrowth of missing/destroyed parts, resurrection, automatic unrelated-critical clearance, or combat wound regeneration granted.
 
@@ -233,12 +233,12 @@ P231: Standard ghouls have -2 displayed SPECIAL Charisma (-1 underlying Presence
 P231 radiation immunity: Standard ghouls suffer no radiation damage, Rad accumulation or radiation penalties. Each point of radiation damage/Rads that exposure would otherwise inflict instead recovers 1 strain, minimum 0 strain. Resolve exposure at the normal established interval; no new per-second ticks or stored healing. This can stack with their normal 1 strain per combat round recovery. Separate physical, heat or blast damage from the same source still applies normally; radiation does not heal wounds under this rule.
 
 
-## P299 — Rapid Reaction timing
+## P299 â€” Rapid Reaction timing
 
 Declare Rapid Reaction and its strain expenditure before the initiative roll, not after inspecting the result. P299 corrects the P298 omission: Ling intended rank1 use, so add1Success and suffer1strain without rerolling. This is a correction to that roll, not permission for future post-roll selection. Improved Quick Draw drew both pistols at the onset of this fight, before Ling's first turn; those two activations are used for round1. No free attack, aim, or surprise follows from the draw.
 
 
-## P300 — Effective range correction
+## P300 â€” Effective range correction
 
 Apply SGR Range Band Tracking: listed weapon ranges are effective ranges, not hard firing prohibitions. Beyond effective range upgrades difficulty. At Medium with a Short-range pistol, use Average upgraded once (1Challenge1Difficulty). Do not revert to base EotE maximum-range exclusion. P302 supersedes the earlier round-one account: Danny and Vincent were already armed, used two movement maneuvers for 2 strain to reach Short and retained their actions to fire. Historical rolls remain in the private ledger. NPC companions should use available strain sensibly to carry out orders rather than forfeit useful attacks merely to conserve full strain.
 
@@ -247,16 +247,16 @@ Apply SGR Range Band Tracking: listed weapon ranges are effective ranges, not ha
 
 Session 4 closed at 14 January 2275, 07:30. Ling receives 25 unrestricted XP, left unspent. Danny and Vincent each receive and spend 20 XP: Danny raises Awareness and Vigilance to rank 2; Vincent raises Awareness and Medicine to rank 2, each career rank costing 10. No additional training, time, Destiny refresh or Session 5 opening occurs.
 
-A new gun bought without ammunition starts Empty. Full replenishment requires three supply steps; existing Stocked supply is not transferred across calibres. P327 used replacement-equivalent value of remaining supply when selling Ling’s old ammunition, negotiated with the gun lot. This values an abstract reserve, not additional loaded rounds. His new pair cost 202 caps plus 432 for full 10mm supplies; the old pair and their supply sold for 99.
+A new gun bought without ammunition starts Empty. Full replenishment requires three supply steps; existing Stocked supply is not transferred across calibres. P327 used replacement-equivalent value of remaining supply when selling Lingâ€™s old ammunition, negotiated with the gun lot. This values an abstract reserve, not additional loaded rounds. His new pair cost 202 caps plus 432 for full 10mm supplies; the old pair and their supply sold for 99.
 
 P333 advancement after Session 4: Ling spends all25XP on Grit B2 (second rank,10XP; B1 owned) and career Ranged Light rank3 (15XP). At P333:0available/165spent/165total; strain threshold14; Ranged Light pool3Proficiency. Session4 closure figures above are historical award-time values.
 
 
-## P404 — VATS-assisted Aim
+## P404 â€” VATS-assisted Aim
 
-Player approved P402 with P403 correction. Requires a functioning VATS-capable Pip-Boy; no device acquired by this adoption. Once per turn, when taking an Aim maneuver, suffer2strain before rolling: ordinary Aim retains its Boost and upgrades the next attack ability once; called-shot Aim instead gains1Boost, with NO Setback removal. Call ’Em applies independently. One called Aim normally imposes2Setback; two consecutive called Aims impose1, before talents. No normal Aim Boosts on called shots; only1VATSBoost regardless of secondAim. Second maneuver bought for2strain costs separately (4total withVATS). Normal Aim retention, skill, characteristic, action, range, difficulty, critical and ammunition rules remain. Dual wielding receives benefit once on combinedcheck, retains difficultyincrease and secondaryhitactivation. No extra attack/APmeter. SGR componentdurability rules remain; no automaticheadshotkill. All users use same rule. Not mathematicallybalance-tested.
+Player approved P402 with P403 correction. Requires a functioning VATS-capable Pip-Boy; no device acquired by this adoption. Once per turn, when taking an Aim maneuver, suffer2strain before rolling: ordinary Aim retains its Boost and upgrades the next attack ability once; called-shot Aim instead gains1Boost, with NO Setback removal. Call â€™Em applies independently. One called Aim normally imposes2Setback; two consecutive called Aims impose1, before talents. No normal Aim Boosts on called shots; only1VATSBoost regardless of secondAim. Second maneuver bought for2strain costs separately (4total withVATS). Normal Aim retention, skill, characteristic, action, range, difficulty, critical and ammunition rules remain. Dual wielding receives benefit once on combinedcheck, retains difficultyincrease and secondaryhitactivation. No extra attack/APmeter. SGR componentdurability rules remain; no automaticheadshotkill. All users use same rule. Not mathematicallybalance-tested.
 
 
-## Session 5 closure — P466
+## Session 5 closure â€” P466
 
 Session 5 closed at 16 January 2275, 06:50. Ling earned 25 unrestricted XP; Danny and Vincent earned 15 each. All remain unspent. Ling has 190 total / 165 spent / 25 available; each companion has 145 total / 130 spent / 15 available. Triggered Old Life resets to 5 without removing its unresolved narrative source. No new session or Destiny refresh occurs during maintenance.
