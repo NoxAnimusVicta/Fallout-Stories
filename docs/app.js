@@ -1,14 +1,14 @@
-import {worldRecords} from './world.js?v=3.11.3';
-import {watchUpdates} from './updates.js?v=3.11.3';
-import {SPECIAL,specialScore,specialName,specialDescriptor} from './special.js?v=3.11.3';
-import {talentColumns} from './class-reference.js?v=3.11.3';
-import {SKILLS,radPenalty,effectiveStrain,suitFor,suitActive,attribute,skillPool,skillCharacteristic,validateCharacter} from './rules.js?v=3.11.3';
+import {worldRecords} from './world.js?v=3.11.4';
+import {watchUpdates} from './updates.js?v=3.11.4';
+import {SPECIAL,specialScore,specialName,specialDescriptor} from './special.js?v=3.11.4';
+import {talentColumns} from './class-reference.js?v=3.11.4';
+import {SKILLS,radPenalty,effectiveStrain,suitFor,suitActive,attribute,skillPool,skillCharacteristic,validateCharacter} from './rules.js?v=3.11.4';
 const $=s=>document.querySelector(s),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NAV=[['character','Character'],['talents','Talents'],['inventory','Inventory'],['world','World'],['assets','Assets'],['journal','Journal']];
 let tab=location.hash.slice(1)||'character';
 let publishedRecord;
 try {
- const response=await fetch('./character.json?v=3.11.3',{cache:'no-cache'});
+ const response=await fetch('./character.json?v=3.11.4',{cache:'no-cache'});
  if(!response.ok)throw Error('Record unavailable');
  publishedRecord=await response.json();validateCharacter(publishedRecord.character);
 } catch(error) {
@@ -50,11 +50,11 @@ const actions={
 document.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(b&&!b.disabled)actions[b.dataset.action]?.(b);});
 $('#close-dialog').onclick=()=>$('#detail').close();
 window.addEventListener('hashchange',()=>{tab=location.hash.slice(1);render();window.scrollTo({top:0});});
-$('#save-status').textContent='Ling · v3.11.3';
+$('#save-status').textContent='Ling · v3.11.4';
 function installHelp(){modal('Install on iPhone',`<img class="install-icon" src="./assets/blue-v3-512.png" alt="Yellow radiation symbol on blue"><h2>Fallout Stories on Your iPhone</h2><ol class="install-steps"><li>Open this site in Safari.</li><li>Tap Share, then Add to Home Screen.</li><li>Keep Open as Web App enabled if shown, then tap Add.</li><li>Open the icon. Ling’s published record loads automatically.</li></ol><p id="offline-status" class="offline-status">Checking offline preparation…</p><p class="small muted">Open online to receive updates before playing offline.</p>`);checkOffline();}
-async function checkOffline(){const el=$('#offline-status');try{const reg=await navigator.serviceWorker.getRegistration('./');const paths=['./index.html','./app.js?v=3.11.3','./rules.js?v=3.11.3','./styles.css?v=3.11.3','./character.json?v=3.11.3','./class-reference.js?v=3.11.3','./special.js?v=3.11.3'];const cached=await Promise.all(paths.map(path=>caches.match(new URL(path,location.href).href)));el.textContent=reg?.active&&cached.every(Boolean)?'Ready Offline':'Still preparing offline files. Stay online briefly, then reopen this panel.';}catch{el.textContent='Offline preparation needs the hosted HTTPS app or a local preview.';}}
+async function checkOffline(){const el=$('#offline-status');try{const reg=await navigator.serviceWorker.getRegistration('./');const paths=['./index.html','./app.js?v=3.11.4','./rules.js?v=3.11.4','./styles.css?v=3.11.4','./character.json?v=3.11.4','./class-reference.js?v=3.11.4','./special.js?v=3.11.4'];const cached=await Promise.all(paths.map(path=>caches.match(new URL(path,location.href).href)));el.textContent=reg?.active&&cached.every(Boolean)?'Ready Offline':'Still preparing offline files. Stay online briefly, then reopen this panel.';}catch{el.textContent='Offline preparation needs the hosted HTTPS app or a local preview.';}}
 $('#install-button').onclick=installHelp;
 render();
 if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(reg=>reg.update()).catch(()=>{});
 
-watchUpdates('3.11.3');
+watchUpdates('3.11.4');
