@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "ling-3.11.0",
+  "release": "ling-3.11.2",
   "character": {
     "id": "ling",
     "name": "Ling",
@@ -201,12 +201,12 @@
         }
       },
       "Ranged Light": {
-        "rank": 3,
+        "rank": 4,
         "career": true,
         "attribute": "Agility",
         "pool": {
           "proficiency": 3,
-          "ability": 0
+          "ability": 1
         }
       },
       "Resilience": {
@@ -328,10 +328,10 @@
     "rads": 0,
     "criticalInjuries": "",
     "caps": 2141,
-    "xp": 25,
+    "xp": 5,
     "totalXp": 190,
     "earnedXp": 80,
-    "spentXp": 165,
+    "spentXp": 185,
     "destinyRemaining": 1,
     "destinyMaximum": 1,
     "obligation": 5,
