@@ -23,7 +23,7 @@ The Pip-Boy phosphor accent is RGB (20, 255, 23), #14ff17, obtained by rounding 
 
 The supplied Standard_Galactica_Ruleset.md, XP Allocation → Session XP (lines3221–3223), establishes 5 /10–15 /20–25 XP bands and 25 maximum. Session 1 awarded 10 unrestricted XP, spent in Session 2 on Grit and Rapid Reaction. Session 2 awards another 10 for a major objective achieved through investigation and deception. Session 3 awards 10 for the Pacheco combat and completed bounty; downtime is included, not a separate award. The source ruleset is not redistributed. At the end of Session 3: 110 starting + 30 earned = 140, all spent. Session 4 adds 25: 165 total, 140 spent, 25 available. Danny and Vincent each earn and spend 20, reaching 130 total. See the Session 4 ledger for career-skill purchases. The SGR triggered Obligation reset takes Old Life from 15 to 5; no next-session Destiny refresh.
 
-The crew’s pipe pistols use the EotE slugthrower profile. Ling and Vincent’s 10mm pistols now use the standard blaster-pistol combat profile, reskinned as ballistic weapons without a stun setting, with campaign-specific calibre/capacity. They are not claimed Fallout game damage conversions. Ordinary firearm supply now uses Stocked/Low/Critical/Empty. Magazine capacity sets replenishment cost, not a per-attack expenditure. Played sales and expenses are itemized in the dated session ledgers; the Session 4 ledger controls current balances.
+The crew’s pipe pistols use the EotE slugthrower profile. Ling and Vincent’s 10mm pistols now use the standard blaster-pistol combat profile, reskinned as ballistic weapons without a stun setting, with campaign-specific calibre/capacity. They are not claimed Fallout game damage conversions. Ordinary firearm supply now uses Stocked/Low/Critical/Empty. Magazine capacity sets replenishment cost, not a per-attack expenditure. Played sales and expenses are itemized in the dated session ledgers; the Session 5 ledger controls current balances.
 
 Public summaries contain played events and disclosed information only. Private narrator plans, full transcripts and raw source documents remain local.
 
@@ -47,3 +47,10 @@ Session 3 receipts, current tariffs and played-event summary are in the separate
 Current handgun profiles use EotE Core Table 5-5, printed page 160 (PDF page 169), with descriptions on pages 161–162. Economic prices use the established Fallout 4 baseline, never EotE credit-price ratios or raw New Vegas values multiplied by the Fallout 4 markup. The 9mm and .357 prices are explicit estimates; see handguns.md and handgun-prices.json for anchors. Older played receipts remain historical.
 
 The new supplied Ling and Vincent 10mm portraits, Taller Moreno exterior and Otay weighbridge illustration are retained byte-for-byte. Artwork is not evidence of additional owned equipment. Unmet characters and private observer records are excluded.
+
+
+## Session 5 closure and reference additions
+
+Release 3.11.0 closes Session 5 at 16 January 2275 06:50. SGR Session XP (lines 3221–3223) supports Ling25 and Danny/Vincent15 each, unspent. Ling190 total/165 spent/25 available; companions145/130/15. Old Life triggered and resets to5 under lines3016–3035; its narrative source persists. No new session/Destiny refresh. Historical award-time totals above are not current balances.
+
+The broad armoury preserves its proposed/established distinctions and per-item source register. The robot and Pip-Boy prices are adopted campaign estimates derived from Fallout4 anchors, with EDI and condition applied once. They are not asserted canonical vendor quotes or current local stock. The source catalogue remains unchanged. VATS-assisted Aim was adopted separately; no device is added to inventory. Private records and forecasts remain excluded.

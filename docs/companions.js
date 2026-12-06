@@ -494,7 +494,7 @@ export const companions=[
       "B1",
       "D1"
     ],
-    "wounds": 2,
+    "wounds": 0,
     "woundThreshold": 12,
     "strain": 0,
     "strainThreshold": 12,
@@ -503,39 +503,38 @@ export const companions=[
     "defenceRanged": 0,
     "rads": 0,
     "criticalInjuries": [],
-    "healthNotes": "Two wounds remaining; no critical injuries.",
+    "healthNotes": "No current wounds or critical injuries.",
     "destinyRemaining": 1,
     "destinyMaximum": 1,
-    "caps": 253,
-    "xp": 0,
-    "totalXp": 130,
+    "caps": 1231,
+    "xp": 15,
+    "totalXp": 145,
     "spentXp": 130,
-    "earnedXp": 20,
+    "earnedXp": 35,
     "carryCapacityKg": 30,
     "weapons": [
       {
-        "id": "danny-lau-pipe",
-        "name": "Semiautomatic pipe pistol",
+        "id": "ray-spokesman-revolver",
+        "name": ".357 Magnum revolver",
         "skill": "Ranged Light",
-        "damage": 4,
-        "crit": 5,
-        "range": "Short",
+        "damage": 6,
+        "crit": 3,
+        "range": "Medium",
         "scale": "personal",
         "rangeScale": "personal",
-        "hardPoints": 0,
+        "hardPoints": 3,
         "encumbrance": 1,
-        "ammo": ".38 Round",
-        "capacity": 5,
-        "reload": "internal magazine",
-        "auto": false,
+        "ammo": ".357 Magnum",
+        "capacity": 6,
+        "reload": "individual",
         "qualities": "None",
-        "condition": "Good / Used · Undamaged",
+        "condition": "Good / Used - Undamaged",
         "conditionStep": "undamaged",
         "supply": "Stocked",
         "ready": true,
         "loadedOnly": false,
-        "action": "Semiautomatic",
-        "location": "Holstered or securely stowed beside bedroll"
+        "location": "Holstered",
+        "auto": false
       }
     ],
     "inventory": [
@@ -544,10 +543,11 @@ export const companions=[
       "Belt holster",
       "Used lighter",
       "One sealed stimpak, unused",
-      "20 cigarettes remaining"
+      "20 cigarettes remaining",
+      "One sealed Nuka-Cola (personal)"
     ],
-    "location": "Taller Moreno sleeping area",
-    "storyDate": "2275-01-14 07:30"
+    "location": "Taller Moreno, La Mesa",
+    "storyDate": "2275-01-16 06:50"
   },
   {
     "id": "vincent-chan",
@@ -1063,11 +1063,11 @@ export const companions=[
     "healthNotes": "No current wounds or critical injuries.",
     "destinyRemaining": 1,
     "destinyMaximum": 1,
-    "caps": 244,
-    "xp": 0,
-    "totalXp": 130,
+    "caps": 1294,
+    "xp": 15,
+    "totalXp": 145,
     "spentXp": 130,
-    "earnedXp": 20,
+    "earnedXp": 35,
     "carryCapacityKg": 45,
     "weapons": [
       {
@@ -1092,7 +1092,7 @@ export const companions=[
         "ready": true,
         "loadedOnly": false,
         "action": "Semiautomatic",
-        "location": "Holstered or securely stowed beside bedroll"
+        "location": "Carried, holstered or securely stowed"
       },
       {
         "id": "sosa-10mm-recovered",
@@ -1108,23 +1108,26 @@ export const companions=[
         "ammo": "10mm Round",
         "capacity": 12,
         "auto": false,
-        "qualities": [],
+        "qualities": "None",
         "condition": "Good / Used · Undamaged",
         "conditionStep": "undamaged",
         "supply": "Stocked",
         "ready": true,
         "loadedOnly": false,
         "action": "Semiautomatic",
-        "location": "Holstered or securely stowed beside bedroll"
+        "location": "Holstered",
+        "reload": "magazine"
       }
     ],
     "inventory": [
       "Stained shirt, trousers and boots; suit jacket missing",
       "Belt holster",
-      "18 cigarettes remaining"
+      "18 cigarettes remaining",
+      "One sealed Nuka-Cola (personal)",
+      "Worn canvas kitbag"
     ],
-    "location": "Taller Moreno sleeping area",
-    "storyDate": "2275-01-14 07:30"
+    "location": "Taller Moreno, La Mesa",
+    "storyDate": "2275-01-16 06:50"
   }
 ];
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

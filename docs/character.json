@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "ling-3.10.1",
+  "release": "ling-3.11.0",
   "character": {
     "id": "ling",
     "name": "Ling",
@@ -327,16 +327,16 @@
     "defenceRanged": 0,
     "rads": 0,
     "criticalInjuries": "",
-    "caps": 127,
-    "xp": 0,
-    "totalXp": 165,
-    "earnedXp": 55,
+    "caps": 2141,
+    "xp": 25,
+    "totalXp": 190,
+    "earnedXp": 80,
     "spentXp": 165,
     "destinyRemaining": 1,
     "destinyMaximum": 1,
     "obligation": 5,
     "obligationType": "Old Life: Denver Triad",
-    "obligationNotes": "Old Life: Denver Triad — 5. Danny and Vincent sought Ling out and joined his new crew. His ties to the old Denver family remain; it is separate from the Shi-backed Red Dragon in TJ.",
+    "obligationNotes": "Old Life: Denver Triad — 5. Danny and Vincent are your crew. Ray sent men after them; you killed the spokesman and sent the surviving messenger back with a warning. Ray’s response is unresolved. This old Denver family is separate from TJ’s Shi-backed Red Dragon.",
     "talents": [
       {
         "id": "D1",
@@ -406,7 +406,7 @@
         "ready": true,
         "loadedOnly": false,
         "action": "Semiautomatic",
-        "location": "Holsters beside bedroll"
+        "location": "Shoulder holster, holstered"
       },
       {
         "id": "ling-10mm-2",
@@ -430,7 +430,7 @@
         "ready": true,
         "loadedOnly": false,
         "action": "Semiautomatic",
-        "location": "Holsters beside bedroll"
+        "location": "Shoulder holster, holstered"
       }
     ],
     "inventory": [
@@ -493,7 +493,7 @@
         "location": "Carried / worn",
         "value": 12,
         "notes": "",
-        "cigarettesRemaining": 17,
+        "cigarettesRemaining": 3,
         "packSize": 20
       },
       {
@@ -514,6 +514,24 @@
         "location": "Carried",
         "category": "Equipment",
         "value": 0
+      },
+      {
+        "id": "mercer-bag",
+        "name": "Travelling bag",
+        "quantity": 1,
+        "category": "Equipment",
+        "location": "Carried",
+        "notes": "Recovered from Mercer.",
+        "value": 0
+      },
+      {
+        "id": "ling-stimpak",
+        "name": "Stimpak",
+        "quantity": 1,
+        "category": "Consumables",
+        "location": "Travelling bag",
+        "notes": "Sealed.",
+        "value": 48
       }
     ],
     "encumbrance": 4,
@@ -525,16 +543,16 @@
         "description": "Former repair garage on the La Mesa outskirts. Cleared sleeping area with bedrolls; shared stores and tools. No registered title, running water, confirmed electricity or installed security upgrades."
       }
     ],
-    "location": "Taller Moreno headquarters, La Mesa outskirts",
+    "location": "Taller Moreno, La Mesa",
     "portrait": "./assets/ling-10mm-p331.jpg",
     "background": "Borderland mercenary",
     "motivation": "",
-    "storyDate": "2275-01-14 07:30",
+    "storyDate": "2275-01-16 06:50",
     "luckPlayer": 0,
     "luckGM": 0,
     "notes": "",
     "session": {
-      "number": 4,
+      "number": 5,
       "status": "complete"
     },
     "power": {
@@ -552,7 +570,7 @@
       "active": [],
       "pendingRadAway": 0,
       "stimpaks": 1,
-      "doses": 0,
+      "doses": 1,
       "dependence": "",
       "withdrawal": false
     },
@@ -616,6 +634,30 @@
         "date": "14 January 2275",
         "title": "Taller Moreno",
         "body": "Cleaned the pistols and kept watch while Danny and Vincent went into Centro. Everyone returned and rested. Awake at the base; provisions are running low."
+      },
+      {
+        "id": "ray-contact",
+        "date": "14 January 2275",
+        "title": "Ray’s Men",
+        "body": "Confronted Ray’s two men outside The Last Resort. Killed the spokesman and sent the surviving messenger away with a warning. Danny took the recovered .357 revolver."
+      },
+      {
+        "id": "camacho",
+        "date": "14 January 2275",
+        "title": "Camacho and Her Crew",
+        "body": "Cleared the ice plant with Danny and Vincent. Collected 2,100 caps after the Cartel verified all four targets. Sold the recovered weapons, chems and leather armour; paid each companion 600 caps."
+      },
+      {
+        "id": "mercer",
+        "date": "15 January 2275",
+        "title": "Wade Mercer",
+        "body": "Vern checked that Mercer had no Yakuza escort or protection deal. Followed the old passage enquiries through Acosta and Ofelia to the motel behind the Otay brickworks. Drew Mercer downstairs, killed him and collected the 1,500-cap Red Dragon bounty. Paid Danny and Vincent 450 each, sold the revolver and armour, and restocked everyone’s ammunition."
+      },
+      {
+        "id": "jan16",
+        "date": "16 January 2275",
+        "title": "Morning at Taller Moreno",
+        "body": "Returned with canned food and Nuka-Cola, ate with the crew and rested overnight. Everyone has recovered from their wounds and strain. Awake and dressed at the base; no new job chosen."
       }
     ],
     "healthNotes": "No current injuries.",
@@ -631,8 +673,20 @@
     "carriedWeightKg": null,
     "sharedStores": [
       {
-        "name": "Pooled caps",
+        "name": "Pooled caps · Danny carries",
         "quantity": "94"
+      },
+      {
+        "name": "Pork n’ Beans · sealed cans",
+        "quantity": "4"
+      },
+      {
+        "name": "Nuka-Cola · shared sealed bottles",
+        "quantity": "2"
+      },
+      {
+        "name": "Purified water",
+        "quantity": "650 mL"
       },
       {
         "name": "Tato",
@@ -641,10 +695,6 @@
       {
         "name": "Mutfruit",
         "quantity": "1"
-      },
-      {
-        "name": "Purified water",
-        "quantity": "0.9 L"
       },
       {
         "name": "Clean dressings",
@@ -663,8 +713,20 @@
         "quantity": "1"
       },
       {
-        "name": ".38 ammunition (unallocated)",
-        "quantity": "20"
+        "name": "Salvaged cigarettes · Danny’s bag",
+        "quantity": "13"
+      },
+      {
+        "name": "Pocket lighters · Danny’s bag",
+        "quantity": "2"
+      },
+      {
+        "name": "Belt knives · Danny’s bag",
+        "quantity": "2"
+      },
+      {
+        "name": "Ice plant notebook · Danny’s bag",
+        "quantity": "1"
       },
       {
         "name": "Worn bedrolls",
@@ -684,7 +746,7 @@
       },
       {
         "name": "Canvas kitbags",
-        "quantity": "2 total · 1 with Ling"
+        "quantity": "2 · Ling and Vincent"
       }
     ]
   }

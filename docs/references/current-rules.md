@@ -1,6 +1,6 @@
 # Current Fallout campaign rules
 
-SGR audit P151, reconciled through Session 4 closure P331; release 3.10.0. Ronin-specific examples below are historical and do not describe Ling. This document and SPECIAL clarifications supersede conflicting wording in the bundled base conversion PDF. The economy PDF and 668-item source roster retain baseline price provenance; SGR EDI governs new transactions. No Star Wars currency/prices or Force rules are imported.
+SGR audit P151, reconciled through Session 5 closure P466; release 3.11.0. Ronin-specific examples below are historical and do not describe Ling. This document and SPECIAL clarifications supersede conflicting wording in the bundled base conversion PDF. The economy PDF and 668-item source roster retain baseline price provenance; SGR EDI governs new transactions. No Star Wars currency/prices or Force rules are imported.
 
 ## Latest accepted rules
 
@@ -14,7 +14,7 @@ SGR audit P151, reconciled through Session 4 closure P331; release 3.10.0. Ronin
 - Distinct Personal/Vehicle range bands; weapon range scale and damage scale are independent. Power armor silhouette 2, personal movement, vehicle Armour/hull. Each 10 Pierce ignores 1 Armour; lesser Pierce does not. After Armour blocks 10 damage per point, positive remainder rounds UP to whole hull trauma (Armour 1: 11–19 damage causes 1 hull trauma).
 - P172 supersedes individual ordinary-firearm round tracking: use the abstract ammunition supply and shared-reserve rules below. Magazine capacity remains the pricing unit; attack rolls can represent multiple shots.
 
-- Ling’s current pistols: two semiautomatic 10mm pistols with 12-round detachable magazines, D6/Crit3/Medium/HP3. His former five-round pipe pistols were sold. Danny and Vincent’s retained pipe pistols still have five-round fixed magazines. P191 clarification: a mechanically required reload takes one maneuver per pistol, freeing a hand as necessary; narrative reloads within ordinary abstract combat impose no separate action or supply cost. No prepared clips owned.
+- Ling’s current pistols: two semiautomatic 10mm pistols with 12-round detachable magazines, D6/Crit3/Medium/HP3. His former five-round pipe pistols were sold. Danny now carries a .357 revolver; Vincent retains a five-round pipe pistol alongside his 10mm. P191 clarification: a mechanically required reload takes one maneuver per pistol, freeing a hand as necessary; narrative reloads within ordinary abstract combat impose no separate action or supply cost. No prepared clips owned.
 - P095 accepted campaign extension: a sudden draw and attack against unsuspecting targets can grant one surprise attack before initiative with one Boost, even without a prior Stealth check. Quick Strike stacks and remains eligible in the first initiative round against a target that has not acted. This extends the written SGR stealth ambush rule; it does not grant repeated surprise during an ongoing fight.
 
 ## Adopted training, injury and recovery framework
@@ -249,4 +249,14 @@ Session 4 closed at 14 January 2275, 07:30. Ling receives 25 unrestricted XP, le
 
 A new gun bought without ammunition starts Empty. Full replenishment requires three supply steps; existing Stocked supply is not transferred across calibres. P327 used replacement-equivalent value of remaining supply when selling Ling’s old ammunition, negotiated with the gun lot. This values an abstract reserve, not additional loaded rounds. His new pair cost 202 caps plus 432 for full 10mm supplies; the old pair and their supply sold for 99.
 
-P333 advancement after Session 4: Ling spends all25XP on Grit B2 (second rank,10XP; B1 owned) and career Ranged Light rank3 (15XP). Current0available/165spent/165total; strain threshold14; Ranged Light pool3Proficiency. Session4 closure figures above are historical award-time values.
+P333 advancement after Session 4: Ling spends all25XP on Grit B2 (second rank,10XP; B1 owned) and career Ranged Light rank3 (15XP). At P333:0available/165spent/165total; strain threshold14; Ranged Light pool3Proficiency. Session4 closure figures above are historical award-time values.
+
+
+## P404 — VATS-assisted Aim
+
+Player approved P402 with P403 correction. Requires a functioning VATS-capable Pip-Boy; no device acquired by this adoption. Once per turn, when taking an Aim maneuver, suffer2strain before rolling: ordinary Aim retains its Boost and upgrades the next attack ability once; called-shot Aim instead gains1Boost, with NO Setback removal. Call ’Em applies independently. One called Aim normally imposes2Setback; two consecutive called Aims impose1, before talents. No normal Aim Boosts on called shots; only1VATSBoost regardless of secondAim. Second maneuver bought for2strain costs separately (4total withVATS). Normal Aim retention, skill, characteristic, action, range, difficulty, critical and ammunition rules remain. Dual wielding receives benefit once on combinedcheck, retains difficultyincrease and secondaryhitactivation. No extra attack/APmeter. SGR componentdurability rules remain; no automaticheadshotkill. All users use same rule. Not mathematicallybalance-tested.
+
+
+## Session 5 closure — P466
+
+Session 5 closed at 16 January 2275, 06:50. Ling earned 25 unrestricted XP; Danny and Vincent earned 15 each. All remain unspent. Ling has 190 total / 165 spent / 25 available; each companion has 145 total / 130 spent / 15 available. Triggered Old Life resets to 5 without removing its unresolved narrative source. No new session or Destiny refresh occurs during maintenance.

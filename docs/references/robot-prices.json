@@ -1,0 +1,858 @@
+{
+  "version": "1.0",
+  "source": "P400",
+  "researchDate": "2026-12-05",
+  "storyDate": "2275-01-14 15:13",
+  "scope": "20complete robot configurations;allfullunitpricesEstimate;no purchase or stock created",
+  "formula": "NewRetailEDI5 x importFactor x condition x disposition; roundoncehalfup. NewRetail already final retail, no additionalx3/x2.",
+  "conditions": {
+    "Pristine": 1.2,
+    "New": 1,
+    "Good/Used": 0.75,
+    "Fair": 0.5,
+    "Poor": 0.3,
+    "Scrap": 0.125
+  },
+  "robots": [
+    {
+      "id": "R001",
+      "name": "Eyebot — communications",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 1500,
+      "rarity": 3,
+      "restricted": false,
+      "includes": "Radio, speaker, short-range sensors; unarmed.",
+      "FO4AnchorIDs": [
+        "I655",
+        "I577"
+      ],
+      "rationale": "Small sensor platform; below full humanoid chassis.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 540,
+        "skilledAssemblyCalibrationHours": 16,
+        "hourlyRate": 60,
+        "total": 1500,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 1800,
+        "New": 1500,
+        "Good/Used": 1125,
+        "Fair": 750,
+        "Poor": 450,
+        "Scrap": 188
+      }
+    },
+    {
+      "id": "R002",
+      "name": "Eyebot — armed scout",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 2400,
+      "rarity": 5,
+      "restricted": false,
+      "includes": "Communications package and light integral laser; no ED-E unique upgrades.",
+      "FO4AnchorIDs": [
+        "I655",
+        "I608"
+      ],
+      "rationale": "Extra sensor/targeting electronics and weapon integration.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 960,
+        "skilledAssemblyCalibrationHours": 24,
+        "hourlyRate": 60,
+        "total": 2400,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 2880,
+        "New": 2400,
+        "Good/Used": 1800,
+        "Fair": 1200,
+        "Poor": 720,
+        "Scrap": 300
+      }
+    },
+    {
+      "id": "R003",
+      "name": "Bare Protectron automatron",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 1800,
+      "rarity": 3,
+      "restricted": false,
+      "includes": "Working unarmoured chassis, manipulators and basic task software; unarmed.",
+      "FO4AnchorIDs": [
+        "I570",
+        "I571",
+        "I576",
+        "I577",
+        "I594"
+      ],
+      "rationale": "444-cap game recipe floor plus156 finished assemblies,20h assembly/testing.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 600,
+        "skilledAssemblyCalibrationHours": 20,
+        "hourlyRate": 60,
+        "total": 1800,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 2160,
+        "New": 1800,
+        "Good/Used": 1350,
+        "Fair": 900,
+        "Poor": 540,
+        "Scrap": 225
+      }
+    },
+    {
+      "id": "R004",
+      "name": "Protectron — utility",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 2400,
+      "rarity": 3,
+      "restricted": false,
+      "includes": "Standard casing, manipulators, simple labour/patrol software and ordinary finger lasers.",
+      "FO4AnchorIDs": [
+        "I577",
+        "I416"
+      ],
+      "rationale": "Bare chassis plus casing, tools and basic weapon integration.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 960,
+        "skilledAssemblyCalibrationHours": 24,
+        "hourlyRate": 60,
+        "total": 2400,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 2880,
+        "New": 2400,
+        "Good/Used": 1800,
+        "Fair": 1200,
+        "Poor": 720,
+        "Scrap": 300
+      }
+    },
+    {
+      "id": "R005",
+      "name": "Protectron — police",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 3000,
+      "rarity": 4,
+      "restricted": true,
+      "includes": "Police configuration, security software and close-range shock equipment; no added heavy weapons.",
+      "FO4AnchorIDs": [
+        "I608",
+        "I416"
+      ],
+      "rationale": "Security electronics and rugged casing premium.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 1200,
+        "skilledAssemblyCalibrationHours": 30,
+        "hourlyRate": 60,
+        "total": 3000,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 3600,
+        "New": 3000,
+        "Good/Used": 2250,
+        "Fair": 1500,
+        "Poor": 900,
+        "Scrap": 375
+      }
+    },
+    {
+      "id": "R006",
+      "name": "Protectron — construction",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 3000,
+      "rarity": 3,
+      "restricted": false,
+      "includes": "Construction configuration, reinforced work casing and standard industrial manipulators.",
+      "FO4AnchorIDs": [
+        "I571",
+        "I586"
+      ],
+      "rationale": "Industrial fittings above utility model; not a bulldozer.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 1200,
+        "skilledAssemblyCalibrationHours": 30,
+        "hourlyRate": 60,
+        "total": 3000,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 3600,
+        "New": 3000,
+        "Good/Used": 2250,
+        "Fair": 1500,
+        "Poor": 900,
+        "Scrap": 375
+      }
+    },
+    {
+      "id": "R007",
+      "name": "Protectron — fire brigade",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 3000,
+      "rarity": 4,
+      "restricted": false,
+      "includes": "Fire-response configuration and suppression fittings; bulk suppressant extra.",
+      "FO4AnchorIDs": [
+        "I573",
+        "I585"
+      ],
+      "rationale": "Heat-resistant casing and specialist response tools.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 1200,
+        "skilledAssemblyCalibrationHours": 30,
+        "hourlyRate": 60,
+        "total": 3000,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 3600,
+        "New": 3000,
+        "Good/Used": 2250,
+        "Fair": 1500,
+        "Poor": 900,
+        "Scrap": 375
+      }
+    },
+    {
+      "id": "R008",
+      "name": "Protectron — medical responder",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 3600,
+      "rarity": 5,
+      "restricted": false,
+      "includes": "Medical configuration, diagnostics and emergency-treatment tools; drugs/dressings extra.",
+      "FO4AnchorIDs": [
+        "I655",
+        "I066"
+      ],
+      "rationale": "Diagnostic/calibration cost; does not imply expert surgeon skill.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 1440,
+        "skilledAssemblyCalibrationHours": 36,
+        "hourlyRate": 60,
+        "total": 3600,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 4320,
+        "New": 3600,
+        "Good/Used": 2700,
+        "Fair": 1800,
+        "Poor": 1080,
+        "Scrap": 450
+      }
+    },
+    {
+      "id": "R009",
+      "name": "Protectron — brewing service",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 4200,
+      "rarity": 5,
+      "restricted": false,
+      "includes": "Buddy-style brewing/cooling conversion; containers, ingredients and potable water extra.",
+      "FO4AnchorIDs": [
+        "I580",
+        "I586"
+      ],
+      "rationale": "Custom processing equipment; no free daily economic output.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 1680,
+        "skilledAssemblyCalibrationHours": 42,
+        "hourlyRate": 60,
+        "total": 4200,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 5040,
+        "New": 4200,
+        "Good/Used": 3150,
+        "Fair": 2100,
+        "Poor": 1260,
+        "Scrap": 525
+      }
+    },
+    {
+      "id": "R010",
+      "name": "Mister Handy — domestic",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 3600,
+      "rarity": 4,
+      "restricted": false,
+      "includes": "Hover chassis, three utility arms, standard gripper, saw and flame tool.",
+      "FO4AnchorIDs": [
+        "I360",
+        "I332"
+      ],
+      "rationale": "Three-arm service complexity and hover-control assembly.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 1200,
+        "skilledAssemblyCalibrationHours": 40,
+        "hourlyRate": 60,
+        "total": 3600,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 4320,
+        "New": 3600,
+        "Good/Used": 2700,
+        "Fair": 1800,
+        "Poor": 1080,
+        "Scrap": 450
+      }
+    },
+    {
+      "id": "R011",
+      "name": "Miss Nanny — childcare/service",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 4200,
+      "rarity": 5,
+      "restricted": false,
+      "includes": "Handy-family service chassis and care/education software; standard utility tools.",
+      "FO4AnchorIDs": [
+        "I360",
+        "I655"
+      ],
+      "rationale": "Specialist service software/calibration beyond domestic model.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 1440,
+        "skilledAssemblyCalibrationHours": 46,
+        "hourlyRate": 60,
+        "total": 4200,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 5040,
+        "New": 4200,
+        "Good/Used": 3150,
+        "Fair": 2100,
+        "Poor": 1260,
+        "Scrap": 525
+      }
+    },
+    {
+      "id": "R012",
+      "name": "Miss Nanny — medical conversion",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 6000,
+      "rarity": 6,
+      "restricted": true,
+      "includes": "Campaign specialist conversion: diagnostic/medical tools replace combat tools; consumables extra.",
+      "FO4AnchorIDs": [
+        "I655",
+        "I066"
+      ],
+      "rationale": "Medical tooling and validation premium; not a copy of unique Curie.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 2160,
+        "skilledAssemblyCalibrationHours": 64,
+        "hourlyRate": 60,
+        "total": 6000,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 7200,
+        "New": 6000,
+        "Good/Used": 4500,
+        "Fair": 3000,
+        "Poor": 1800,
+        "Scrap": 750
+      }
+    },
+    {
+      "id": "R013",
+      "name": "Mister Gutsy — plasma/flame configuration",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 6000,
+      "rarity": 6,
+      "restricted": true,
+      "includes": "Combat hover chassis, plasma weapon, flame weapon and close-combat manipulator.",
+      "FO4AnchorIDs": [
+        "I608",
+        "I332"
+      ],
+      "rationale": "Selected FO3/NV-style loadout, not every FO4 Gutsy variant.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 2400,
+        "skilledAssemblyCalibrationHours": 60,
+        "hourlyRate": 60,
+        "total": 6000,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 7200,
+        "New": 6000,
+        "Good/Used": 4500,
+        "Fair": 3000,
+        "Poor": 1800,
+        "Scrap": 750
+      }
+    },
+    {
+      "id": "R014",
+      "name": "Robobrain — standard",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 9000,
+      "rarity": 7,
+      "restricted": true,
+      "includes": "Tracked body, functioning existing brain/control assembly, manipulators and ordinary laser package.",
+      "FO4AnchorIDs": [
+        "I608",
+        "I655"
+      ],
+      "rationale": "Brain-life-support/control complexity; no new brain harvesting service included.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 3600,
+        "skilledAssemblyCalibrationHours": 90,
+        "hourlyRate": 60,
+        "total": 9000,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 10800,
+        "New": 9000,
+        "Good/Used": 6750,
+        "Fair": 4500,
+        "Poor": 2700,
+        "Scrap": 1125
+      }
+    },
+    {
+      "id": "R015",
+      "name": "Assaultron — standard",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 12000,
+      "rarity": 7,
+      "restricted": true,
+      "includes": "Combat chassis, ordinary claws and charged head laser; no stealth field.",
+      "FO4AnchorIDs": [
+        "I608",
+        "I416"
+      ],
+      "rationale": "Fast articulated combat platform; far more than the300-cap circuit board.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 4800,
+        "skilledAssemblyCalibrationHours": 120,
+        "hourlyRate": 60,
+        "total": 12000,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 14400,
+        "New": 12000,
+        "Good/Used": 9000,
+        "Fair": 6000,
+        "Poor": 3600,
+        "Scrap": 1500
+      }
+    },
+    {
+      "id": "R016",
+      "name": "Assaultron — stealth/Dominator configuration",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 18000,
+      "rarity": 8,
+      "restricted": true,
+      "includes": "Assaultron combat platform with integrated stealth system and paired blades.",
+      "FO4AnchorIDs": [
+        "I608",
+        "I065"
+      ],
+      "rationale": "Durable integrated stealth hardware/software; not a300-cap consumable Stealth Boy.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 7800,
+        "skilledAssemblyCalibrationHours": 170,
+        "hourlyRate": 60,
+        "total": 18000,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 21600,
+        "New": 18000,
+        "Good/Used": 13500,
+        "Fair": 9000,
+        "Poor": 5400,
+        "Scrap": 2250
+      }
+    },
+    {
+      "id": "R017",
+      "name": "Sentry bot — standard",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 24000,
+      "rarity": 8,
+      "restricted": true,
+      "includes": "Heavy wheeled combat chassis, minigun and missile launcher; no extra shoulder launchers.",
+      "FO4AnchorIDs": [
+        "I357",
+        "I358"
+      ],
+      "rationale": "Heavy structure, power/cooling and gun integration; compare13500-cap power armour frame.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 10800,
+        "skilledAssemblyCalibrationHours": 220,
+        "hourlyRate": 60,
+        "total": 24000,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 28800,
+        "New": 24000,
+        "Good/Used": 18000,
+        "Fair": 12000,
+        "Poor": 7200,
+        "Scrap": 3000
+      }
+    },
+    {
+      "id": "R018",
+      "name": "Sentry bot — heavy assault configuration",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 30000,
+      "rarity": 9,
+      "restricted": true,
+      "includes": "Standard Sentry package plus heavy plating and two shoulder cluster-launcher assemblies.",
+      "FO4AnchorIDs": [
+        "I357",
+        "I358"
+      ],
+      "rationale": "Additional armour and ordnance integration; ammunition extra, no mini-nuke conversion.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 13800,
+        "skilledAssemblyCalibrationHours": 270,
+        "hourlyRate": 60,
+        "total": 30000,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 36000,
+        "New": 30000,
+        "Good/Used": 22500,
+        "Fair": 15000,
+        "Poor": 9000,
+        "Scrap": 3750
+      }
+    },
+    {
+      "id": "R019",
+      "name": "Securitron — Mk I",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 18000,
+      "rarity": 8,
+      "restricted": true,
+      "includes": "Monowheel chassis, 9mm SMG and light gatling laser; advanced ordnance functions inactive.",
+      "FO4AnchorIDs": [
+        "I608",
+        "I655"
+      ],
+      "rationale": "NV model extrapolated into FO4 economy; specialised controller and mobility.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 7800,
+        "skilledAssemblyCalibrationHours": 170,
+        "hourlyRate": 60,
+        "total": 18000,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 21600,
+        "New": 18000,
+        "Good/Used": 13500,
+        "Fair": 9000,
+        "Poor": 5400,
+        "Scrap": 2250
+      }
+    },
+    {
+      "id": "R020",
+      "name": "Securitron — Mk II equivalent",
+      "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
+      "newRetailEDI5": 27000,
+      "rarity": 10,
+      "restricted": true,
+      "includes": "Mk I plus functioning missile/grenade systems and Mk II software capabilities.",
+      "FO4AnchorIDs": [
+        "I358",
+        "I608"
+      ],
+      "rationale": "Valuation only: rare software/access, not a purchasable2275TJ stock promise.",
+      "estimateBuildUp": {
+        "finishedPartsToolsSoftwareAllowance": 12000,
+        "skilledAssemblyCalibrationHours": 250,
+        "hourlyRate": 60,
+        "total": 27000,
+        "note": "All allowances/hours are GM estimates, not extracted recipes or manufacturing costs. Hourly shop rate includes overhead/profit. Illustrates finished retail, not discounted DIY manufacturing quote."
+      },
+      "pricesEDI5Neutral": {
+        "Pristine": 32400,
+        "New": 27000,
+        "Good/Used": 20250,
+        "Fair": 13500,
+        "Poor": 8100,
+        "Scrap": 3375
+      }
+    }
+  ],
+  "anchors": [
+    {
+      "id": "I017",
+      "name": "Fusion Core",
+      "value": 200,
+      "shop": 600,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Ammunition",
+      "code": "C"
+    },
+    {
+      "id": "I063",
+      "name": "Robot Repair Kit",
+      "value": 48,
+      "shop": 144,
+      "source": "https://fallout.wiki/wiki/Fallout_4_consumables",
+      "code": "C"
+    },
+    {
+      "id": "I065",
+      "name": "Stealth Boy",
+      "value": 100,
+      "shop": 300,
+      "source": "https://fallout.wiki/wiki/Fallout_4_consumables",
+      "code": "C"
+    },
+    {
+      "id": "I066",
+      "name": "Stimpak",
+      "value": 48,
+      "shop": 144,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Consumables/Chems",
+      "code": "C"
+    },
+    {
+      "id": "I332",
+      "name": "Flamer",
+      "value": 137,
+      "shop": 411,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Weapons",
+      "code": "C"
+    },
+    {
+      "id": "I357",
+      "name": "Minigun",
+      "value": 382,
+      "shop": 1146,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Weapons",
+      "code": "C"
+    },
+    {
+      "id": "I358",
+      "name": "Missile Launcher",
+      "value": 314,
+      "shop": 942,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Weapons",
+      "code": "C"
+    },
+    {
+      "id": "I360",
+      "name": "Mr. Handy Buzz Blade",
+      "value": 50,
+      "shop": 150,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Weapons",
+      "code": "C"
+    },
+    {
+      "id": "I416",
+      "name": "Combat Armor Chest Piece",
+      "value": 60,
+      "shop": 180,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Armor",
+      "code": "S"
+    },
+    {
+      "id": "I568",
+      "name": "Power Armor Frame",
+      "value": 4500,
+      "shop": 13500,
+      "source": "https://fallout.wiki/wiki/Power_Armor_Frame",
+      "code": "C"
+    },
+    {
+      "id": "I570",
+      "name": "Adhesive component unit",
+      "value": 8,
+      "shop": 24,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Junk_Items",
+      "code": "S"
+    },
+    {
+      "id": "I571",
+      "name": "Aluminum component unit",
+      "value": 3,
+      "shop": 9,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Junk_Items",
+      "code": "S"
+    },
+    {
+      "id": "I573",
+      "name": "Asbestos component unit",
+      "value": 6,
+      "shop": 18,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Junk_Items",
+      "code": "S"
+    },
+    {
+      "id": "I576",
+      "name": "Ceramic component unit",
+      "value": 1,
+      "shop": 3,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Junk_Items",
+      "code": "S"
+    },
+    {
+      "id": "I577",
+      "name": "Circuitry component unit",
+      "value": 5,
+      "shop": 15,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Junk_Items",
+      "code": "S"
+    },
+    {
+      "id": "I580",
+      "name": "Copper component unit",
+      "value": 4,
+      "shop": 12,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Junk_Items",
+      "code": "S"
+    },
+    {
+      "id": "I584",
+      "name": "Fiber Optics component unit",
+      "value": 6,
+      "shop": 18,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Junk_Items",
+      "code": "S"
+    },
+    {
+      "id": "I585",
+      "name": "Fiberglass component unit",
+      "value": 5,
+      "shop": 15,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Junk_Items",
+      "code": "S"
+    },
+    {
+      "id": "I586",
+      "name": "Gears component unit",
+      "value": 3,
+      "shop": 9,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Junk_Items",
+      "code": "S"
+    },
+    {
+      "id": "I591",
+      "name": "Nuclear Material component unit",
+      "value": 10,
+      "shop": 30,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Junk_Items",
+      "code": "S"
+    },
+    {
+      "id": "I594",
+      "name": "Rubber component unit",
+      "value": 2,
+      "shop": 6,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Junk_Items",
+      "code": "S"
+    },
+    {
+      "id": "I608",
+      "name": "Assaultron Circuit Board",
+      "value": 100,
+      "shop": 300,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Junk_Items",
+      "code": "S"
+    },
+    {
+      "id": "I655",
+      "name": "Sensor Module",
+      "value": 30,
+      "shop": 90,
+      "source": "https://fallout.wiki/wiki/Fallout_4_Junk_Items",
+      "code": "S"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://fallout.fandom.com/wiki/Robot_workbench",
+      "finding": "FO4 bare automatron recipe:8adhesive11aluminum9ceramic6circuitry6rubber; unarmouredProtectron.",
+      "use": "Recipe confirmed against GosuNoob and Neoseeker, not complete retail."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.gosunoob.com/fallout-4/how-to-customize-robots-in-automatron/",
+      "finding": "Corroborates bare-robot recipe and customisable assemblies."
+    },
+    {
+      "id": "S3",
+      "url": "https://fallout.fandom.com/wiki/Eyebot_pod",
+      "finding": "Pod recipe6aluminum4circuitry2copper2fiberoptics2nuclear; searches rather than auto-delivers.",
+      "use": "234cap material floor, not standaloneEyebot retail."
+    },
+    {
+      "id": "S4",
+      "url": "https://fallout.fandom.com/wiki/Tinker_Joe",
+      "finding": "RL-3 sold1000caps,500atBarter70,neutralKarma requirement.",
+      "use": "FO3 comparison only; no universalFO3-toFO4 conversion."
+    },
+    {
+      "id": "S5",
+      "url": "https://fallout.neoseeker.com/wiki/Tinker_joe",
+      "finding": "Corroborates1000/500RL-3transaction."
+    },
+    {
+      "id": "S6",
+      "url": "https://fallout.fandom.com/wiki/Trouble_Brewin%27",
+      "finding": "Buddy recovery/sale quest quotes200–400; other guides include150 and branching dialogue differs.",
+      "use": "Conditional NPC acquisition/reward, not standardnewProtectronretail; exact low-end excluded."
+    },
+    {
+      "id": "S7",
+      "url": "https://www.gamerguides.com/fallout-4/guide/walkthrough/goodneighbor-2609/exploring-goodneighbor/old-state-house",
+      "finding": "Rufus negotiation reaches400caps."
+    },
+    {
+      "id": "S8",
+      "url": "https://fallout.fandom.com/wiki/Automatron_robot_mods",
+      "finding": "Modular heads,torso,limbs,weapons; specialist recipes/perks and sentry shoulder options.",
+      "use": "Configuration basis, no copied game combatstats or free HP."
+    },
+    {
+      "id": "S9",
+      "url": "https://fallout.fandom.com/wiki/Protectron_%28Fallout_4%29",
+      "finding": "Utility,police,fire,medical and construction roles support selected catalogue configurations."
+    },
+    {
+      "id": "S10",
+      "url": "https://fallout.fandom.com/wiki/Mister_Gutsy_%28Fallout_4%29",
+      "finding": "Military Handy derivative; citedFO3/NV plasma/flamethrower configuration differs from someFO4variants."
+    },
+    {
+      "id": "S11",
+      "url": "https://fallout.fandom.com/wiki/Robobrain",
+      "finding": "Organic brain is central processor, not purely software."
+    },
+    {
+      "id": "S12",
+      "url": "https://fallout.neoseeker.com/wiki/Securitron",
+      "finding": "SMG/laser and upgraded missile capability; House/PlatinumChip access matters."
+    }
+  ],
+  "playerApproval": {
+    "exchange": "P401",
+    "status": "Explicitly approved; no purchase"
+  }
+}
