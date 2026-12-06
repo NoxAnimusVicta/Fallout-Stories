@@ -5,7 +5,7 @@ export const companions=[
     "species": "Human",
     "career": "Smuggler",
     "specialization": "Pilot",
-    "role": "Driver Â· Navigation Â· Basic repairs",
+    "role": "Driver · Navigation · Basic repairs",
     "art": "./assets/danny-lau.jpg",
     "attributes": {
       "Brawn": 2,
@@ -332,7 +332,7 @@ export const companions=[
         "text": "Passive, ranked. Remove one Setback die per rank from every Piloting Surface or Piloting Air check. It removes existing Setback dice; it does not add Boost dice or remove Difficulty dice."
       },
       {
-        "name": "Letâ€™s Ride",
+        "name": "Let’s Ride",
         "rank": 1,
         "node": "D1",
         "text": "Active, incidental, unranked. Once per round, mount or dismount a vehicle or beast, or enter a cockpit or weapon station on a vehicle, as an incidental instead of a maneuver."
@@ -363,7 +363,7 @@ export const companions=[
         },
         {
           "id": "D1",
-          "name": "Letâ€™s Ride",
+          "name": "Let’s Ride",
           "cost": 5,
           "owned": true,
           "prerequisite": null
@@ -555,7 +555,7 @@ export const companions=[
     "species": "Human",
     "career": "Explorer",
     "specialization": "Scout",
-    "role": "Reconnaissance Â· Survival Â· Armed support",
+    "role": "Reconnaissance · Survival · Armed support",
     "art": "./assets/vincent-10mm-p331.jpg",
     "attributes": {
       "Brawn": 3,
@@ -942,7 +942,7 @@ export const companions=[
         },
         {
           "id": "C2",
-          "name": "Letâ€™s Ride",
+          "name": "Let’s Ride",
           "cost": 10,
           "owned": false,
           "prerequisite": "C1"
@@ -1086,7 +1086,7 @@ export const companions=[
         "reload": "internal magazine",
         "auto": false,
         "qualities": "None",
-        "condition": "Good / Used Â· Undamaged",
+        "condition": "Good / Used · Undamaged",
         "conditionStep": "undamaged",
         "supply": "Stocked",
         "ready": true,
@@ -1109,7 +1109,7 @@ export const companions=[
         "capacity": 12,
         "auto": false,
         "qualities": "None",
-        "condition": "Good / Used Â· Undamaged",
+        "condition": "Good / Used · Undamaged",
         "conditionStep": "undamaged",
         "supply": "Stocked",
         "ready": true,
@@ -1133,5 +1133,5 @@ export const companions=[
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const dice=p=>`<span class="dice" aria-label="${p.proficiency} Proficiency, ${p.ability} Ability">${'<svg class="die proficiency" viewBox="0 0 36 32" aria-hidden="true"><path d="M9 2H27L35 16 27 30H9L1 16Z"/></svg>'.repeat(p.proficiency)}${'<svg class="die ability" viewBox="0 0 28 36" aria-hidden="true"><path d="m14 1 13 17-13 17L1 18Z"/></svg>'.repeat(p.ability)}</span>`;
 export function companionSheet(id){const c=companions.find(x=>x.id===id);if(!c)return '';
- return `<details class="companion-sheet"><summary>Character Sheet Â· ${esc(c.specialization)}</summary><div class="companion-body"><p>${esc(c.career)} Â· ${esc(c.specialization)} Â· Human</p><div class="companion-vitals"><span>Wounds <b>${c.wounds}/${c.woundThreshold}</b></span><span>Strain <b>${c.strain}/${c.strainThreshold}</b></span><span>Soak <b>${c.soak}</b></span><span>Defence <b>0 / 0</b></span><span>Destiny <b>${c.destinyRemaining}/${c.destinyMaximum}</b></span><span>Caps <b>${c.caps}</b></span></div><p>${esc(c.healthNotes)}</p><dl class="companion-special">${Object.entries(c.special).map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${v}</dd></div>`).join('')}</dl><h4>Trained Skills</h4>${Object.entries(c.skills).filter(([,s])=>s.rank).map(([n,s])=>`<div class="companion-skill"><span>${esc(n)} <small>Rank ${s.rank}${s.career?' Â· Career':''}</small></span>${dice(s.pool)}</div>`).join('')}<details><summary>All Skills</summary>${Object.entries(c.skills).filter(([,s])=>!s.rank).map(([n,s])=>`<div class="companion-skill"><span>${esc(n)} <small>Rank 0${s.career?' Â· Career':''}</small></span>${dice(s.pool)}</div>`).join('')}</details><h4>Talents</h4><div class="companion-talents">${c.talentGrid.flat().map(t=>`<div class="companion-node ${t.owned?'owned':''}"><small>${t.cost} XP${t.owned?' Â· Owned':''}</small><span>${esc(t.name)}</span></div>`).join('')}</div><p class="small muted">Unlock the talent directly above to progress down each column.</p>${c.talents.map(t=>`<details><summary>${esc(t.name)} Â· Rank ${t.rank}</summary><p>${esc(t.text)}</p></details>`).join('')}<h4>Equipment</h4>${c.weapons.map(w=>`<p><strong>${esc(w.name)}</strong><br>Damage ${w.damage} Â· Critical ${w.crit} Â· ${esc(w.range)}<br>${esc(w.supply)} Â· ${esc(w.ammo)} Â· ${esc(w.condition)}</p>`).join('')}<ul>${c.inventory.map(i=>`<li>${esc(i)}</li>`).join('')}</ul><p class="small muted">${c.xp} XP available Â· ${c.totalXp} total Â· Carry capacity ${c.carryCapacityKg} kg</p></div></details>`;
+ return `<details class="companion-sheet"><summary>Character Sheet · ${esc(c.specialization)}</summary><div class="companion-body"><p>${esc(c.career)} · ${esc(c.specialization)} · Human</p><div class="companion-vitals"><span>Wounds <b>${c.wounds}/${c.woundThreshold}</b></span><span>Strain <b>${c.strain}/${c.strainThreshold}</b></span><span>Soak <b>${c.soak}</b></span><span>Defence <b>0 / 0</b></span><span>Destiny <b>${c.destinyRemaining}/${c.destinyMaximum}</b></span><span>Caps <b>${c.caps}</b></span></div><p>${esc(c.healthNotes)}</p><dl class="companion-special">${Object.entries(c.special).map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${v}</dd></div>`).join('')}</dl><h4>Trained Skills</h4>${Object.entries(c.skills).filter(([,s])=>s.rank).map(([n,s])=>`<div class="companion-skill"><span>${esc(n)} <small>Rank ${s.rank}${s.career?' · Career':''}</small></span>${dice(s.pool)}</div>`).join('')}<details><summary>All Skills</summary>${Object.entries(c.skills).filter(([,s])=>!s.rank).map(([n,s])=>`<div class="companion-skill"><span>${esc(n)} <small>Rank 0${s.career?' · Career':''}</small></span>${dice(s.pool)}</div>`).join('')}</details><h4>Talents</h4><div class="companion-talents">${c.talentGrid.flat().map(t=>`<div class="companion-node ${t.owned?'owned':''}"><small>${t.cost} XP${t.owned?' · Owned':''}</small><span>${esc(t.name)}</span></div>`).join('')}</div><p class="small muted">Unlock the talent directly above to progress down each column.</p>${c.talents.map(t=>`<details><summary>${esc(t.name)} · Rank ${t.rank}</summary><p>${esc(t.text)}</p></details>`).join('')}<h4>Equipment</h4>${c.weapons.map(w=>`<p><strong>${esc(w.name)}</strong><br>Damage ${w.damage} · Critical ${w.crit} · ${esc(w.range)}<br>${esc(w.supply)} · ${esc(w.ammo)} · ${esc(w.condition)}</p>`).join('')}<ul>${c.inventory.map(i=>`<li>${esc(i)}</li>`).join('')}</ul><p class="small muted">${c.xp} XP available · ${c.totalXp} total · Carry capacity ${c.carryCapacityKg} kg</p></div></details>`;
 }

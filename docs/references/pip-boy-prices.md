@@ -1,4 +1,4 @@
-# Pip-Boy prices â€” approved P402
+# Pip-Boy prices — approved P402
 
 Research: 5 December 2026. Player approved all listed prices at P402. They remain campaign estimates, not confirmed game retail prices or a purchase. Recorded during Session 5 on 14 January 2275.
 
@@ -17,7 +17,7 @@ No dependable normal retail transaction was established in this research. Mick's
 
 ## Price basis
 
-Existing Economy pp1,6â€“8 requires explicit estimates anchored to at least two Fallout4 records. Anchors: I655 Sensor Module game30/shop90; I608 Assaultron Circuit Board100/300; I065 Stealth Boy100/300. These compare sensor/processing salvage and portable advanced electronics; none is a complete Pip-Boy or an exact bill of materials. A finished reusable integrated computer commands an estimated premium over loose components and a consumable Stealth Boy.
+Existing Economy pp1,6–8 requires explicit estimates anchored to at least two Fallout4 records. Anchors: I655 Sensor Module game30/shop90; I608 Assaultron Circuit Board100/300; I065 Stealth Boy100/300. These compare sensor/processing salvage and portable advanced electronics; none is a complete Pip-Boy or an exact bill of materials. A finished reusable integrated computer commands an estimated premium over loose components and a consumable Stealth Boy.
 
 Following the economy's parts-plus-skilled-labour approach, estimated retail allowances (including overhead/profit) are: 2000 finished assemblies/software900 +10hours at60 =1500; 3000 assemblies/software1500 +15hours at60 =2400; MarkIV assemblies/software1800 +20hours at60 =3000. These are transparent valuation assumptions, NOT extracted crafting recipes, guaranteed manufacturing costs or proof of exact prices. Model premium reflects integrated hardware, serviceability and supply, not automatic skill bonuses.
 
