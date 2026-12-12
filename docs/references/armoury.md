@@ -1,26 +1,26 @@
-# Fallout armoury — broad catalogue v1.0
+# Fallout armoury — broad catalogue v1.1
 
-Prepared for Ling's TJ campaign, P336. Prepared during Session 5 on 14 January 2275. No equipment acquired, stock created, prices retroactively charged or time advanced.
+Prepared for Ling's TJ campaign, P336. Started during Session 5 and revised during Session 6. No equipment acquired, stock created, prices retroactively charged or time advanced.
 
-**Existing profiles remain established. New profiles, ammunition estimates and recharge conventions below are proposed campaign specifications.** This is a reference catalogue, not today's shop inventory. No unique/legendary weapons are treated as ordinary retail stock.
+**Existing profiles remain established. New profiles, ammunition estimates and recharge conventions below are proposed campaign specifications.** P526 adopts W026 and the handling corrections documented below. This is a reference catalogue, not today's shop inventory. No unique/legendary weapons are treated as ordinary retail stock.
 
 ## Governing documentation
 
-1. **current-rules.md**: accepted ammunition, two-weapon/Auto-fire, personal/vehicle scale and SGR precedence. It supersedes old conversion and economy mechanics.
-2. **Fallout Campaign Economy.pdf**, pp1,6–8 and item/source roster: Fallout4 common price baseline; normal retail =3× source value; at least two comparable FO4 anchors for estimates. The existing668-record roster is the foundation, not newly claimed research.
-3. **edi.md** and **condition.md**: current regional/district multipliers, condition, disposition and SGR sales. Do not use the economy PDF's superseded barter, condition or per-shot rules.
-4. **Handgun Prices.json / Handgun Profiles P320.json**: preserve P326 pistol prices and P320 mechanics. **Adopted Firearms.json** preserves the Desert Eagles separately below.
+1. **[Current rules](current-rules.md)**: accepted ammunition, two-weapon/Auto-fire, personal/vehicle scale and SGR precedence. It supersedes old conversion and economy mechanics.
+2. **[Campaign economy](economy.pdf)**, pp1,6–8 and item/source roster: Fallout4 common price baseline; normal retail =3× source value; at least two comparable FO4 anchors for estimates. The existing668-record roster is the foundation, not newly claimed research.
+3. **[EDI](edi.md)** and **[Condition](condition.md)**: current regional/district multipliers, condition, disposition and SGR sales. Do not use the economy PDF's superseded barter, condition or per-shot rules.
+4. **[Handgun prices](handgun-prices.json) and [profiles](handguns.md)**: preserve P326 pistol prices and P320 mechanics. **The custom equipment section** preserves the Desert Eagles separately below.
 5. Supplied **EotE Core Rulebook**, printed160–164 (PDF169–173): weapon templates; qualities checked against the preceding gear section. **Standard_Galactica_Ruleset.md**: skill classification, attachments, condition, counted thrown explosives and explicit Multi-Scale. Fallout's accepted counted limited ordnance overrides SGR's narrative missile supply.
 
 ## Reading the catalogue
 
-Damage is base personal-scale damage, plus net Successes; subtract soak separately for each hit. Every range below is **personal scale**, including Extreme. Heavy appearance does not grant vehicle-scale damage. No listed weapon has Multi-Scale. Breach1 on launchers is explicit; Pierce1/2 does not penetrate vehicle Armour1.
+Damage is base personal-scale damage, plus net Successes; subtract soak separately for each hit. Every range below is **personal scale**, including Extreme. Heavy appearance does not grant vehicle-scale damage. No listed firearm has Multi-Scale. Breach1 on launchers and the anti-materiel rifle is explicit; Pierce ratings below 10 do not reduce vehicle Armour.
 
 L=Ranged Light, H=Ranged Heavy, G=Gunnery. Qualities are EotE/SGR qualities, not Fallout videogame perks. Cumbersome compares against underlying Brawn (half displayed Strength): each missing point **increases difficulty**, not upgrades it. HP is unused attachment capacity in this offered configuration; included benefits are not a second free attachment. Weapon weights are campaign SGR carry kilograms, not extracted Fallout pounds or precise real-world measurements.
 
 New and Good/Used prices assume **Centro EDI5, neutral seller**, weapon only, no ammunition. Good/Used is mechanically Undamaged. For a new market: ordinary rarity0–3 price×EDI/5; rare rarity4+ price×(EDI+5)/10; then condition and disposition once. Rarity assignments here are campaign estimates. Military access is separate; there is no invented blanket military markup.
 
-Condition factors: Pristine1.2; New1; Good/Used.75; Fair.5; Poor.30 default; Scrap.125 default. Round only the final total half-up. Fair adds1Setback; Poor upgrades once; Scrap upgrades once plus1Setback and risks permanent jam on Despair. Selling uses the SGR table in edi.md, never a guaranteed fraction of these asking prices.
+Condition factors: Pristine1.2; New1; Good/Used.75; Fair.5; Poor.30 default; Scrap.125 default. Round only the final total half-up. Fair adds1Setback; Poor upgrades once; Scrap upgrades once plus1Setback and risks permanent jam on Despair. Selling uses the SGR table in [EDI](edi.md), never a guaranteed fraction of these asking prices.
 
 ## Ammunition and reloads
 
@@ -38,7 +38,7 @@ Auto-fire increases difficulty once and activates extra hits at2Advantage each. 
 
 Two-handed SMGs use Ranged Heavy and cannot be freely dual-wielded. The compact10mm SMG and Type80 are explicitly one-handed options. Prepare1 costs a preparation maneuver before every attack, including subsequent rounds; ordinary bolt/lever cycling is otherwise narrative. Blast on shotguns is a purchased effect, not extra pellet hits: use ordinary Blast activation and eligible nearby targets, no automatic cone, cover negation or automatic second-barrel hit. Successful Blast normally costs2Advantage; the missed-attack option costs3 and uses Blast base damage. Do not claim individual pellets bypass soak.
 
-Laser/plasma weapons have no imported stun setting, automatic disintegration, energy-specific soak bypass or damage added twice. Heavy repeaters use portable Fallout power/fuel assemblies; the E-Web's external generator and three-action tripod setup are not inherited. Listed Cumbersome still applies. Ordinary guns, rifles and automatics have no Breach. No calibre automatically grants Pierce or Vicious.
+Laser/plasma weapons have no imported stun setting, automatic disintegration, energy-specific soak bypass or damage added twice. Heavy repeaters use portable Fallout power/fuel assemblies; the E-Web's external generator and three-action tripod setup are not inherited. Listed Cumbersome still applies. Ordinary guns, rifles and automatics have no Breach, except the explicitly adopted W026 anti-materiel rifle with Breach1. No calibre automatically grants Pierce or Vicious.
 
 All new numeric profiles are explicit reskins/adjustments. At one net Success against soak4, ordinary pistols cause2–5 wounds, standard rifles4–6, and the heavy support tiers substantially more; Auto-fire still needs its harder check and symbol expenditure. The diagnostics in the companion JSON are arithmetic checks, **not a claim of exhaustive simulation or equal-cost optimization**. The prior attachment-aware Auto-fire study remains relevant: automatic Advantage and multiple hits can be powerful.
 
@@ -80,8 +80,8 @@ All new numeric profiles are explicit reskins/adjustments. At one net Success ag
 | W022 Handmade rifle (semiauto) | H | 9 / 3 | Long | — | 4 / 4 | 10 / 7.62 rifle | 408 / 306 | 60 |
 | W023 Lever-action rifle | H | 9 / 3 | Long | — | 3 / 4 | 5 / .45-70 | 603 / 452 | 45 |
 | W024 Marksman carbine | H | 9 / 3 | Long | Accurate 1 | 3 / 4 | 20 / 5.56 | 570 / 428 | 120 |
-| W025 Sniper rifle (.308) | H | 10 / 3 | Extreme | Cumbersome 3; Prepare 1 | 3 / 5 | 5 / .308 | 660 / 495 | 45 |
-| W026 Anti-materiel rifle | H | 12 / 2 | Extreme | Cumbersome 5; Pierce 2; Prepare 1 | 3 / 8 | 8 / .50 rifle | 1050 / 788 | 96 |
+| W025 Sniper rifle (.308) | H | 10 / 3 | Extreme | Cumbersome 2; Prepare 1 | 3 / 5 | 5 / .308 | 660 / 495 | 45 |
+| W026 Anti-materiel rifle | H | 12 / 2 | Extreme | Cumbersome 3; Breach 1; Prepare 1 | 3 / 8 | 8 / .50 rifle | 1050 / 788 | 96 |
 
 ## Shotguns
 
@@ -98,8 +98,8 @@ All new numeric profiles are explicit reskins/adjustments. At one net Success ag
 
 | Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Restock caps |
 |---|---|---|---|---|---|---|---|---|
-| W033 Light machine gun (5.56) | H | 11 / 3 | Long | Auto-fire; Cumbersome 4; Pierce 1 | 4 / 7 | 90 / 5.56 | 900 / 675 | 540 |
-| W034 Minigun | G | 15 / 2 | Long | Auto-fire; Cumbersome 5; Pierce 2; Vicious 1 | 4 / 9 | 500 / 5mm | 1146 / 860 | 1500 |
+| W033 Light machine gun (5.56) | H | 11 / 3 | Long | Auto-fire; Cumbersome 3; Pierce 1 | 4 / 7 | 90 / 5.56 | 900 / 675 | 540 |
+| W034 Minigun | G | 15 / 2 | Long | Auto-fire; Cumbersome 4; Pierce 2; Vicious 1 | 4 / 9 | 500 / 5mm | 1146 / 860 | 1500 |
 | W035 Flamer | H | 8 / 2 | Short | Burn 3; Blast 8 | 2 / 6 | 100 / fuel | 411 / 308 | 300 |
 
 ## Energy
@@ -109,9 +109,9 @@ All new numeric profiles are explicit reskins/adjustments. At one net Success ag
 | W036 Laser pistol | L | 6 / 3 | Medium | — | 3 / 1 | 30 / fusion cell | 207 / 155 | 270 |
 | W037 Short laser rifle | H | 9 / 3 | Medium | — | 4 / 3 | 30 / fusion cell | 231 / 173 | 270 |
 | W038 Plasma pistol | L | 7 / 3 | Medium | — | 3 / 2 | 30 / plasma | 369 / 277 | 450 |
-| W039 Short plasma rifle | H | 10 / 3 | Medium | Cumbersome 3 | 4 / 5 | 30 / plasma | 462 / 347 | 450 |
+| W039 Short plasma rifle | H | 10 / 3 | Medium | Cumbersome 2 | 4 / 5 | 30 / plasma | 462 / 347 | 450 |
 | W040 Gauss rifle | H | 12 / 2 | Long | Pierce 2; Cumbersome 3; Prepare 1 | 3 / 6 | 7 / 2mm | 684 / 513 | 210 |
-| W041 Gatling laser | G | 15 / 2 | Long | Auto-fire; Cumbersome 5; Pierce 2; Vicious 1 | 4 / 9 | 500 / core charge | 1500 / 1125 | 600 |
+| W041 Gatling laser | G | 15 / 2 | Long | Auto-fire; Cumbersome 4; Pierce 2; Vicious 1 | 4 / 9 | 500 / core charge | 1500 / 1125 | 600 |
 | W042 Recharger rifle | H | 6 / 4 | Medium | Prepare 1 | 2 / 3 | 7 / recharge | 360 / 270 | 0 |
 
 ## Launchers
@@ -120,7 +120,7 @@ All new numeric profiles are explicit reskins/adjustments. At one net Success ag
 |---|---|---|---|---|---|---|---|---|
 | W043 Grenade rifle (40mm) | H | 8 / 4 | Long | Blast 6; Limited Ammo 1 | 2 / 4 | 1 / 40mm | 540 / 405 | 60 / projectile |
 | W044 Missile launcher | G | 20 / 2 | Extreme | Blast 10; Cumbersome 3; Breach 1; Prepare 1; Limited Ammo 1 | 4 / 7 | 1 / missile | 942 / 707 | 75 / projectile |
-| W045 Fat Man | G | 20 / 2 | Long | Blast 15; Breach 1; Cumbersome 5; Prepare 1; Limited Ammo 1 | 2 / 9 | 1 / mini nuke | 1500 / 1125 | 300 / projectile |
+| W045 Fat Man | G | 20 / 2 | Long | Blast 15; Breach 1; Cumbersome 4; Prepare 1; Limited Ammo 1 | 2 / 9 | 1 / mini nuke | 1500 / 1125 | 300 / projectile |
 
 ## Item-by-item provenance and adjustments
 
@@ -174,9 +174,9 @@ C/S/B refer to the existing roster evidence grades; none establishes regional av
 
 **W024 Marksman carbine — Estimate; base 190.** Anchors: I320; I307. Estimate190 above combat117/assault182 for selected precision configuration; includes sight benefit once. Mechanical basis: Blaster rifle: Accurate1, HP3, no stun. Proposed campaign adaptation.
 
-**W025 Sniper rifle (.308) — Estimate; base 220.** Anchors: I345; I339. Estimate220 near Gauss228, above basic hunting55, for precision rifle/optic package. Mechanical basis: Heavy blaster rifle: no Auto-fire, Extreme, Prepare1, HP3. Proposed campaign adaptation.
+**W025 Sniper rifle (.308) — Estimate; base 220.** Anchors: I345; I339. Estimate220 near Gauss228, above basic hunting55, for precision rifle/optic package. Mechanical basis: Heavy blaster rifle: no Auto-fire, Extreme, Prepare1, HP3. Proposed campaign adaptation. P526 handling correction adopted: Cumbersome2.
 
-**W026 Anti-materiel rifle — Estimate; base 350.** Anchors: I339; I357. Estimate between Gauss228 and minigun382 for a specialist heavy precision weapon; ordinary ball ammunition, no explosive effect. Mechanical basis: Light repeater: +1 damage, crit2, Pierce2, Extreme, no Auto-fire, Cumbersome5, Prepare1. Proposed campaign adaptation.
+**W026 Anti-materiel rifle — Estimate; base 350.** Anchors: I339; I357. Estimate between Gauss228 and minigun382 for a specialist heavy precision weapon; ordinary ball ammunition, no explosive effect. Mechanical basis: Light repeater: +1 damage, crit2, Breach1, Extreme, no Auto-fire, Cumbersome3, Prepare1. Full combat profile adopted P526; personal-scale damage retained. P526 handling correction adopted: Cumbersome3.
 
 **W027 Single-barrel shotgun — Estimate; base 25.** Anchors: Double-barrel39; I345. Estimate below double-barrel39 and hunting55; simple one-barrel field gun. Mechanical basis: Slugthrower rifle: crit3, Short, Blast3, no Cumbersome. Proposed campaign adaptation.
 
@@ -190,9 +190,9 @@ C/S/B refer to the existing roster evidence grades; none establishes regional av
 
 **W032 Riot shotgun — Estimate; base 150.** Anchors: I320; I307. Estimate between combat117 and assault182; specialised semiautomatic drum-fed shotgun. Greater price does not imply greater per-hit damage. Mechanical basis: Combat-shotgun adaptation: capacity12, weight5; no Auto-fire. Proposed campaign adaptation.
 
-**W033 Light machine gun (5.56) — Estimate; base 300.** Anchors: I307; I357. Estimate between assault182 and minigun382 for belt/drum support gun. Mechanical basis: Light repeating blaster, unchanged. Proposed campaign adaptation.
+**W033 Light machine gun (5.56) — Estimate; base 300.** Anchors: I307; I357. Estimate between assault182 and minigun382 for belt/drum support gun. Mechanical basis: Light repeating blaster with Cumbersome reduced to3. Proposed campaign adaptation. P526 handling correction adopted: Cumbersome3.
 
-**W034 Minigun — Roster C; base 382.** Anchors: I357. FO4 minigun382. Price does not grant access or make its ammunition cheap. Mechanical basis: Heavy repeating blaster; portable Fallout assembly replaces external generator/tripod setup. Proposed campaign adaptation.
+**W034 Minigun — Roster C; base 382.** Anchors: I357. FO4 minigun382. Price does not grant access or make its ammunition cheap. Mechanical basis: Heavy repeating blaster; portable Fallout assembly replaces external generator/tripod setup. Proposed campaign adaptation. P526 handling correction adopted: Cumbersome4.
 
 **W035 Flamer — Roster C; base 137.** Anchors: I332. FO4 flamer137; fuel units are economic inventory units, not litres. Mechanical basis: Flame projector, unchanged. Proposed campaign adaptation.
 
@@ -202,11 +202,11 @@ C/S/B refer to the existing roster evidence grades; none establishes regional av
 
 **W038 Plasma pistol — Source-checked selected profile; base 123.** Anchors: Plasma gun123. Selected plain pistol configuration123; no automatic disintegration or armour bypass. Mechanical basis: Heavy blaster pistol, no stun. Proposed campaign adaptation.
 
-**W039 Short plasma rifle — Source-checked selected profile; base 154.** Anchors: Prima short plasma rifle154. Primary-guide configuration: standard capacitor, short barrel/stock and sights. Mechanical basis: Bowcaster damage/range: no Knockdown or cocking maneuver, HP4. Proposed campaign adaptation.
+**W039 Short plasma rifle — Source-checked selected profile; base 154.** Anchors: Prima short plasma rifle154. Primary-guide configuration: standard capacitor, short barrel/stock and sights. Mechanical basis: Bowcaster damage/range: no Knockdown or cocking maneuver, HP4. Proposed campaign adaptation. P526 handling correction adopted: Cumbersome2.
 
 **W040 Gauss rifle — Roster C; base 228.** Anchors: I339. FO4 Gauss228; charging becomes Prepare1, not free rifle damage plus extra attack. Mechanical basis: Heavy blaster rifle: damage12/crit2, Pierce2, Prepare1, no Auto-fire. Proposed campaign adaptation.
 
-**W041 Gatling laser — Estimate; base 500.** Anchors: I357; I339. Estimate500 above minigun382/Gauss228 for sustained energy support. Disputed332/750/804 values not confirmed or averaged. Mechanical basis: Heavy repeating blaster; portable integrated core replaces external generator setup. Proposed campaign adaptation.
+**W041 Gatling laser — Estimate; base 500.** Anchors: I357; I339. Estimate500 above minigun382/Gauss228 for sustained energy support. Disputed332/750/804 values not confirmed or averaged. Mechanical basis: Heavy repeating blaster; portable integrated core replaces external generator setup. Proposed campaign adaptation. P526 handling correction adopted: Cumbersome4.
 
 **W042 Recharger rifle — Estimate; base 120.** Anchors: Laser gun69; I339. Estimate between laser69 and Gauss228 for integral recharge equipment; weaker output pays for zero ammunition bill. Mechanical basis: Light blaster pistol: Heavy skill, damage6, Prepare1; recharge convention below. Proposed campaign adaptation.
 
@@ -214,7 +214,7 @@ C/S/B refer to the existing roster evidence grades; none establishes regional av
 
 **W044 Missile launcher — Roster C; base 314.** Anchors: I358. FO4 single-tube launcher314, dumbfire round; no lock-on receiver included. Mechanical basis: Missile tube: remove Guided3, LimitedAmmo1 not6. Proposed campaign adaptation.
 
-**W045 Fat Man — Roster C; base 500.** Anchors: I330. FO4 standard Fat Man500; no MIRV or legendary multiplier. Mechanical basis: Thermal detonator payload: crit2, no Vicious4, launcher handling/range. Proposed campaign adaptation.
+**W045 Fat Man — Roster C; base 500.** Anchors: I330. FO4 standard Fat Man500; no MIRV or legendary multiplier. Mechanical basis: Thermal detonator payload: crit2, no Vicious4, launcher handling/range. Proposed campaign adaptation. P526 handling correction adopted: Cumbersome4.
 
 ## Ammunition anchors
 
@@ -251,8 +251,8 @@ Common/rare ammunition assignments for EDI are in the JSON. Rarity6: plasma,2mm,
 ## Preserved custom weapons and unresolved older proposals
 
 - **Desert Eagle .44** is already adopted: L,D7,Crit3,Medium,Cumbersome2,HP2,approx2kg,8rounds .44. Its explicitly adopted old quote remains **2,400 New /1,800 Good**,72caps per supply step. That price is a legacy exception, not a FO4-normalized anchor. Do not use it to price ordinary .44 revolvers or silently change an accepted price. A normalised replacement would need a separate explicit correction.
-- **Desert Eagle .50AE**: adopted D8,Crit3,Medium,Cumbersome3,HP2,7rounds. New proposed FO4-equivalent value150 gives450New/338Good; anchors ordinary .4499 and assault rifle182, estimate for heavy semiautomatic construction. Proposed .50AE ammunition base4/retail12, anchored .443 and .50 rifle4, gives84caps/step. This ammunition is not .50BMG.
-- **Hellsing .454 Casull Auto** remains an unapproved custom proposal: latest D10,Crit2,Medium,Cumbersome4,Pierce2,Vicious1,HP2,6rounds,6kg. It is not ordinary .454 ammunition, not Auto-fire and not stock at a TJ shop. Its bespoke construction/special ammunition require a separate commission quote; no fabricated catalogue price.
+- **Desert Eagle .50 AE** uses Ranged Light, Damage 8, Crit 3, Medium range, Cumbersome 3, **Pierce 3** (adopted P535), two hard points and a capacity of seven. New proposed FO4-equivalent value150 gives450New/338Good; anchors ordinary .4499 and assault rifle182, estimate for heavy semiautomatic construction. Proposed .50AE ammunition base4/retail12, anchored .443 and .50 rifle4, gives84caps/step. This ammunition is not .50BMG.
+- **Hellsing firearms — adopted P529:** Casull D10/Crit2/Medium/Cumbersome4/Breach1/Vicious1, HP2,6rounds,6kg. Breach replaces Pierce. Jackal D12/Crit2/Breach1/Vicious2; remaining Jackal specifications and both commission/ammunition prices are not yet established. Both use signature fictional ammunition and personal-scale damage, without Multi-Scale. Current owner: [Hellsing Firearms.json](Hellsing%20Firearms.json), superseding the old P288 proposal. No acquisition or shop availability is implied.
 - Type80's old675Good price was a proposal based on FO3 values. The225Good FO4-normalized estimate above is a revised proposal, not a retroactive transaction. Its actual base mechanics are the IR-5 comparison; the accepted paired-Auto-fire rule does not itself prove the old Type80 price was adopted.
 - Combat shotgun and Gatling laser were expressly excluded from the668 confirmed-value benchmark because profiles disagreed. They remain **estimates with independent anchors** here, not new confirmed records. New energy entries explicitly select pistol/short-rifle configurations rather than reuse named legendary equipment values.
 
@@ -260,8 +260,8 @@ Common/rare ammunition assignments for EDI are in the JSON. Rarity6: plasma,2mm,
 
 - [Riot shotgun](https://fallout.fandom.com/wiki/Riot_shotgun): semiautomatic, 12-round drum; no Auto-fire quality.
 
-- Local economic owner: Fallout Campaign Economy.pdf pp1,6–8; original668-record catalogue retained unchanged in docs/catalogue.json. Individual item URLs and both reference sites retained in the companion JSON for roster-derived entries.
-- Local rules: current-rules.md; edi.md; condition.md; Handgun Prices.json; Handgun Profiles P320.json; Adopted Firearms.json; Type80 proposal.md; Dual Auto-fire Attachment Balance.md. Earlier superseded mechanical/economic paragraphs are historical.
+- Local economic owner: [Campaign economy](economy.pdf) pp1,6–8; original668-record catalogue retained unchanged in docs/catalogue.json. Individual item URLs and both reference sites retained in the companion JSON for roster-derived entries.
+- Local rules: [Current rules](current-rules.md); [EDI](edi.md); [Condition](condition.md); Handgun Prices.json; Handgun Profiles P320.json; The custom equipment section; Type80 proposal.md; Dual Auto-fire Attachment Balance.md. Earlier superseded mechanical/economic paragraphs are historical.
 - EotE Core Rulebook supplied PDF: Table5-5 printed160/PDF169, gear qualities and descriptions160–164. New profiles list every material template adjustment; EotE credit costs do not determine caps.
 - [Dangerous Covenants](https://www.imadeyoursite.com/Edge/Dangerous%20Covenants.pdf), printed41–42, IR-5/SE-14r: previously inspected campaign research, not a newly claimed full-book review.
 - [Fallout4 rifles table](https://www.gamerguides.com/fallout-4/database/weapons/rifles): configuration/capacity and roster cross-check.
@@ -276,3 +276,15 @@ Common/rare ammunition assignments for EDI are in the JSON. Rarity6: plasma,2mm,
 ## Validation and limits
 
 45 firearm entries; unique IDs; integer final cap quotes; anchors required for every new estimated weapon price; all initial four pistol prices retained;10mm72caps/step and Gatling600caps/step asserted. Weapon damage, skill, qualities and weights are campaign conversions, not Fallout videogame statistics. Inventory, balances, health, XP, weather, world sim and session boundaries unchanged. The special weapons appendix is not included in the45 count.
+
+## P526 adopted handling audit
+
+The anti-materiel rifle is adopted at Damage12, Crit2, Extreme personal range, Breach1, Cumbersome3, Prepare1; personal damage scale, no Multi-Scale. Pierce is replaced, not stacked. Existing price, capacity, weight and hardpoints remain unchanged. Breach2 ammunition is not adopted.
+
+Cumbersome still compares to underlying Brawn, half displayed Strength. Ratings2/3/4/5 therefore require Strength4/6/8/10 respectively to avoid increased difficulty. Cumbersome4 is the benchmark for portable miniguns, Gatling lasers and the Fat Man. Cumbersome5 is reserved for exceptionally large or unwieldy weapons beyond that group; no current catalogue firearm retains5. These are Fallout handling judgments, not revised printed EotE statistics.
+
+Adopted corrections: .308 sniper3 to2; anti-materiel5 to3; light machine gun4 to3; minigun5 to4; short plasma rifle3 to2; Gatling laser5 to4; Fat Man5 to4. The sniper/plasma are shoulder weapons below the anti-materiel burden; the LMG is below rotary support guns. Fat Man remains demanding but does not require peak Strength merely to handle without penalty.
+
+Reviewed and retained: pipe rifle2 (crude balance); bulky assault rifle3; Gauss rifle3; missile launcher3; hunting revolver3 and12.7mm pistol3 (large one-handed weapons); adopted Desert Eagle .44=2 and .50AE=3. The unapproved bespoke6kg Casull remains Cumbersome4 because controlling that mass as a one-handed pistol is unusually demanding; it remains a proposal, not a newly adopted weapon. Handling reflects grip, balance and bulk, not just weight or damage. Weapons with no Cumbersome remain unchanged. Attachments keep their stated effects; no free brace or harness is granted.
+
+Scope: all45 catalogue firearms and the custom/adopted sidearm appendix audited. Historical transcripts, resolved encounters and archived Ronin records are not rewritten. No prices, ammunition costs, character resources, time or session status change. Catalogue JSON and Markdown are synchronized; this is reference maintenance, not an app deployment.

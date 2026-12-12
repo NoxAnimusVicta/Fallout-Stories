@@ -1,5 +1,5 @@
 {
-  "version": "1.0-P336",
+  "version": "1.1-P526",
   "status": "Broad catalogue prepared for campaign use; existing profiles retained, new profiles and estimates explicitly proposed. No purchase or automatic shop stock.",
   "rulesPriority": [
     "Explicit accepted Fallout amendments",
@@ -891,7 +891,7 @@
       "rangeScale": "personal",
       "damageScale": "personal",
       "qualities": [
-        "Cumbersome 3",
+        "Cumbersome 2",
         "Prepare 1"
       ],
       "hardPoints": 3,
@@ -905,7 +905,7 @@
       "priceStatus": "Estimate",
       "anchors": "I345; I339",
       "pricingRationale": "Estimate220 near Gauss228, above basic hunting55, for precision rifle/optic package.",
-      "mechanicalBasis": "Heavy blaster rifle: no Auto-fire, Extreme, Prepare1, HP3",
+      "mechanicalBasis": "Heavy blaster rifle: no Auto-fire, Extreme, Prepare1, HP3; P526 handling audit: Cumbersome 2",
       "sources": [],
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
@@ -915,7 +915,8 @@
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 7,
-      "hullAtOneSuccessArmour1": 1
+      "hullAtOneSuccessArmour1": 1,
+      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status."
     },
     {
       "id": "W026",
@@ -928,8 +929,8 @@
       "rangeScale": "personal",
       "damageScale": "personal",
       "qualities": [
-        "Cumbersome 5",
-        "Pierce 2",
+        "Cumbersome 3",
+        "Breach 1",
         "Prepare 1"
       ],
       "hardPoints": 3,
@@ -943,17 +944,18 @@
       "priceStatus": "Estimate",
       "anchors": "I339; I357",
       "pricingRationale": "Estimate between Gauss228 and minigun382 for a specialist heavy precision weapon; ordinary ball ammunition, no explosive effect.",
-      "mechanicalBasis": "Light repeater: +1 damage, crit2, Pierce2, Extreme, no Auto-fire, Cumbersome5, Prepare1",
+      "mechanicalBasis": "Light repeater: +1 damage, crit2, Breach1, Extreme, no Auto-fire, Cumbersome3, Prepare1; P526 handling audit: Cumbersome 3",
       "sources": [],
-      "profileStatus": "Proposed campaign adaptation",
+      "profileStatus": "Adopted P526: Damage12/Crit2/Extreme/Breach1/Cumbersome3/Prepare1; personal damage scale",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
       "ammunitionModel": "abstract supply",
       "restockOneStepCentro": 96,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
-      "woundsAtOneSuccessSoak4": 11,
-      "hullAtOneSuccessArmour1": 1
+      "woundsAtOneSuccessSoak4": 13,
+      "hullAtOneSuccessArmour1": 2,
+      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status."
     },
     {
       "id": "W027",
@@ -1186,7 +1188,7 @@
       "damageScale": "personal",
       "qualities": [
         "Auto-fire",
-        "Cumbersome 4",
+        "Cumbersome 3",
         "Pierce 1"
       ],
       "hardPoints": 4,
@@ -1200,7 +1202,7 @@
       "priceStatus": "Estimate",
       "anchors": "I307; I357",
       "pricingRationale": "Estimate between assault182 and minigun382 for belt/drum support gun.",
-      "mechanicalBasis": "Light repeating blaster, unchanged",
+      "mechanicalBasis": "Light repeating blaster with Cumbersome reduced to3; P526 handling audit",
       "sources": [],
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
@@ -1210,7 +1212,8 @@
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 9,
-      "hullAtOneSuccessArmour1": 1
+      "hullAtOneSuccessArmour1": 1,
+      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status."
     },
     {
       "id": "W034",
@@ -1224,7 +1227,7 @@
       "damageScale": "personal",
       "qualities": [
         "Auto-fire",
-        "Cumbersome 5",
+        "Cumbersome 4",
         "Pierce 2",
         "Vicious 1"
       ],
@@ -1239,7 +1242,7 @@
       "priceStatus": "Roster C",
       "anchors": "I357",
       "pricingRationale": "FO4 minigun382. Price does not grant access or make its ammunition cheap.",
-      "mechanicalBasis": "Heavy repeating blaster; portable Fallout assembly replaces external generator/tripod setup",
+      "mechanicalBasis": "Heavy repeating blaster; portable Fallout assembly replaces external generator/tripod setup; P526 handling audit: Cumbersome 4",
       "sources": [
         "https://fallout.wiki/wiki/Minigun_(Fallout_4)",
         "https://fallout.wiki/wiki/Fallout_4_Weapons",
@@ -1253,7 +1256,8 @@
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 14,
-      "hullAtOneSuccessArmour1": 1
+      "hullAtOneSuccessArmour1": 1,
+      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status."
     },
     {
       "id": "W035",
@@ -1415,7 +1419,7 @@
       "rangeScale": "personal",
       "damageScale": "personal",
       "qualities": [
-        "Cumbersome 3"
+        "Cumbersome 2"
       ],
       "hardPoints": 4,
       "weightKgSGR": 5.0,
@@ -1428,7 +1432,7 @@
       "priceStatus": "Source-checked selected profile",
       "anchors": "Prima short plasma rifle154",
       "pricingRationale": "Primary-guide configuration: standard capacitor, short barrel/stock and sights.",
-      "mechanicalBasis": "Bowcaster damage/range: no Knockdown or cocking maneuver, HP4",
+      "mechanicalBasis": "Bowcaster damage/range: no Knockdown or cocking maneuver, HP4; P526 handling audit: Cumbersome 2",
       "sources": [
         "https://primagames.com/eguides/fallout-4-eguide/inv/guns/non-automatic-rifles"
       ],
@@ -1440,7 +1444,8 @@
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 7,
-      "hullAtOneSuccessArmour1": 1
+      "hullAtOneSuccessArmour1": 1,
+      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status."
     },
     {
       "id": "W040",
@@ -1496,7 +1501,7 @@
       "damageScale": "personal",
       "qualities": [
         "Auto-fire",
-        "Cumbersome 5",
+        "Cumbersome 4",
         "Pierce 2",
         "Vicious 1"
       ],
@@ -1511,7 +1516,7 @@
       "priceStatus": "Estimate",
       "anchors": "I357; I339",
       "pricingRationale": "Estimate500 above minigun382/Gauss228 for sustained energy support. Disputed332/750/804 values not confirmed or averaged.",
-      "mechanicalBasis": "Heavy repeating blaster; portable integrated core replaces external generator setup",
+      "mechanicalBasis": "Heavy repeating blaster; portable integrated core replaces external generator setup; P526 handling audit: Cumbersome 4",
       "sources": [],
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
@@ -1521,7 +1526,8 @@
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 14,
-      "hullAtOneSuccessArmour1": 1
+      "hullAtOneSuccessArmour1": 1,
+      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status."
     },
     {
       "id": "W042",
@@ -1655,7 +1661,7 @@
       "qualities": [
         "Blast 15",
         "Breach 1",
-        "Cumbersome 5",
+        "Cumbersome 4",
         "Prepare 1",
         "Limited Ammo 1"
       ],
@@ -1670,7 +1676,7 @@
       "priceStatus": "Roster C",
       "anchors": "I330",
       "pricingRationale": "FO4 standard Fat Man500; no MIRV or legendary multiplier.",
-      "mechanicalBasis": "Thermal detonator payload: crit2, no Vicious4, launcher handling/range",
+      "mechanicalBasis": "Thermal detonator payload: crit2, no Vicious4, launcher handling/range; P526 handling audit: Cumbersome 4",
       "sources": [
         "https://fallout.wiki/wiki/Fat_Man_(Fallout_4)",
         "https://fallout.wiki/wiki/Fallout_4_Weapons",
@@ -1685,7 +1691,8 @@
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "projectilePriceCentro": 300,
       "woundsAtOneSuccessSoak4": 21,
-      "hullAtOneSuccessArmour1": 3
+      "hullAtOneSuccessArmour1": 3,
+      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status."
     }
   ],
   "ammunition": {
@@ -1914,5 +1921,41 @@
       "source": null,
       "rarity": 6
     }
+  },
+  "handlingAudit": {
+    "exchange": "P526",
+    "benchmark": "Cumbersome uses Brawn = displayed Strength/2. C4 for portable minigun/Gatling/Fat Man; C5 reserved for exceptional bulk beyond those. Handling includes grip and balance, not mass alone. No global characteristic conversion change.",
+    "reviewed": "All 45 catalogue firearms plus adopted Desert Eagle variants and custom Casull proposal. No changes to prices, ammunition, inventory or historical encounters.",
+    "changes": {
+      "W025": {
+        "old": 3,
+        "new": 2
+      },
+      "W026": {
+        "old": 5,
+        "new": 3
+      },
+      "W033": {
+        "old": 4,
+        "new": 3
+      },
+      "W034": {
+        "old": 5,
+        "new": 4
+      },
+      "W039": {
+        "old": 3,
+        "new": 2
+      },
+      "W041": {
+        "old": 5,
+        "new": 4
+      },
+      "W045": {
+        "old": 5,
+        "new": 4
+      }
+    },
+    "retained": "Pipe rifle2; assault rifle3; Gauss3; missile launcher3; hunting revolver3; 12.7mm pistol3; Desert Eagle .44=2/.50AE=3; bespoke 6kg one-handed Casull proposal4. Other weapons without Cumbersome unchanged."
   }
 }

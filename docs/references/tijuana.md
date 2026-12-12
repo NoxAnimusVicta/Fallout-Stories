@@ -63,3 +63,61 @@ Campaign-created local officials, not names supplied by OWB: Mayor Arturo Salced
 The Last Resort is a criminal and mercenary meeting place, not a general employment office. Vern Cole owns it. Public notices generally concern outsiders, bandits and smaller independent crews; sensitive work between major syndicates is handled privately. The Cartel, Yakuza, Bishop branch and Shi-backed Red Dragon have overlapping interests beneath NCR sovereignty. Ling’s Denver family is unrelated to Red Dragon.
 
 Some established businesses use a working local telephone exchange; radio relays connect other locations. This does not provide universal phone coverage or instantaneous verification.
+
+## Getting around Tijuana
+
+These are campaign travel estimates for our reclaimed districts, not modern municipal boundaries. Walking assumes an ordinary pace with usual carried equipment. Driving assumes a serviceable car, motorcycle or light truck using passable roads at sensible city speeds.
+
+**Crossing a district from one developed edge to the opposite edge**
+
+| District | Walking | Driving |
+|---|---:|---:|
+| Centro | 25–35 min | 10–15 min |
+| Zona Norte | 20–30 min | 10–15 min |
+| Zona Río | 30–45 min | 10–15 min |
+| El Canal | 40–60 min | 15–25 min |
+| La Mesa | 45–60 min | 15–20 min |
+| Otay | 50–70 min | 15–25 min |
+| Playas | 40–60 min | 15–20 min |
+
+Those ranges describe ordinary crossings through the occupied district. Following an elongated district along its longest axis, or travelling beyond its developed edge, can take longer. El Canal driving means using adjacent streets and usable bridges, not driving down the flood channel.
+
+**District centre to district centre — all times in minutes**
+
+| Route | Walking | Driving |
+|---|---:|---:|
+| Centro ↔ Zona Norte | 15 | 8 |
+| Centro ↔ Zona Río | 25 | 10 |
+| Centro ↔ El Canal | 30 | 12 |
+| Centro ↔ La Mesa | 50 | 15 |
+| Centro ↔ Otay | 90 | 25 |
+| Centro ↔ Playas | 150 | 35 |
+| Zona Norte ↔ Zona Río | 30 | 12 |
+| Zona Norte ↔ El Canal | 35 | 15 |
+| Zona Norte ↔ La Mesa | 60 | 20 |
+| Zona Norte ↔ Otay | 85 | 25 |
+| Zona Norte ↔ Playas | 145 | 35 |
+| Zona Río ↔ El Canal | 15 | 8 |
+| Zona Río ↔ La Mesa | 35 | 12 |
+| Zona Río ↔ Otay | 70 | 20 |
+| Zona Río ↔ Playas | 170 | 40 |
+| El Canal ↔ La Mesa | 30 | 12 |
+| El Canal ↔ Otay | 65 | 20 |
+| El Canal ↔ Playas | 175 | 45 |
+| La Mesa ↔ Otay | 65 | 20 |
+| La Mesa ↔ Playas | 195 | 45 |
+| Otay ↔ Playas | 225 | 55 |
+
+For El Canal, “centre” means the central occupied bridge-and-market stretch, rather than the midpoint of the entire river channel. The other centres mean their main commercial or civic cluster; these estimates do not establish exact coordinates.
+
+**Our regular routes**
+
+| Route | Walking | Driving |
+|---|---:|---:|
+| Last Resort ↔ Duarte’s | 7 min | About 5 min; little benefit after parking |
+| Last Resort ↔ Marta’s cockfighting compound | 45 min | 15 min |
+| Last Resort ↔ Taller Moreno | 70 min | 20 min |
+| La Mesa centre ↔ Taller Moreno | About 25 min | 10 min |
+| Last Resort ↔ Adela’s southern-road depot | 2 hours | About 35–45 min |
+
+The existing walking journeys stand. Vehicle times and the La Mesa-centre connection are newly established estimates. The depot is an outlying destination, not the centre of a district.Allow roughly 20% variation for addresses and road conditions. Established trips take priority. From the customs freight yard to the concrete pipe yard allow 50 minutes on foot. Foto Iris is five minutes from Duarte’s and about 75 minutes from Taller Moreno on foot.

@@ -1,6 +1,6 @@
 # Current Fallout campaign rules
 
-SGR audit P151, reconciled through Session 5 closure P466; release 3.11.0. Ronin-specific examples below are historical and do not describe Ling. This document and SPECIAL clarifications supersede conflicting wording in the bundled base conversion PDF. The economy PDF and 668-item source roster retain baseline price provenance; SGR EDI governs new transactions. No Star Wars currency/prices or Force rules are imported.
+SGR audit P151, reconciled through Session 6, release 3.12.0. Ronin-specific examples below are historical and do not describe Ling. This document and SPECIAL clarifications supersede conflicting wording in the bundled base conversion PDF. The economy PDF and 668-item source roster retain baseline price provenance; SGR EDI governs new transactions. No Star Wars currency/prices or Force rules are imported.
 
 ## Latest accepted rules
 
@@ -259,4 +259,14 @@ Player approved P402 with P403 correction. Requires a functioning VATS-capable P
 
 ## Session 5 closure — P466
 
-Session 5 closed at 16 January 2275, 06:50. Ling earned 25 unrestricted XP; Danny and Vincent earned 15 each. All remain unspent. Ling has 190 total / 165 spent / 25 available; each companion has 145 total / 130 spent / 15 available. Triggered Old Life resets to 5 without removing its unresolved narrative source. No new session or Destiny refresh occurs during maintenance.
+Session 5 closed at 16 January 2275, 06:50. Ling earned 25 unrestricted XP; Danny and Vincent earned 15 each. At that close, Ling had 190 total / 165 spent / 25 available; each companion had 145 total / 130 spent / 15 available. Triggered Old Life resets to 5 without removing its unresolved narrative source. No new session or Destiny refresh occurs during maintenance.
+
+## Session 6 rulings and closure
+
+Quick Draw and Improved Quick Draw keep their usual activation costs. Readiness determines whether a draw can create surprise. An unready opponent can be surprised, with one Boost for the surprise attack. A ready opponent already aiming at Ling denies that opening. Ling gets one initiative Boost instead, without extending it to his companions. Rapid Reaction remains a separate declaration before rolling. An unaimed opponent can still be alert.
+
+For draw-based surprise, an opponent with Quick Draw cancels the benefit against them. When they are the only target, go straight to initiative with no draw-based surprise bonus. An unready target without it can still be surprised even if another opponent has it. An untargeted rival waits for initiative. For a mixed area effect, resolve the opening check once with the surprise Boost. Each affected Quick Draw opponent gets a response in the same opening round. Already prepared allies on either side may respond to their signal. Each participant gets at most one opening attack. Surprise cannot recur in an ongoing encounter.
+
+Ling pays routine crew meals and operating costs from his larger cut. Danny and Vincent keep their shares for personal expenses. No retroactive charges or purchases.
+
+At 10:16 AM on 18 January 2275, Session 6 closed at Taller Moreno. Ling earned 10 XP and has 15 available. Danny and Vincent earned 5 XP each and have 5 each available. The opening roll of 19 missed Old Life 5, so it grew to 10 at closure. Session 7 and its Destiny refresh are pending.

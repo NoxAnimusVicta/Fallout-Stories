@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "ling-3.11.2",
+  "release": "ling-3.12.0",
   "character": {
     "id": "ling",
     "name": "Ling",
@@ -327,16 +327,16 @@
     "defenceRanged": 0,
     "rads": 0,
     "criticalInjuries": "",
-    "caps": 2141,
-    "xp": 5,
-    "totalXp": 190,
-    "earnedXp": 80,
+    "caps": 4872,
+    "xp": 15,
+    "totalXp": 200,
+    "earnedXp": 90,
     "spentXp": 185,
     "destinyRemaining": 1,
     "destinyMaximum": 1,
-    "obligation": 5,
+    "obligation": 10,
     "obligationType": "Old Life: Denver Triad",
-    "obligationNotes": "Old Life: Denver Triad — 5. Danny and Vincent are your crew. Ray sent men after them; you killed the spokesman and sent the surviving messenger back with a warning. Ray’s response is unresolved. This old Denver family is separate from TJ’s Shi-backed Red Dragon.",
+    "obligationNotes": "Old Life: Denver Triad — 10. Ray sent men after Danny and Vincent. You sent a survivor back with a warning. Ray’s response is still unknown. The Denver family is separate from Tijuana’s Shi-backed Red Dragon.",
     "talents": [
       {
         "id": "D1",
@@ -493,7 +493,7 @@
         "location": "Carried / worn",
         "value": 12,
         "notes": "",
-        "cigarettesRemaining": 3,
+        "cigarettesRemaining": 13,
         "packSize": 20
       },
       {
@@ -543,16 +543,16 @@
         "description": "Former repair garage on the La Mesa outskirts. Cleared sleeping area with bedrolls; shared stores and tools. No registered title, running water, confirmed electricity or installed security upgrades."
       }
     ],
-    "location": "Taller Moreno, La Mesa",
+    "location": "Taller Moreno, La Mesa outskirts",
     "portrait": "./assets/ling-10mm-p331.jpg",
     "background": "Borderland mercenary",
-    "motivation": "",
-    "storyDate": "2275-01-16 06:50",
+    "motivation": "Build a family in Tijuana and leave a legacy beyond it.",
+    "storyDate": "2275-01-18 10:16",
     "luckPlayer": 0,
     "luckGM": 0,
     "notes": "",
     "session": {
-      "number": 5,
+      "number": 6,
       "status": "complete"
     },
     "power": {
@@ -657,7 +657,32 @@
         "id": "jan16",
         "date": "16 January 2275",
         "title": "Morning at Taller Moreno",
-        "body": "Returned with canned food and Nuka-Cola, ate with the crew and rested overnight. Everyone has recovered from their wounds and strain. Awake and dressed at the base; no new job chosen."
+        "body": "The crew woke up at Taller Moreno after sharing a meal. Everyone had recovered from their wounds and strain."
+      },
+      {
+        "id": "adela",
+        "date": "16 January 2275",
+        "title": "The southern road depot",
+        "body": "Adela Sáinz and Héctor Zepeda surrendered. The other three died at the depot. The Yakuza paid 2,800 caps for the five. Danny and Vincent received 500 each."
+      },
+      {
+        "id": "renteria",
+        "date": "17 January 2275",
+        "title": "The concrete pipe yard",
+        "body": "A driver in Otay put us on Ángel Paredes’s trail. Rentería died at the office. The other three surrendered to us and the NCR Army took them into custody. The bounty paid 1,800 caps. Danny and Vincent received 400 each."
+      },
+      {
+        "id": "legacy",
+        "date": "17 January 2275",
+        "title": "A family of our own",
+        "body": "Over dinner at The Last Resort, Ling promised to cover the cost of doing business. Danny wants a pickup. Vincent wants a room of his own. Finding a secure home for all three comes first."
+      },
+      {
+        "id": "taller-portrait",
+        "date": "18 January 2275",
+        "title": "The three of us",
+        "body": "Amalia took three shots under the Taller Moreno sign. Vincent picked the one where Danny made him laugh. Three prints paid for. Collect at Foto Iris on 19 January after 2 PM, before 6 PM.",
+        "art": "./assets/taller-moreno-crew.jpg"
       }
     ],
     "healthNotes": "No current injuries.",
@@ -678,15 +703,15 @@
       },
       {
         "name": "Pork n’ Beans · sealed cans",
-        "quantity": "4"
-      },
-      {
-        "name": "Nuka-Cola · shared sealed bottles",
         "quantity": "2"
       },
       {
+        "name": "Nuka-Cola · shared sealed bottles",
+        "quantity": "1"
+      },
+      {
         "name": "Purified water",
-        "quantity": "650 mL"
+        "quantity": "400 mL"
       },
       {
         "name": "Tato",
@@ -747,6 +772,14 @@
       {
         "name": "Canvas kitbags",
         "quantity": "2 · Ling and Vincent"
+      },
+      {
+        "name": "Sealed Stimpak · depot haul in Danny’s bag",
+        "quantity": "1"
+      },
+      {
+        "name": "Compact socket set · Danny’s bag",
+        "quantity": "1"
       }
     ]
   }

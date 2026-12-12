@@ -1,11 +1,9 @@
-# Artwork coverage — 3.11.0
+# Artwork · Session 6
 
-## World entries without artwork
+The gallery covers 11 of 12 people and 14 of 15 places. **Amalia** and **Foto Iris** need a portrait and an exterior respectively.
 
-People: **Teresa Beltrán, Rogelio Acosta, Ofelia Barragán**.
+The earlier missing portraits of Teresa Beltrán, Rogelio Acosta and Ofelia Barragán are in World, alongside their locations. The old passenger depot and the southern road repair depot have separate exteriors. The ice plant, motel and [concrete pipe yard](../assets/otay-pipe-yard.jpg) also have art.
 
-Places: **Sastrería Beltrán, Old Customs Freight Yard, Old Bus Depot, Brickworks Motel, Old Ice Plant**.
+[The three of us](../assets/taller-moreno-crew.jpg) appears in the Journal. Danny is on the viewer’s left, Ling in the centre and Vincent on the right. The location card keeps its original garage exterior. The date and place belong on the backs of the prints.
 
-The remaining displayed people and places have supplied artwork. Defeated targets and unnamed one-off shops are not presented as active social contacts. Artwork for unencountered people remains outside the public companion until introduced.
-
-Ling, Vincent and Danny retain their supplied portraits. Vern and the bartender retain their matching Last Resort interiors. Marta’s portrait depicts a smaller outdoor ring behind the compound; the warehouse exterior represents the main venue. Landscape location artwork is displayed uncropped and can be enlarged.
+These counts cover the player’s World entries. Defeated bounty targets and unnamed passers-by do not require contact portraits.

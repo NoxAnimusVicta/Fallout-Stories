@@ -520,11 +520,11 @@ export const companions=[
     "healthNotes": "No current wounds or critical injuries.",
     "destinyRemaining": 1,
     "destinyMaximum": 1,
-    "caps": 1231,
-    "xp": 0,
-    "totalXp": 145,
+    "caps": 2131,
+    "xp": 5,
+    "totalXp": 150,
     "spentXp": 145,
-    "earnedXp": 35,
+    "earnedXp": 40,
     "carryCapacityKg": 30,
     "weapons": [
       {
@@ -557,11 +557,13 @@ export const companions=[
       "Belt holster",
       "Used lighter",
       "One sealed stimpak, unused",
-      "20 cigarettes remaining",
-      "One sealed Nuka-Cola (personal)"
+      "15 cigarettes remaining",
+      "One sealed Nuka-Cola (personal)",
+      "Yellow handheld radio · tested between Duarte’s and The Last Resort",
+      "Spare belt and holster from Ángel"
     ],
-    "location": "Taller Moreno, La Mesa",
-    "storyDate": "2275-01-16 06:50"
+    "location": "Taller Moreno, La Mesa outskirts",
+    "storyDate": "2275-01-18 10:16"
   },
   {
     "id": "vincent-chan",
@@ -1084,11 +1086,11 @@ export const companions=[
     "healthNotes": "No current wounds or critical injuries.",
     "destinyRemaining": 1,
     "destinyMaximum": 1,
-    "caps": 1294,
-    "xp": 0,
-    "totalXp": 145,
+    "caps": 2194,
+    "xp": 5,
+    "totalXp": 150,
     "spentXp": 145,
-    "earnedXp": 35,
+    "earnedXp": 40,
     "carryCapacityKg": 45,
     "weapons": [
       {
@@ -1143,12 +1145,13 @@ export const companions=[
     "inventory": [
       "Stained shirt, trousers and boots; suit jacket missing",
       "Belt holster",
-      "18 cigarettes remaining",
+      "15 cigarettes remaining",
       "One sealed Nuka-Cola (personal)",
-      "Worn canvas kitbag"
+      "Worn canvas kitbag",
+      "Yellow handheld radio · tested between Duarte’s and The Last Resort"
     ],
-    "location": "Taller Moreno, La Mesa",
-    "storyDate": "2275-01-16 06:50"
+    "location": "Taller Moreno, La Mesa outskirts",
+    "storyDate": "2275-01-18 10:16"
   }
 ];
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

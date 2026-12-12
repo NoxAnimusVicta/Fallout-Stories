@@ -15,4 +15,4 @@ The economic baseline is Fallout 4: base 10mm 45 (catalogue I301), plain .44 99.
 
 Ammo: .38 costs 3 caps per unit, 10mm 6, .44 9 in Centro. Current 10mm restock costs 72 per supply step per gun. Full Empty-to-Stocked costs 216 per gun. Capacity prices the reserve; shots and routine reloads are not counted individually. No 9mm or .357 ammunition quote was established during this visit.
 
-Ling bought the two offered 10mm pistols; they are no longer shop stock. Vincent retains the recovered Sosa 10mm and his own pipe pistol. No proposed Type 80, Desert Eagle, Casull or attachment has been purchased.
+Ling bought the two offered 10mm pistols; they are no longer shop stock. Vincent retains the recovered Sosa 10mm and his own pipe pistol. The [armoury](armoury.md) records the later custom profiles. No custom purchase was made.
