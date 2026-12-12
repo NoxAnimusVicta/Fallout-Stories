@@ -1,6 +1,6 @@
 # Artwork · Session 6
 
-The gallery covers 11 of 12 people and 14 of 15 places. **Amalia** and **Foto Iris** need a portrait and an exterior respectively.
+All 12 people and 15 places in World have artwork. [Amalia](../assets/amalia.jpg) appears in her studio. The [Foto Iris exterior](../assets/foto-iris.jpg) shows the blue stairs above the bakery.
 
 The earlier missing portraits of Teresa Beltrán, Rogelio Acosta and Ofelia Barragán are in World, alongside their locations. The old passenger depot and the southern road repair depot have separate exteriors. The ice plant, motel and [concrete pipe yard](../assets/otay-pipe-yard.jpg) also have art.
 

@@ -22,7 +22,7 @@ test('current sheet preserves Ling build, talents and reconciled checkpoint',asy
 });
 test('player payload omits internal bookkeeping, and UI does not render it',async()=>{
  const record=await load();const c=record.character;const app=await readFile(new URL('../docs/app.js',import.meta.url),'utf8');
- assert.equal(record.release,'ling-3.12.0');
+ assert.equal(record.release,'ling-3.12.1');
  for(const k of ['ammo','ammoMigration','creationLedger','xpLedger','advancementLedger','recoveryLog','trainingPools','weightNote','medicalTracking'])assert.equal(k in c,false,k);
  for(const term of ['xpView','recoveryView','Reference Notes','Rules & References','editCharacter','editSkills','localStorage','setItem('])assert.equal(app.includes(term),false,term);
  assert.equal(c.notes,'');
@@ -46,12 +46,15 @@ test('Session 6 shared stores, companions and portrait agree',async()=>{
  assert.deepEqual(['Pooled','Pork','Nuka','Purified'].map(stock),['94','2','1','400 mL']);
  assert.equal(c.journal.at(-1).art,'./assets/taller-moreno-crew.jpg');
  const people=worldRecords(c,'people'),places=worldRecords(c,'places');
- assert.match(people,/Amalia/);assert.match(places,/Foto Iris/);
+ assert.match(people,/src="\.\/assets\/amalia\.jpg" alt="Amalia"/);
+ assert.match(places,/src="\.\/assets\/foto-iris\.jpg" alt="Foto Iris"/);
+ assert.equal((people.match(/class="social-record"/g)||[]).length,12);
+ assert.equal((places.match(/class="social-record"/g)||[]).length,15);
  assert.doesNotMatch(places,/Current bounty lead|crew has not entered/);
  assert.match(worldRecords(c,'ongoing'),/19 January/);
  const sw=await readFile(new URL('../docs/sw.js',import.meta.url),'utf8');
  for(const html of [people,places]){
-  assert.equal((html.match(/class="social-record"/g)||[]).length,(html.match(/<img /g)||[]).length+1);
+  assert.equal((html.match(/class="social-record"/g)||[]).length,(html.match(/<img /g)||[]).length);
   for(const [,path] of html.matchAll(/<img src="([^"]+)"/g))assert.ok(sw.includes(path));
  }
  assert.ok(sw.includes(c.journal.at(-1).art));

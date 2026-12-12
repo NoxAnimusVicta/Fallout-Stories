@@ -62,3 +62,7 @@ The broad armoury preserves its proposed/established distinctions and per-item s
 The SGR Session XP section (lines 3221–3223) places significant combat or objectives in the 10–15 band. Ling earned 10 for the two contracts. The player chose a separate 5 XP support award for each companion. The SGR growth table (lines 3016–3035) adds 5 after a clean roll. No new session roll or Destiny refresh is included.
 
 The travel estimates, draw timing and operating expenses are campaign rulings. The armory revisions and fictional ordnance table use the adopted Session 6 references. The user supplied the pipe yard exterior and crew photograph. Both JPEGs are reproduced unchanged. Historical ledger entries describe conditions when recorded.
+
+## Release 3.12.1
+
+The player supplied the portrait of Amalia and the exterior of Foto Iris. Both are available offline in World. The three prints are still awaiting collection.

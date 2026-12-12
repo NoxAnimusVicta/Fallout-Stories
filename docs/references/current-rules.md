@@ -1,6 +1,6 @@
 # Current Fallout campaign rules
 
-SGR audit P151, reconciled through Session 6, release 3.12.0. Ronin-specific examples below are historical and do not describe Ling. This document and SPECIAL clarifications supersede conflicting wording in the bundled base conversion PDF. The economy PDF and 668-item source roster retain baseline price provenance; SGR EDI governs new transactions. No Star Wars currency/prices or Force rules are imported.
+SGR audit P151, reconciled through Session 6, release 3.12.1. Ronin-specific examples below are historical and do not describe Ling. This document and SPECIAL clarifications supersede conflicting wording in the bundled base conversion PDF. The economy PDF and 668-item source roster retain baseline price provenance; SGR EDI governs new transactions. No Star Wars currency/prices or Force rules are imported.
 
 ## Latest accepted rules
 

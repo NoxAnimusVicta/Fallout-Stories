@@ -1,8 +1,8 @@
 # Fallout Stories
 
-[Open Ling’s companion](https://noxanimusvicta.github.io/Fallout-Stories/?release=3.12.0#character) · [Crew photograph](docs/assets/taller-moreno-crew.jpg) · [Session 6 ledger](docs/references/ling-session-06.md)
+[Open Ling’s companion](https://noxanimusvicta.github.io/Fallout-Stories/?release=3.12.1#character) · [Crew photograph](docs/assets/taller-moreno-crew.jpg) · [Session 6 ledger](docs/references/ling-session-06.md)
 
-**Release 3.12.0 · Session 6 complete · 18 January 2275, 10:16 AM**
+**Release 3.12.1 · Session 6 complete · 18 January 2275, 10:16 AM**
 
 The crew is at Taller Moreno on the outskirts of La Mesa. Amalia has just taken the group portrait. Pick up the three prepaid prints at Foto Iris on 19 January after 2 PM and before 6 PM.
 
