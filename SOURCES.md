@@ -66,3 +66,9 @@ The travel estimates, draw timing and operating expenses are campaign rulings. T
 ## Release 3.12.1
 
 The player supplied the portrait of Amalia and the exterior of Foto Iris. Both are available offline in World. The three prints are still awaiting collection.
+
+## Release 3.12.2
+
+Session 7 · 18 January 2275, 12:12 PM. Ling manages operating funds. Current cash is 8,458 caps including the 94 previously listed separately. Danny has 2,131 and Vincent has 2,194. The rest of the sheet is the Session 6 snapshot.
+
+Current Centro prices · Fusion Core 6,000 · Missile 250 · Splattercannon 2,025. The current campaign prices override older reference values. P663, P768 and P783 retain the original game values as provenance. P798 updates campaign magazine sizes. Earlier session logs reflect the recorded balances at the time.

@@ -8,7 +8,7 @@ test('current sheet preserves Ling build, talents and reconciled checkpoint',asy
  const {character:c}=await load();validateCharacter(c);
  assert.equal(c.skills['Ranged Light'].rank,4);assert.equal(c.name,'Ling');assert.equal(c.career,'Smuggler');assert.equal(c.specialization,'Gunslinger');
  assert.equal(c.session.number,6);assert.equal(c.session.status,'complete');assert.equal(c.xp,15);assert.equal(c.totalXp,200);
- assert.equal(c.caps,4872);assert.equal(c.wounds,0);assert.equal(c.strain,0);assert.equal(c.strainThreshold,14);assert.equal(c.woundThreshold,12);
+ assert.equal(c.caps,8458);assert.equal(c.wounds,0);assert.equal(c.strain,0);assert.equal(c.strainThreshold,14);assert.equal(c.woundThreshold,12);
  assert.equal(c.obligation,10);assert.equal(c.obligationType,'Old Life: Denver Triad');assert.equal(c.spentXp+c.xp,c.totalXp);assert.equal(c.destinyRemaining,1);assert.equal(c.power.owned,false);
  assert.deepEqual(skillPool(c,'Ranged Light'),{ability:1,proficiency:3});
  assert.equal(Object.values(c.skills).reduce((n,s)=>n+s.rank,0),11);
@@ -22,7 +22,7 @@ test('current sheet preserves Ling build, talents and reconciled checkpoint',asy
 });
 test('player payload omits internal bookkeeping, and UI does not render it',async()=>{
  const record=await load();const c=record.character;const app=await readFile(new URL('../docs/app.js',import.meta.url),'utf8');
- assert.equal(record.release,'ling-3.12.1');
+ assert.equal(record.release,'ling-3.12.2');
  for(const k of ['ammo','ammoMigration','creationLedger','xpLedger','advancementLedger','recoveryLog','trainingPools','weightNote','medicalTracking'])assert.equal(k in c,false,k);
  for(const term of ['xpView','recoveryView','Reference Notes','Rules & References','editCharacter','editSkills','localStorage','setItem('])assert.equal(app.includes(term),false,term);
  assert.equal(c.notes,'');
@@ -43,7 +43,7 @@ test('Session 6 shared stores, companions and portrait agree',async()=>{
   assert.equal(npc.inventory.filter(t=>t.includes('radio')).length,1);
  }
  const stock=k=>c.sharedStores.find(i=>i.name.startsWith(k)).quantity;
- assert.deepEqual(['Pooled','Pork','Nuka','Purified'].map(stock),['94','2','1','400 mL']);
+ assert.deepEqual(['Pork','Nuka','Purified'].map(stock),['2','1','400 mL']);
  assert.equal(c.journal.at(-1).art,'./assets/taller-moreno-crew.jpg');
  const people=worldRecords(c,'people'),places=worldRecords(c,'places');
  assert.match(people,/src="\.\/assets\/amalia\.jpg" alt="Amalia"/);
@@ -59,3 +59,11 @@ test('Session 6 shared stores, companions and portrait agree',async()=>{
  }
  assert.ok(sw.includes(c.journal.at(-1).art));
 });
+
+test('operating cash and Centro overrides',async()=>{
+ const record=await load()
+ assert.equal(record.cashAsOf,'2275-01-18 12:12')
+ assert.ok(!record.character.sharedStores.some(x=>x.name.startsWith('Pooled')))
+ const rows=JSON.parse(await readFile(new URL('../docs/catalogue.json',import.meta.url),'utf8'))
+ assert.deepEqual(rows.filter(x=>x.campaignOverride).map(x=>x.shop),[6000,250,2025])
+})

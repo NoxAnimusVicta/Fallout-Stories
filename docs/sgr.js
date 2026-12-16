@@ -8,13 +8,16 @@ export function ediFactor(edi,category='standard'){
 export function marketPrice(base,{edi=5,category='standard',condition=1,majorImport=false,disposition=1}={}){
  finite(base);finite(condition);finite(disposition);
  if(majorImport&&!['standard','rare'].includes(category))throw Error('Major import requires an import category');
- return Math.round(base*ediFactor(edi,category)*condition*(majorImport?2:1)*disposition);
+ const total=base*ediFactor(edi,category)*condition*(majorImport?2:1)*disposition;
+ return Math.round(total+Number.EPSILON*total*4);
 }
 export function saleValue(market,{successes=0,failures=0,priceAdvantage=0,priceThreat=0}={}){
  for(const n of [market,successes,failures,priceAdvantage,priceThreat])finite(n);
  if(successes&&failures)throw Error('Use net results');
  const rate=successes>=3?1:successes===2?.85:successes===1?.7:failures>=3?.2:failures===2?.3:failures===1?.4:.55;
- return Math.round(market*Math.min(1,Math.max(successes?.5:.2,rate+.05*priceAdvantage-.05*priceThreat)));
+ const pct=Math.min(100,Math.max(successes?50:20,Math.round(rate*100)+5*(priceAdvantage-priceThreat)));
+ const total=market*pct/100;
+ return Math.round(total+Number.EPSILON*total*4);
 }
 export function upgradeDifficulty(purple,upgrades){
  let red=0;for(let i=0;i<upgrades;i++){if(purple){purple--;red++;}else purple++;}return {difficulty:purple,challenge:red};

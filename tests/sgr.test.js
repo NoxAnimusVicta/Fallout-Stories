@@ -30,3 +30,8 @@ test('component ceil, monthly dose schedule and threshold-crossing boundaries',(
  assert.deepEqual([0,1,2,3,4,5,6].map(stimpakHealing),[5,4,3,2,1,0,0]);
  assert.equal(conditionCrossings(21,22,22),1);assert.equal(conditionCrossings(22,23,22),0);
 });
+
+test('round whole cap quotes at exact halves',()=>{
+ assert.equal(marketPrice(45,{edi:7,condition:.5}),32)
+ assert.equal(saleValue(45,{successes:1}),32)
+})

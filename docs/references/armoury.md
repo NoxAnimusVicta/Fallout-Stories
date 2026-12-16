@@ -1,5 +1,8 @@
 # Fallout armoury — broad catalogue v1.1
 
+**3.12.2** · Current Centro prices · Fusion Core 6,000 · Missile 250 · Splattercannon 2,025. The current campaign prices override older reference values. [Magazine sizes by entry](magazines.md). The supply steps in this older reference are historical. Use actual quantities for purchases.
+
+
 Prepared for Ling's TJ campaign, P336. Started during Session 5 and revised during Session 6. No equipment acquired, stock created, prices retroactively charged or time advanced.
 
 **Existing profiles remain established. New profiles, ammunition estimates and recharge conventions below are proposed campaign specifications.** P526 adopts W026 and the handling corrections documented below. This is a reference catalogue, not today's shop inventory. No unique/legendary weapons are treated as ordinary retail stock.
@@ -30,7 +33,7 @@ Stocked ammunition complications cost Despair; Low2Threat/Despair; Critical1Thre
 
 Launchers use **counted projectiles** and Limited Ammo1; their ammunition column is per projectile, not per-fight supply. Grenades are also individually counted: frag I334150caps, plasma I373405caps, pulse I381300caps, Molotov I35960caps atCentro, not extra free Blast ammunition. Their separate attack profiles are outside this firearm catalogue.
 
-Gatling laser:500charges =one core, so one restored step costs600caps, not300,000. A core cannot simultaneously power armour and a weapon. This extends the accepted magazine-equivalent convention to cores. Recharger rifle's proposed exception costs no consumable, but requires Prepare1 before each attack, representing recharge; no additional supply ladder. Its seven-charge specification is descriptive, not seven free actions.
+P663 • One full I017 costs 6,000 caps. Fractional values are internal accounting only.
 
 ## Combat use and balance
 
@@ -111,7 +114,7 @@ All new numeric profiles are explicit reskins/adjustments. At one net Success ag
 | W038 Plasma pistol | L | 7 / 3 | Medium | — | 3 / 2 | 30 / plasma | 369 / 277 | 450 |
 | W039 Short plasma rifle | H | 10 / 3 | Medium | Cumbersome 2 | 4 / 5 | 30 / plasma | 462 / 347 | 450 |
 | W040 Gauss rifle | H | 12 / 2 | Long | Pierce 2; Cumbersome 3; Prepare 1 | 3 / 6 | 7 / 2mm | 684 / 513 | 210 |
-| W041 Gatling laser | G | 15 / 2 | Long | Auto-fire; Cumbersome 4; Pierce 2; Vicious 1 | 4 / 9 | 500 / core charge | 1500 / 1125 | 600 |
+| W041 Gatling laser | G | 15 / 2 | Long | Auto-fire; Cumbersome 4; Pierce 2; Vicious 1 | 4 / 9 | 500 / core charge | 1500 / 1125 | 6,000 |
 | W042 Recharger rifle | H | 6 / 4 | Medium | Prepare 1 | 2 / 3 | 7 / recharge | 360 / 270 | 0 |
 
 ## Launchers
@@ -119,7 +122,7 @@ All new numeric profiles are explicit reskins/adjustments. At one net Success ag
 | Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Restock caps |
 |---|---|---|---|---|---|---|---|---|
 | W043 Grenade rifle (40mm) | H | 8 / 4 | Long | Blast 6; Limited Ammo 1 | 2 / 4 | 1 / 40mm | 540 / 405 | 60 / projectile |
-| W044 Missile launcher | G | 20 / 2 | Extreme | Blast 10; Cumbersome 3; Breach 1; Prepare 1; Limited Ammo 1 | 4 / 7 | 1 / missile | 942 / 707 | 75 / projectile |
+| W044 Missile launcher | G | 20 / 2 | Extreme | Blast 10; Cumbersome 3; Breach 1; Prepare 1; Limited Ammo 1 | 4 / 7 | 1 / missile | 942 / 707 | 250 / projectile |
 | W045 Fat Man | G | 20 / 2 | Long | Blast 15; Breach 1; Cumbersome 4; Prepare 1; Limited Ammo 1 | 2 / 9 | 1 / mini nuke | 1500 / 1125 | 300 / projectile |
 
 ## Item-by-item provenance and adjustments
@@ -235,7 +238,7 @@ C/S/B refer to the existing roster evidence grades; none establishes regional av
 | fusion cell | 3 | 9 | Roster C: I016. Existing catalogue ammunition value. |
 | plasma | 5 | 15 | Roster C: I025. Existing catalogue ammunition value. |
 | 2mm | 10 | 30 | Roster C: I008. Existing catalogue ammunition value. |
-| missile | 25 | 75 | Roster C: I021. Existing catalogue ammunition value. |
+| missile | 25 | 250 | P768 · I021 campaign price |
 | mini nuke | 100 | 300 | Roster C: I020. Existing catalogue ammunition value. |
 | 9mm | 1 | 3 | Estimate: .38 I002=1;10mm I007=2. Estimate: economical common pistol cartridge, same tier as .38. |
 | .357 | 2 | 6 | Estimate: 10mm I007=2;.44 I003=3. Estimate: intermediate revolver cartridge below .44. |
@@ -243,7 +246,7 @@ C/S/B refer to the existing roster evidence grades; none establishes regional av
 | 7.62x25 | 2 | 6 | Estimate: 10mm I007=2;.308 I001=3. Estimate: manufactured high-velocity pistol round, not FO4 7.62 rifle ammunition. |
 | 20 gauge | 2 | 6 | Estimate: 10mm I007=2;shotgun I027=3. Estimate: smaller shotshell; cannot feed12-gauge guns. |
 | 40mm | 20 | 60 | Estimate: frag grenade I334=50;missile I021=25. Estimate: smaller explosive cartridge below missile25 and hand grenade50. |
-| core charge | 0.4 | 1.2 | Derived: Fusion Core I017=200 for500charges. Derived economic division only; 500charges use one600-cap core, never500cores. |
+| core charge | 4 | 12 | Derived accounting only. Full I017 costs 6,000 caps. |
 | recharge | 0 | 0 | Special: Integral recharger. No external consumable. Prepare1 between attacks represents recharge; power-system failures remain repair events. |
 
 Common/rare ammunition assignments for EDI are in the JSON. Rarity6: plasma,2mm,missiles,mini-nukes,cores and40mm. Others rarity3 for quoting this catalogue; these are proposed market assignments. No weapon-condition discount applies to fresh ammunition. .50 rifle,12.7mm pistol,.50AE,7.62 rifle and7.62×25 are distinct supplies even when prices coincide.

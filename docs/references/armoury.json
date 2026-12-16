@@ -1,6 +1,6 @@
 {
   "version": "1.1-P526",
-  "status": "Broad catalogue prepared for campaign use; existing profiles retained, new profiles and estimates explicitly proposed. No purchase or automatic shop stock.",
+  "status": "P798 • Price and capacity update. Current Centro prices · Fusion Core 6,000 · Missile 250 · Splattercannon 2,025. The current campaign prices override older reference values.",
   "rulesPriority": [
     "Explicit accepted Fallout amendments",
     "SGR",
@@ -37,12 +37,22 @@
       "profileStatus": "Existing",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 15,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 1,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Clip",
+        "code": "DEN5",
+        "caps": null,
+        "basis": "No approved clip price",
+        "name": "Denver-pattern clip"
+      },
+      "loadClass": "CL",
+      "loadLabel": "Clip",
+      "standardLoadCaps": 15
     },
     {
       "id": "W002",
@@ -73,12 +83,22 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 36,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 2,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Speedloader",
+        "code": "SL6",
+        "caps": 10,
+        "basis": "Common campaign pool by count",
+        "name": "Six-shot speedloader"
+      },
+      "loadClass": "REV",
+      "loadLabel": "Revolver",
+      "standardLoadCaps": 36
     },
     {
       "id": "W003",
@@ -107,12 +127,23 @@
       "profileStatus": "Existing",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 39,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 2,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "M9",
+        "caps": 12,
+        "basis": "Campaign tariff",
+        "name": "9mm pistol magazine",
+        "capacity": 13
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 39
     },
     {
       "id": "W004",
@@ -145,12 +176,23 @@
       "profileStatus": "Existing",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 72,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 3,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "M10",
+        "caps": 12,
+        "basis": "Campaign tariff",
+        "name": "10mm pistol magazine",
+        "capacity": 12
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 72
     },
     {
       "id": "W005",
@@ -179,12 +221,22 @@
       "profileStatus": "Existing",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 36,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 3,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Speedloader",
+        "code": "SL6",
+        "caps": 10,
+        "basis": "Common campaign pool by count",
+        "name": "Six-shot speedloader"
+      },
+      "loadClass": "REV",
+      "loadLabel": "Revolver",
+      "standardLoadCaps": 36
     },
     {
       "id": "W006",
@@ -215,12 +267,22 @@
       "profileStatus": "Existing",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 54,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 4,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Speedloader",
+        "code": "SL6",
+        "caps": 10,
+        "basis": "Common campaign pool by count",
+        "name": "Six-shot speedloader"
+      },
+      "loadClass": "REV",
+      "loadLabel": "Revolver",
+      "standardLoadCaps": 54
     },
     {
       "id": "W007",
@@ -249,12 +311,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 42,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 3,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "M45",
+        "caps": 15,
+        "basis": "Campaign tariff",
+        "name": ".45 Auto pistol magazine",
+        "capacity": 7
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 42
     },
     {
       "id": "W008",
@@ -285,12 +358,22 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 45,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 5,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Speedloader",
+        "code": "SL5",
+        "caps": 12,
+        "basis": "Common campaign pool by count",
+        "name": "Five-shot speedloader"
+      },
+      "loadClass": "REV",
+      "loadLabel": "Revolver",
+      "standardLoadCaps": 45
     },
     {
       "id": "W009",
@@ -321,12 +404,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 84,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 5,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "M12",
+        "caps": 20,
+        "basis": "Campaign tariff",
+        "name": "12.7mm pistol magazine",
+        "capacity": 7
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 84
     },
     {
       "id": "W010",
@@ -358,12 +452,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 120,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 2,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "PW010",
+        "caps": 17,
+        "basis": "Profile tariff",
+        "name": "Type 80 automatic pistol magazine",
+        "capacity": 20
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 120
     },
     {
       "id": "W011",
@@ -395,12 +500,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 72,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 2,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "PW011",
+        "caps": 25,
+        "basis": "Profile tariff",
+        "name": "Improvised .38 SMG magazine",
+        "capacity": 24
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 72
     },
     {
       "id": "W012",
@@ -431,12 +547,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 90,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 2,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "PW012",
+        "caps": 25,
+        "basis": "Profile tariff",
+        "name": "9mm SMG magazine",
+        "capacity": 30
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 90
     },
     {
       "id": "W013",
@@ -468,12 +595,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 180,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 3,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "SM10",
+        "caps": 25,
+        "basis": "Campaign tariff",
+        "name": "Compact 10mm SMG magazine",
+        "capacity": 30
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 180
     },
     {
       "id": "W014",
@@ -508,12 +646,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 300,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 3,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "PW014",
+        "caps": 35,
+        "basis": "Profile tariff",
+        "name": ".45 SMG magazine",
+        "capacity": 50
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 300
     },
     {
       "id": "W015",
@@ -544,12 +693,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 36,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 4,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "PIPE12",
+        "name": "Standard Pipe magazine",
+        "caps": 10,
+        "basis": "Shared campaign tariff P798",
+        "capacity": 12
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 36
     },
     {
       "id": "W016",
@@ -578,12 +738,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 30,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 4,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "PW016",
+        "caps": 18,
+        "basis": "Profile tariff",
+        "name": "Varmint rifle magazine",
+        "capacity": 5
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 30
     },
     {
       "id": "W017",
@@ -616,12 +787,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 45,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 5,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "PW017",
+        "caps": 18,
+        "basis": "Profile tariff",
+        "name": "Hunting rifle magazine",
+        "capacity": 5
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 45
     },
     {
       "id": "W018",
@@ -650,12 +832,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 120,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 6,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "NCR20",
+        "caps": 15,
+        "basis": "Campaign tariff",
+        "name": "NCR service rifle magazine",
+        "capacity": 20
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 120
     },
     {
       "id": "W019",
@@ -688,12 +881,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 120,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 6,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "CR20",
+        "caps": 20,
+        "basis": "Campaign tariff",
+        "name": "Combat rifle magazine",
+        "capacity": 20
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 120
     },
     {
       "id": "W020",
@@ -724,12 +928,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 72,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 5,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "PW020",
+        "caps": 23,
+        "basis": "Profile tariff",
+        "name": "Assault carbine (5mm) magazine",
+        "capacity": 24
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 72
     },
     {
       "id": "W021",
@@ -761,12 +976,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 180,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 6,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "PW021",
+        "caps": 23,
+        "basis": "Profile tariff",
+        "name": "Assault Rifle (automatic) magazine",
+        "capacity": 30
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 180
     },
     {
       "id": "W022",
@@ -799,12 +1025,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 60,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 6,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "AK10",
+        "caps": 20,
+        "basis": "Campaign tariff",
+        "name": "AK-112 magazine (10)",
+        "capacity": 10
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 60
     },
     {
       "id": "W023",
@@ -837,12 +1074,21 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 45,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 6,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "None",
+        "code": null,
+        "caps": null,
+        "reason": "Internal campaign counter"
+      },
+      "loadClass": "IND",
+      "loadLabel": "Individual",
+      "standardLoadCaps": 45
     },
     {
       "id": "W024",
@@ -873,12 +1119,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 120,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 6,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "PW024",
+        "caps": 27,
+        "basis": "Profile tariff",
+        "name": "Marksman carbine magazine",
+        "capacity": 20
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 120
     },
     {
       "id": "W025",
@@ -910,13 +1167,24 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 45,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 7,
       "hullAtOneSuccessArmour1": 1,
-      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status."
+      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status.",
+      "accessory": {
+        "kind": "Magazine",
+        "code": "PW025",
+        "caps": 22,
+        "basis": "Profile tariff",
+        "name": "Sniper rifle (.308) magazine",
+        "capacity": 5
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 45
     },
     {
       "id": "W026",
@@ -949,13 +1217,24 @@
       "profileStatus": "Adopted P526: Damage12/Crit2/Extreme/Breach1/Cumbersome3/Prepare1; personal damage scale",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 96,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 13,
       "hullAtOneSuccessArmour1": 2,
-      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status."
+      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status.",
+      "accessory": {
+        "kind": "Magazine",
+        "code": "PW026",
+        "caps": 22,
+        "basis": "Profile tariff",
+        "name": "Anti-materiel rifle magazine",
+        "capacity": 8
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 96
     },
     {
       "id": "W027",
@@ -986,12 +1265,21 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 9,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 4,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "None",
+        "code": null,
+        "caps": null,
+        "reason": "Internal campaign counter"
+      },
+      "loadClass": "ONE",
+      "loadLabel": "Single unit",
+      "standardLoadCaps": 9
     },
     {
       "id": "W028",
@@ -1024,12 +1312,21 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 18,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 5,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "None",
+        "code": null,
+        "caps": null,
+        "reason": "Internal campaign counter"
+      },
+      "loadClass": "IND",
+      "loadLabel": "Individual",
+      "standardLoadCaps": 18
     },
     {
       "id": "W029",
@@ -1060,12 +1357,21 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 30,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 5,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "None",
+        "code": null,
+        "caps": null,
+        "reason": "Internal campaign counter"
+      },
+      "loadClass": "IND",
+      "loadLabel": "Individual",
+      "standardLoadCaps": 30
     },
     {
       "id": "W030",
@@ -1096,12 +1402,21 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 45,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 5,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "None",
+        "code": null,
+        "caps": null,
+        "reason": "Internal campaign counter"
+      },
+      "loadClass": "IND",
+      "loadLabel": "Individual",
+      "standardLoadCaps": 45
     },
     {
       "id": "W031",
@@ -1132,12 +1447,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 72,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 5,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "CS8",
+        "caps": 20,
+        "basis": "Campaign tariff",
+        "name": "Combat shotgun magazine",
+        "capacity": 8
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 72
     },
     {
       "id": "W032",
@@ -1168,13 +1494,24 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 108,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 5,
       "hullAtOneSuccessArmour1": 0,
-      "identitySource": "https://fallout.fandom.com/wiki/Riot_shotgun"
+      "identitySource": "https://fallout.fandom.com/wiki/Riot_shotgun",
+      "accessory": {
+        "kind": "Magazine",
+        "code": "PW032",
+        "caps": 20,
+        "basis": "Profile tariff",
+        "name": "Riot shotgun magazine",
+        "capacity": 12
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 108
     },
     {
       "id": "W033",
@@ -1207,13 +1544,24 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 540,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 9,
       "hullAtOneSuccessArmour1": 1,
-      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status."
+      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status.",
+      "accessory": {
+        "kind": "Magazine",
+        "code": "PW033",
+        "caps": 60,
+        "basis": "Profile tariff",
+        "name": "Light machine gun (5.56) magazine",
+        "capacity": 90
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 540
     },
     {
       "id": "W034",
@@ -1251,13 +1599,22 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 1500,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 14,
       "hullAtOneSuccessArmour1": 1,
-      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status."
+      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status.",
+      "accessory": {
+        "kind": "None",
+        "code": null,
+        "caps": null,
+        "reason": "Dedicated supply"
+      },
+      "loadClass": "SPEC",
+      "loadLabel": "Special",
+      "standardLoadCaps": 1500
     },
     {
       "id": "W035",
@@ -1293,12 +1650,21 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 300,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 5,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "None",
+        "code": null,
+        "caps": null,
+        "reason": "Separate supply rules"
+      },
+      "loadClass": "CELL",
+      "loadLabel": "Energy",
+      "standardLoadCaps": 300
     },
     {
       "id": "W036",
@@ -1329,12 +1695,21 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 270,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 3,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "None",
+        "code": null,
+        "caps": null,
+        "reason": "Separate supply rules"
+      },
+      "loadClass": "CELL",
+      "loadLabel": "Energy",
+      "standardLoadCaps": 270
     },
     {
       "id": "W037",
@@ -1365,12 +1740,21 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 270,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 6,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "None",
+        "code": null,
+        "caps": null,
+        "reason": "Separate supply rules"
+      },
+      "loadClass": "CELL",
+      "loadLabel": "Energy",
+      "standardLoadCaps": 270
     },
     {
       "id": "W038",
@@ -1401,12 +1785,21 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 450,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 4,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "None",
+        "code": null,
+        "caps": null,
+        "reason": "Separate supply rules"
+      },
+      "loadClass": "CELL",
+      "loadLabel": "Energy",
+      "standardLoadCaps": 450
     },
     {
       "id": "W039",
@@ -1439,13 +1832,22 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 450,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 7,
       "hullAtOneSuccessArmour1": 1,
-      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status."
+      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status.",
+      "accessory": {
+        "kind": "None",
+        "code": null,
+        "caps": null,
+        "reason": "Separate supply rules"
+      },
+      "loadClass": "CELL",
+      "loadLabel": "Energy",
+      "standardLoadCaps": 450
     },
     {
       "id": "W040",
@@ -1482,12 +1884,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 210,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 11,
-      "hullAtOneSuccessArmour1": 1
+      "hullAtOneSuccessArmour1": 1,
+      "accessory": {
+        "kind": "Magazine",
+        "code": "PW040",
+        "caps": 30,
+        "basis": "Profile tariff",
+        "name": "Gauss rifle magazine",
+        "capacity": 7
+      },
+      "loadClass": "MAG",
+      "loadLabel": "Magazine",
+      "standardLoadCaps": 210
     },
     {
       "id": "W041",
@@ -1521,13 +1934,22 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "abstract supply",
-      "restockOneStepCentro": 600,
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
+      "restockOneStepCentro": 6000,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 14,
       "hullAtOneSuccessArmour1": 1,
-      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status."
+      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status.",
+      "accessory": {
+        "kind": "None",
+        "code": null,
+        "caps": null,
+        "reason": "Separate supply rules"
+      },
+      "loadClass": "CORE",
+      "loadLabel": "Core",
+      "standardLoadCaps": 6000
     },
     {
       "id": "W042",
@@ -1558,12 +1980,21 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver when mechanically required; ordinary narrative reload free",
-      "ammunitionModel": "self-recharging",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": 0,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "woundsAtOneSuccessSoak4": 3,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "None",
+        "code": null,
+        "caps": null,
+        "reason": "Separate supply rules"
+      },
+      "loadClass": "SELF",
+      "loadLabel": "Self-powered",
+      "standardLoadCaps": 0
     },
     {
       "id": "W043",
@@ -1595,13 +2026,22 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver to load one counted projectile; Prepare1, if listed, remains a separate pre-attack requirement.",
-      "ammunitionModel": "counted ordnance",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": null,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "projectilePriceCentro": 60,
       "woundsAtOneSuccessSoak4": 5,
-      "hullAtOneSuccessArmour1": 0
+      "hullAtOneSuccessArmour1": 0,
+      "accessory": {
+        "kind": "None",
+        "code": null,
+        "caps": null,
+        "reason": "Separate supply rules"
+      },
+      "loadClass": "ONE",
+      "loadLabel": "Single unit",
+      "standardLoadCaps": null
     },
     {
       "id": "W044",
@@ -1640,13 +2080,22 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver to load one counted projectile; Prepare1, if listed, remains a separate pre-attack requirement.",
-      "ammunitionModel": "counted ordnance",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": null,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "projectilePriceCentro": 75,
       "woundsAtOneSuccessSoak4": 21,
-      "hullAtOneSuccessArmour1": 3
+      "hullAtOneSuccessArmour1": 3,
+      "accessory": {
+        "kind": "None",
+        "code": null,
+        "caps": null,
+        "reason": "Separate supply rules"
+      },
+      "loadClass": "ONE",
+      "loadLabel": "Single unit",
+      "standardLoadCaps": null
     },
     {
       "id": "W045",
@@ -1685,14 +2134,23 @@
       "profileStatus": "Proposed campaign adaptation",
       "capacityStatus": "Selected campaign configuration; game examples inform capacity, not universal across versions",
       "reload": "One maneuver to load one counted projectile; Prepare1, if listed, remains a separate pre-attack requirement.",
-      "ammunitionModel": "counted ordnance",
+      "ammunitionModel": "Counted inventory. Legacy step costs are historical only.",
       "restockOneStepCentro": null,
       "weightBasis": "SGR abstract carry kilograms, not a claim about real unloaded mass; Type80 uses researched1.16kg",
       "availability": "Reference only; confirm actual stock, access and condition before sale.",
       "projectilePriceCentro": 300,
       "woundsAtOneSuccessSoak4": 21,
       "hullAtOneSuccessArmour1": 3,
-      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status."
+      "handlingRevision": "P526 adopted handling correction; other proposed specifications retain their existing status.",
+      "accessory": {
+        "kind": "None",
+        "code": null,
+        "caps": null,
+        "reason": "Separate supply rules"
+      },
+      "loadClass": "ONE",
+      "loadLabel": "Single unit",
+      "standardLoadCaps": null
     }
   ],
   "ammunition": {
@@ -1833,10 +2291,10 @@
     },
     "missile": {
       "baseValue": 25.0,
-      "newRetailPerUnit": 75.0,
-      "status": "Roster C",
+      "newRetailPerUnit": 250,
+      "status": "P768",
       "anchors": "I021",
-      "notes": "Existing catalogue ammunition value.",
+      "notes": "Source value retained. Campaign retail overrides the ordinary multiplier.",
       "source": "https://fallout.wiki/wiki/Missile_(Fallout_4)",
       "rarity": 6
     },
@@ -1904,11 +2362,11 @@
       "rarity": 6
     },
     "core charge": {
-      "baseValue": 0.4,
-      "newRetailPerUnit": 1.2,
+      "baseValue": 4,
+      "newRetailPerUnit": 12,
       "status": "Derived",
-      "anchors": "Fusion Core I017=200 for500charges",
-      "notes": "Derived economic division only; 500charges use one600-cap core, never500cores.",
+      "anchors": "P663 full I017 = 6,000 caps",
+      "notes": "P777 • One core costs 6,000 caps. Fractional accounting only.",
       "source": null,
       "rarity": 6
     },
@@ -1957,5 +2415,6 @@
       }
     },
     "retained": "Pipe rifle2; assault rifle3; Gauss3; missile launcher3; hunting revolver3; 12.7mm pistol3; Desert Eagle .44=2/.50AE=3; bespoke 6kg one-handed Casull proposal4. Other weapons without Cumbersome unchanged."
-  }
+  },
+  "magazineReference": "magazines.md"
 }

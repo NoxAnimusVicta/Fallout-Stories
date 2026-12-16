@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "release": "ling-3.12.1",
+  "release": "ling-3.12.2",
   "character": {
     "id": "ling",
     "name": "Ling",
@@ -327,7 +327,7 @@
     "defenceRanged": 0,
     "rads": 0,
     "criticalInjuries": "",
-    "caps": 4872,
+    "caps": 8458,
     "xp": 15,
     "totalXp": 200,
     "earnedXp": 90,
@@ -698,10 +698,6 @@
     "carriedWeightKg": null,
     "sharedStores": [
       {
-        "name": "Pooled caps · Danny carries",
-        "quantity": "94"
-      },
-      {
         "name": "Pork n’ Beans · sealed cans",
         "quantity": "2"
       },
@@ -782,5 +778,6 @@
         "quantity": "1"
       }
     ]
-  }
+  },
+  "cashAsOf": "2275-01-18 12:12"
 }

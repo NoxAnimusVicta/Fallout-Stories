@@ -109,7 +109,7 @@ Rarity and restrictions are campaign estimates. Police/military units require an
 
 | ID | Item | Game value | Existing shop |
 |---|---|---:|---:|
-| I017 | Fusion Core | 200 | 600 |
+| I017 | Fusion Core | 200 | 6,000 |
 | I063 | Robot Repair Kit | 48 | 144 |
 | I065 | Stealth Boy | 100 | 300 |
 | I066 | Stimpak | 48 | 144 |

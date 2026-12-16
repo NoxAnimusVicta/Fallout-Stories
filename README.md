@@ -1,18 +1,14 @@
 # Fallout Stories
 
-[Open Ling’s companion](https://noxanimusvicta.github.io/Fallout-Stories/?release=3.12.1#character) · [Crew photograph](docs/assets/taller-moreno-crew.jpg) · [Session 6 ledger](docs/references/ling-session-06.md)
+[Open Ling’s companion](https://noxanimusvicta.github.io/Fallout-Stories/?release=3.12.2#character) · [Crew photograph](docs/assets/taller-moreno-crew.jpg) · [Session 6 ledger](docs/references/ling-session-06.md)
 
-**Release 3.12.1 · Session 6 complete · 18 January 2275, 10:16 AM**
+**Release 3.12.2 · Cash and reference correction**
 
-The crew is at Taller Moreno on the outskirts of La Mesa. Amalia has just taken the group portrait. Pick up the three prepaid prints at Foto Iris on 19 January after 2 PM and before 6 PM.
+Session 7 · 18 January 2275, 12:12 PM. Ling manages operating funds. Current cash is 8,458 caps including the 94 previously listed separately. Danny has 2,131 and Vincent has 2,194. The rest of the sheet is the Session 6 snapshot.
 
-| Crew | Caps | Available XP | Total XP |
-|---|---:|---:|---:|
-| Ling | 4,872 | 15 | 200 |
-| Danny Lau | 2,131 | 5 | 150 |
-| Vincent Chan | 2,194 | 5 | 150 |
+Current Centro prices · Fusion Core 6,000 · Missile 250 · Splattercannon 2,025. The current campaign prices override older reference values.
 
-All three are uninjured with zero strain. Old Life is 10. Danny carries the separate 94-cap crew fund.
+[Magazine sizes](docs/references/magazines.md) · [Economy](docs/references/economy.pdf) · [Historical closing balances](docs/references/ling-session-06.md)
 
 ## Using the companion
 

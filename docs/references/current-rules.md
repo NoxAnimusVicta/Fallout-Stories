@@ -1,5 +1,9 @@
 # Current Fallout campaign rules
 
+## Session 7 reference correction
+
+Current Centro prices · Fusion Core 6,000 · Missile 250 · Splattercannon 2,025. The current campaign prices override older reference values. [Magazine sizes by entry](magazines.md). Earlier abstract supply costs are historical. Use counted purchases and a single rounding step at settlement. Ling manages operating funds.
+
 SGR audit P151, reconciled through Session 6, release 3.12.1. Ronin-specific examples below are historical and do not describe Ling. This document and SPECIAL clarifications supersede conflicting wording in the bundled base conversion PDF. The economy PDF and 668-item source roster retain baseline price provenance; SGR EDI governs new transactions. No Star Wars currency/prices or Force rules are imported.
 
 ## Latest accepted rules
