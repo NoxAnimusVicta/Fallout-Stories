@@ -1,5 +1,7 @@
 # Robot price catalogue — P400
 
+**P805** · [Current economy and price rules](economy.md) · Use accepted local quotes once. Historical values remain evidence only.
+
 Adopted campaign reference. Researched 5 December 2026. All complete-unit prices below are **estimates**, not claimed Bethesda retail figures. No robots are purchased or placed in local shop stock by this document. Recorded during Session 5 on 14 January 2275.
 
 ## Basis and source limits
@@ -136,3 +138,30 @@ Rarity and restrictions are campaign estimates. Police/military units require an
 Full source URLs, estimate build-ups and machine-readable prices: [machine-readable prices](robot-prices.json). All other campaign resources,XP,Obligation,Destiny and fictional time unchanged.
 
 P401: Player explicitly approved this catalogue. Prices and availability limits unchanged.
+
+## Catalogue codes · P805
+
+Use the BOT prefix for robots. Armoury R codes are separate. Installed operating power and standard software are included. Confirm supplies, supervision and downtime before counting labour savings.
+
+| Robot ID | Model | New retail |
+| --- | --- | --- |
+| BOT001 | Eyebot — communications | 1500 |
+| BOT002 | Eyebot — armed scout | 2400 |
+| BOT003 | Bare Protectron automatron | 1800 |
+| BOT004 | Protectron — utility | 2400 |
+| BOT005 | Protectron — police | 3000 |
+| BOT006 | Protectron — construction | 3000 |
+| BOT007 | Protectron — fire brigade | 3000 |
+| BOT008 | Protectron — medical responder | 3600 |
+| BOT009 | Protectron — brewing service | 4200 |
+| BOT010 | Mister Handy — domestic | 3600 |
+| BOT011 | Miss Nanny — childcare/service | 4200 |
+| BOT012 | Miss Nanny — medical conversion | 6000 |
+| BOT013 | Mister Gutsy — plasma/flame configuration | 6000 |
+| BOT014 | Robobrain — standard | 9000 |
+| BOT015 | Assaultron — standard | 12000 |
+| BOT016 | Assaultron — stealth/Dominator configuration | 18000 |
+| BOT017 | Sentry bot — standard | 24000 |
+| BOT018 | Sentry bot — heavy assault configuration | 30000 |
+| BOT019 | Securitron — Mk I | 18000 |
+| BOT020 | Securitron — Mk II equivalent | 27000 |

@@ -1,5 +1,7 @@
 # Civilian vehicle prices — P148
 
+**P805** · [Current economy and price rules](economy.md) · Use accepted local quotes once. Historical values remain evidence only.
+
 Adopted rough campaign estimates in caps. SGR condition multipliers replace the former three price columns. Serviceable prices are preserved as Good/Used. See [Condition](condition.md) for effects, repair and pricing basis.
 
 | Vehicle | Pristine | New | Good/Used | Fair | Poor (×.30) | Scrap (×.125) |

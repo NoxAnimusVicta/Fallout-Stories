@@ -1,5 +1,7 @@
 # Fallout EDI and transactions — P151
 
+**P805** · [Current economy and price rules](economy.md) · Use accepted local quotes once. Historical values remain evidence only.
+
 SGR governs economic procedures. Caps remain the currency. Fallout game values and the 668-item roster provide anchors; no credit-to-cap conversion is assumed. Current item catalogue `shop` values are campaign baseline retail (three times source game value), not manufacturing cost. A quoted local price is not multiplied twice.
 
 ## Regional and location ratings
@@ -70,7 +72,7 @@ The glass price is the agreed bulk-water tariff, not a measurement of a Fallout 
 One meal, five beers, one glass of purified water and one room night cost 128 caps per day. Three days cost 384; one cigarette pack adds 36, for 420 total. No new purchase occurs merely by consulting this table.
 
 
-## P326 - Apply the existing Fallout 4 economic baseline
+## P805 retail with P326 source anchors
 
 The economy PDF pages1 and8 expressly establish Fallout4 as common baseline, not raw mixed-game prices or NewVegas retail. Pages6-8 require at least two comparable Fallout4 anchors for missing items, with estimates labelled. This supersedes the erroneous P322 mechanical-tier and P324 NewVegas price amendments; historical transcripts remain unchanged.
 
@@ -78,9 +80,9 @@ Current ordinary unmodified handgun values: see [handgun prices](handgun-prices.
 
 | Gun | FO4 base or estimated equivalent | New retail | Good / Used, Centro, Neutral | Status |
 |---|---:|---:|---:|---|
-| 9mm pistol | 35 | 105 | 79 | Estimate: FO4 pipe pistol20 and base10mm45 |
-| .357 Magnum revolver | 40 | 120 | 90 | Estimate: FO4 pipe revolver25 and plain .4499 |
-| 10mm pistol | 45 | 135 | 101 | Catalogue I301 base profile |
-| .44 revolver | 99 | 297 | 223 | Verified plain FO4 .44 profile |
+| 9mm pistol | 35 | 210 | 158 | Estimate: FO4 pipe pistol20 and base10mm45 |
+| .357 Magnum revolver | 40 | 150 | 113 | Estimate: FO4 pipe revolver25 and plain .4499 |
+| 10mm pistol | 45 | 270 | 203 | Catalogue I301 base profile |
+| .44 revolver | 99 | 371 | 278 | Verified plain FO4 .44 profile |
 
-Estimate placement reflects specified ordinary weapon designs; exact35/40 are GM judgments, not lore-confirmed values or calculated manufacturing costs. Do not invent shortages to justify them. New retail already includes x3. Apply EDI, SGR condition and disposition once; final total half-up. Existing PDF bargaining, old condition discounts and per-shot expenditure remain superseded by laterSGR/accepted ammo rules. Keep other goods on their existing documented prices, not a blanket new normalization. No resource change or purchase occurred.
+Estimate placement reflects specified ordinary weapon designs; exact35/40 are GM judgments, not lore-confirmed values or calculated manufacturing costs. Do not invent shortages to justify them. New retail already includes the P805 adjustment to the former tripled price. Apply EDI, SGR condition and disposition once; final total half-up. Existing PDF bargaining, old condition discounts and per-shot expenditure remain superseded by laterSGR/accepted ammo rules. Keep other goods on their existing documented prices, not a blanket new normalization. No resource change or purchase occurred.

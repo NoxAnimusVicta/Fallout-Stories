@@ -1,5 +1,7 @@
 # Sources and conversion boundaries
 
+**P805** · [Current economy and price rules](docs/references/economy.md) · Use accepted local quotes once. Historical values remain evidence only.
+
 [Current checkpoint and references](README.md). Earlier release notes below document their own dates and balances.
 
 ## Campaign rules
@@ -67,7 +69,7 @@ The travel estimates, draw timing and operating expenses are campaign rulings. T
 
 The player supplied the portrait of Amalia and the exterior of Foto Iris. Both are available offline in World. The three prints are still awaiting collection.
 
-## Release 3.12.2
+## Release 3.13.0
 
 Session 7 · 18 January 2275, 12:12 PM. Ling manages operating funds. Current cash is 8,458 caps including the 94 previously listed separately. Danny has 2,131 and Vincent has 2,194. The rest of the sheet is the Session 6 snapshot.
 

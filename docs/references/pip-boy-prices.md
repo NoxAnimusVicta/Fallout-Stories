@@ -1,5 +1,7 @@
 # Pip-Boy prices — approved P402
 
+**P805** · [Current economy and price rules](economy.md) · Use accepted local quotes once. Historical values remain evidence only.
+
 Research: 5 December 2026. Player approved all listed prices at P402. They remain campaign estimates, not confirmed game retail prices or a purchase. Recorded during Session 5 on 14 January 2275.
 
 ## Source evidence

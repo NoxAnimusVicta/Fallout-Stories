@@ -1,5 +1,7 @@
 # Equipment and vehicle condition — adopted P148
 
+**P805** · [Current economy and price rules](economy.md) · Use accepted local quotes once. Historical values remain evidence only.
+
 Supersedes the earlier cosmetic-only vehicle price tiers and deferral of vehicle threshold degradation. SGR is the source for condition effects; Fallout prices and repair labour remain in caps.
 
 ## Price and condition

@@ -1,14 +1,18 @@
 # Fallout Stories
 
-[Open Ling’s companion](https://noxanimusvicta.github.io/Fallout-Stories/?release=3.12.2#character) · [Crew photograph](docs/assets/taller-moreno-crew.jpg) · [Session 6 ledger](docs/references/ling-session-06.md)
+[Open Ling’s companion](https://noxanimusvicta.github.io/Fallout-Stories/?release=3.13.0#character) · [Crew photograph](docs/assets/taller-moreno-crew.jpg) · [Session 6 ledger](docs/references/ling-session-06.md)
 
-**Release 3.12.2 · Cash and reference correction**
+**Release 3.13.0 · Market and price schedules**
 
 Session 7 · 18 January 2275, 12:12 PM. Ling manages operating funds. Current cash is 8,458 caps including the 94 previously listed separately. Danny has 2,131 and Vincent has 2,194. The rest of the sheet is the Session 6 snapshot.
 
 Current Centro prices · Fusion Core 6,000 · Missile 250 · Splattercannon 2,025. The current campaign prices override older reference values.
 
 [Magazine sizes](docs/references/magazines.md) · [Economy](docs/references/economy.pdf) · [Historical closing balances](docs/references/ling-session-06.md)
+
+[Market and prices](docs/economy.html) · [Current rules](docs/references/economy.md)
+
+Session 7 stays open. This release changes prices and references only. The last closed character checkpoint remains Session 6.
 
 ## Using the companion
 

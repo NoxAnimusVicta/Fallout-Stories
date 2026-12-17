@@ -22,7 +22,7 @@ test('current sheet preserves Ling build, talents and reconciled checkpoint',asy
 });
 test('player payload omits internal bookkeeping, and UI does not render it',async()=>{
  const record=await load();const c=record.character;const app=await readFile(new URL('../docs/app.js',import.meta.url),'utf8');
- assert.equal(record.release,'ling-3.12.2');
+ assert.equal(record.release,'ling-3.13.0');
  for(const k of ['ammo','ammoMigration','creationLedger','xpLedger','advancementLedger','recoveryLog','trainingPools','weightNote','medicalTracking'])assert.equal(k in c,false,k);
  for(const term of ['xpView','recoveryView','Reference Notes','Rules & References','editCharacter','editSkills','localStorage','setItem('])assert.equal(app.includes(term),false,term);
  assert.equal(c.notes,'');
@@ -65,5 +65,5 @@ test('operating cash and Centro overrides',async()=>{
  assert.equal(record.cashAsOf,'2275-01-18 12:12')
  assert.ok(!record.character.sharedStores.some(x=>x.name.startsWith('Pooled')))
  const rows=JSON.parse(await readFile(new URL('../docs/catalogue.json',import.meta.url),'utf8'))
- assert.deepEqual(rows.filter(x=>x.campaignOverride).map(x=>x.shop),[6000,250,2025])
+ assert.deepEqual(rows.filter(x=>['I017','I021','I396'].includes(x.id)).map(x=>x.shop),[6000,250,2025])
 })

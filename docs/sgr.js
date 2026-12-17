@@ -3,13 +3,24 @@ const finite=(n,min=0)=>{if(!Number.isFinite(n)||n<min)throw Error('Invalid rule
 export function ediFactor(edi,category='standard'){
  if(!Number.isInteger(edi)||edi<1||edi>10)throw Error('EDI must be 1–10');
  const factors={standard:edi/5,rare:(edi+5)/10,local:.5,property:(11-edi)/5};
- if(!(category in factors))throw Error('Unknown market category');return factors[category];
+ if(!Object.hasOwn(factors,category))throw Error('Unknown market category');return factors[category];
 }
-export function marketPrice(base,{edi=5,category='standard',condition=1,majorImport=false,disposition=1}={}){
+
+export const roundCaps=n=>Math.round(finite(n)+Number.EPSILON*n*4);
+export function marketSubtotal(base,{edi=5,category='standard',condition=1,majorImport=false,disposition=1,quantity=1}={}){
  finite(base);finite(condition);finite(disposition);
+ if(!Number.isSafeInteger(quantity)||quantity<1)throw Error('Quantity must be a positive whole number');
  if(majorImport&&!['standard','rare'].includes(category))throw Error('Major import requires an import category');
- const total=base*ediFactor(edi,category)*condition*(majorImport?2:1)*disposition;
- return Math.round(total+Number.EPSILON*total*4);
+ return finite(base*ediFactor(edi,category)*condition*(majorImport?2:1)*disposition*quantity);
+}
+export function marketPrice(base,options={}){return roundCaps(marketSubtotal(base,options));}
+export function basketPrice(lines){
+ let total=0,correction=0;
+ for(const line of lines){
+  const next=marketSubtotal(line.base,line)-correction,sum=total+next;
+  correction=(sum-total)-next;total=sum;
+ }
+ return roundCaps(total);
 }
 export function saleValue(market,{successes=0,failures=0,priceAdvantage=0,priceThreat=0}={}){
  for(const n of [market,successes,failures,priceAdvantage,priceThreat])finite(n);
@@ -17,7 +28,7 @@ export function saleValue(market,{successes=0,failures=0,priceAdvantage=0,priceT
  const rate=successes>=3?1:successes===2?.85:successes===1?.7:failures>=3?.2:failures===2?.3:failures===1?.4:.55;
  const pct=Math.min(100,Math.max(successes?50:20,Math.round(rate*100)+5*(priceAdvantage-priceThreat)));
  const total=market*pct/100;
- return Math.round(total+Number.EPSILON*total*4);
+ return roundCaps(total);
 }
 export function upgradeDifficulty(purple,upgrades){
  let red=0;for(let i=0;i<upgrades;i++){if(purple){purple--;red++;}else purple++;}return {difficulty:purple,challenge:red};

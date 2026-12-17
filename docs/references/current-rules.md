@@ -1,5 +1,7 @@
 # Current Fallout campaign rules
 
+**P805** · [Current economy and price rules](economy.md) · Use accepted local quotes once. Historical values remain evidence only.
+
 ## Session 7 reference correction
 
 Current Centro prices · Fusion Core 6,000 · Missile 250 · Splattercannon 2,025. The current campaign prices override older reference values. [Magazine sizes by entry](magazines.md). Earlier abstract supply costs are historical. Use counted purchases and a single rounding step at settlement. Ling manages operating funds.
@@ -177,39 +179,13 @@ P172 supersedes the former ten-round expenditure and ten-loaded-round prerequisi
 This adopts the combat interaction only, not the proposed Type80 purchase/profile, attachments, talents or upgrades. Ling’s current 10mm pistols and the crew’s retained pipe pistols lack Auto-fire. The two Superior interpretations in the P161 study are sensitivity cases, not both adopted rules; settle that specific source conflict before acquiring the relevant equipment. Included in release 3.5.0.
 
 
-## P172 — Abstract firearm ammunition and shared-reserve exhaustion
+## Counted inventory
 
-Accepted P171 proposal with the player's P172 correction. Supersedes conflicting ordinary-firearm round tracking and fixed Auto-fire expenditure in older references. This is campaign homebrew, not a claim that all these mechanics are printed EotE rules. Historical ammunition expenditures are not rewritten.
-
-Per-firearm supply states: Stocked, Low, Critical, Empty. Ammo complications cost one Despair at Stocked; two Threat or one Despair at Low; one Threat or one Despair at Critical. Empty cannot fire until supplied. Symbols must actually be spent on ammunition; rolling Despair alone does not automatically deplete ammo or also apply another Despair consequence. The attack already rolled resolves normally.
-
-After a firefight, each firearm actually fired loses one supply step, stopping at Empty. Buying one full magazine's worth of its ammunition restores one step at the applicable ammunition retail price/EDI. Buying supplies requires actual access; no automatic purchase or remote replenishment. Guns merely drawn incur no charge. Both guns declared firing in a dual attack count even if the secondary hit was not activated. Replenishment cost is capacity times unit price for each firearm, not per hit or per attack. Five-round .38 pistols cost five rounds’ worth per restored step (15 caps in Centro); Ling’s 12-round 10mm pistols cost 72 caps per step each. Finding compatible supplies can replenish instead of buying; resolve the amount when acquired.
-
-Ordinary Threat ammo complication: the affected gun runs dry and advances one supply step; reload at its established cost if reserves remain. At Critical, this makes it Empty. At Stocked, a Despair ammo complication ordinarily makes the affected gun Low and forces a reload.
-
-P172 exception: when already Low or Critical, spending a Despair on ammunition exhausts the compatible shared reserve outright. Every gun of that ammunition type declared firing in that attack becomes Empty. This includes both pistols in a dual attack even if the secondary hit was not activated. Other ammunition types are unaffected.
-
-A compatible gun not fired in that attack retains any ammunition already loaded, but becomes Critical with NO spare reserve. It may still fire; its next ammo complication empties it, and it cannot reload from the exhausted reserve. An already-empty gun gains nothing. This loaded-only Critical state is the sole extra flag needed to distinguish ammunition in a gun from shared spares; no exact chamber/round count is introduced. Switching guns or reloading does not restore supply. Do not charge an unfired fallback gun a post-fight step merely because this shared-reserve consequence marked it Critical.
-
-Example: both .38 pipe pistols Low, dual attack, ammunition Despair -> both Empty, no .38 reserve. If only pistol A was fired, A is Empty; loaded pistol B remains usable at Critical, with no .38 reload available. A Threat spend at Low instead advances the affected gun to Critical under the ordinary rule.
-
-Grenades and explicitly limited-use ordnance remain individually counted. Existing reload action/maneuver costs remain; a reload changes ready-to-fire status, not supply grade. Auto-fire/paired-hit difficulty and Advantage rules remain, but individual round expenditure does not. Earlier balance studies assumed tracked ammunition; their economic/reload conclusions are not a validation of this amendment.
-
-Historical migration P175 was superseded by P199: the old sixteen-round credit is not a second usable reserve. The former pipe pistols were restocked for 30 caps on 8 January; this is a historical receipt, not a current equipment record.
-
-## P191 — Narrative reload clarification
-
-Player clarification supersedes the older loose-round full-action pistol reload. Ordinary narrated shooting/reloading is part of abstract combat and creates no extra reload cost or supply loss without a mechanical ammunition complication. A mechanically required pipe-pistol reload takes one maneuver per pistol. End-of-firefight supply accounting remains unchanged. Narrative shot volume grants neither Auto-fire nor automatic cover reduction. No combat roll or expenditure resolved during this correction.
-
+Price actual purchases by unit. P805 confirms single settlement and no flat encounter fee. See [the schedule](economy.md).
 
 ## P192 — Player/author clarification: room 3 opener
 
 Supersedes P190/P191 refusal of an opening attack in this scene. Ling fires through the closed timber door before initiative; Pacheco is anticipating attempted entry and receives no preceding action. Resolve one combined pistol attack, Quick Strike eligible, then initiative. Narrative reload has no extra cost. Door/unseen position imposes two Setback total, not additional invented room cover. This specific adjudication does not establish universal automatic surprise whenever a combatant is defensive or cannot see an attacker. No rolls or resource changes occurred in the clarification exchange.
-
-
-## P199 — Reserve abstraction correction
-
-Supply grade already represents ammunition reserves. Ordinary narrative reloads do not reduce it. Supersedes P175 active sixteen-round prepaid credit and P198 offer to draw from it: retain that count only as migration history, never a second usable reserve or reimbursement. Restock after a firefight costs one magazine-equivalent per used gun to restore its lost supply step. Ling purchased both .38 replenishments for30caps P199,Low toStocked. Separate looted ammunition may still be sold or applied as actual new supply; no per-shot tracking revived.
 
 
 ## Obligation — active threads
@@ -251,7 +227,7 @@ Apply SGR Range Band Tracking: listed weapon ranges are effective ranges, not ha
 
 Session 4 closed at 14 January 2275, 07:30. Ling receives 25 unrestricted XP, left unspent. Danny and Vincent each receive and spend 20 XP: Danny raises Awareness and Vigilance to rank 2; Vincent raises Awareness and Medicine to rank 2, each career rank costing 10. No additional training, time, Destiny refresh or Session 5 opening occurs.
 
-A new gun bought without ammunition starts Empty. Full replenishment requires three supply steps; existing Stocked supply is not transferred across calibres. P327 used replacement-equivalent value of remaining supply when selling Ling’s old ammunition, negotiated with the gun lot. This values an abstract reserve, not additional loaded rounds. His new pair cost 202 caps plus 432 for full 10mm supplies; the old pair and their supply sold for 99.
+
 
 P333 advancement after Session 4: Ling spends all25XP on Grit B2 (second rank,10XP; B1 owned) and career Ranged Light rank3 (15XP). At P333:0available/165spent/165total; strain threshold14; Ranged Light pool3Proficiency. Session4 closure figures above are historical award-time values.
 

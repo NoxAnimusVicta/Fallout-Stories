@@ -1,18 +1,20 @@
 # Fallout armoury — broad catalogue v1.1
 
-**3.12.2** · Current Centro prices · Fusion Core 6,000 · Missile 250 · Splattercannon 2,025. The current campaign prices override older reference values. [Magazine sizes by entry](magazines.md). The supply steps in this older reference are historical. Use actual quantities for purchases.
+**P805** · [Current economy and price rules](economy.md) · Use accepted local quotes once. Historical values remain evidence only.
+
+**3.13.0** · Current Centro prices · Fusion Core 6,000 · Missile 250 · Splattercannon 2,025. The current campaign prices override older reference values. [Magazine sizes by entry](magazines.md). Use actual quantities for purchases.
 
 
 Prepared for Ling's TJ campaign, P336. Started during Session 5 and revised during Session 6. No equipment acquired, stock created, prices retroactively charged or time advanced.
 
-**Existing profiles remain established. New profiles, ammunition estimates and recharge conventions below are proposed campaign specifications.** P526 adopts W026 and the handling corrections documented below. This is a reference catalogue, not today's shop inventory. No unique/legendary weapons are treated as ordinary retail stock.
+The quoted tables use P805 neutral retail. Original notes are historical evidence only.
 
 ## Governing documentation
 
 1. **[Current rules](current-rules.md)**: accepted ammunition, two-weapon/Auto-fire, personal/vehicle scale and SGR precedence. It supersedes old conversion and economy mechanics.
-2. **[Campaign economy](economy.pdf)**, pp1,6–8 and item/source roster: Fallout4 common price baseline; normal retail =3× source value; at least two comparable FO4 anchors for estimates. The existing668-record roster is the foundation, not newly claimed research.
-3. **[EDI](edi.md)** and **[Condition](condition.md)**: current regional/district multipliers, condition, disposition and SGR sales. Do not use the economy PDF's superseded barter, condition or per-shot rules.
-4. **[Handgun prices](handgun-prices.json) and [profiles](handguns.md)**: preserve P326 pistol prices and P320 mechanics. **The custom equipment section** preserves the Desert Eagles separately below.
+2. **[Campaign economy](economy.pdf)**, current schedules and source roster: Fallout4 common price baseline; source ×3 unless a campaign price supersedes it; at least two comparable FO4 anchors for estimates. The existing668-record roster is the foundation, not newly claimed research.
+3. **[EDI](edi.md)** and **[Condition](condition.md)**: current regional/district multipliers, condition, disposition and SGR sales. Do not use the economy PDF's historical pricing examples.
+4. **[Handgun prices](handgun-prices.json) and [profiles](handguns.md)**: use P805 retail with P320 mechanics. **The custom equipment section** preserves the Desert Eagles separately below.
 5. Supplied **EotE Core Rulebook**, printed160–164 (PDF169–173): weapon templates; qualities checked against the preceding gear section. **Standard_Galactica_Ruleset.md**: skill classification, attachments, condition, counted thrown explosives and explicit Multi-Scale. Fallout's accepted counted limited ordnance overrides SGR's narrative missile supply.
 
 ## Reading the catalogue
@@ -25,15 +27,9 @@ New and Good/Used prices assume **Centro EDI5, neutral seller**, weapon only, no
 
 Condition factors: Pristine1.2; New1; Good/Used.75; Fair.5; Poor.30 default; Scrap.125 default. Round only the final total half-up. Fair adds1Setback; Poor upgrades once; Scrap upgrades once plus1Setback and risks permanent jam on Despair. Selling uses the SGR table in [EDI](edi.md), never a guaranteed fraction of these asking prices.
 
-## Ammunition and reloads
+## Purchase units
 
-For ordinary firearms, one fight costs **one supply step per gun fired**, regardless of attacks or number of hits. Replenish one step with one listed magazine-equivalent. Empty→Stocked costs three steps; Low→Stocked one. The table's restock amount is neither ammunition included in the gun price nor a per-attack charge. A carried magazine's capacity is an accounting specification, not a new bullet counter.
-
-Stocked ammunition complications cost Despair; Low2Threat/Despair; Critical1Threat/Despair. Spend symbols deliberately. Apply the accepted shared-calibre exhaustion exception on Despair when already Low/Critical. Ordinary narrative reloads are free; forced ordinary reloads cost one maneuver per gun. Smaller magazines are cheaper under this already-approved abstraction; do not invent per-shot tracking to compensate.
-
-Launchers use **counted projectiles** and Limited Ammo1; their ammunition column is per projectile, not per-fight supply. Grenades are also individually counted: frag I334150caps, plasma I373405caps, pulse I381300caps, Molotov I35960caps atCentro, not extra free Blast ammunition. Their separate attack profiles are outside this firearm catalogue.
-
-P663 • One full I017 costs 6,000 caps. Fractional values are internal accounting only.
+Use actual quantities and the agreed unit price. The Load column covers contents only. No fee per encounter. Archive earlier abstract reserve costs. [Current pricing](economy.md).
 
 ## Combat use and balance
 
@@ -47,22 +43,22 @@ All new numeric profiles are explicit reskins/adjustments. At one net Success ag
 
 ## Sidearms
 
-| Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Restock caps |
+| Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Load caps |
 |---|---|---|---|---|---|---|---|---|
 | W001 Pipe pistol (Denver pattern) | L | 4 / 5 | Short | — | 0 / 1 | 5 / .38 | 60 / 45 | 15 |
 | W002 Pipe revolver | L | 5 / 4 | Short | — | 1 / 2 | 6 / .45 | 75 / 56 | 36 |
-| W003 9mm pistol | L | 5 / 4 | Medium | — | 2 / 1 | 13 / 9mm | 105 / 79 | 39 |
-| W004 10mm pistol | L | 6 / 3 | Medium | — | 3 / 1 | 12 / 10mm | 135 / 101 | 72 |
-| W005 .357 Magnum revolver | L | 6 / 3 | Medium | — | 3 / 1 | 6 / .357 | 120 / 90 | 36 |
-| W006 .44 revolver | L | 7 / 3 | Medium | — | 3 / 2 | 6 / .44 | 297 / 223 | 54 |
-| W007 .45 Auto pistol | L | 6 / 3 | Medium | — | 3 / 1 | 7 / .45 | 180 / 135 | 42 |
-| W008 Hunting revolver | L | 8 / 3 | Medium | Cumbersome 3 | 2 / 2 | 5 / .45-70 | 450 / 338 | 45 |
-| W009 12.7mm pistol | L | 8 / 3 | Medium | Cumbersome 3 | 2 / 2 | 7 / 12.7mm | 420 / 315 | 84 |
-| W010 Type 80 automatic pistol | L | 5 / 3 | Medium | Auto-fire; Inaccurate 1 | 2 / 1.16 | 20 / 7.62x25 | 300 / 225 | 120 |
+| W003 9mm pistol | L | 5 / 4 | Medium | — | 2 / 1 | 13 / 9mm | 210 / 158 | 39 |
+| W004 10mm pistol | L | 6 / 3 | Medium | — | 3 / 1 | 12 / 10mm | 270 / 203 | 72 |
+| W005 .357 Magnum revolver | L | 6 / 3 | Medium | — | 3 / 1 | 6 / .357 | 150 / 113 | 36 |
+| W006 .44 revolver | L | 7 / 3 | Medium | — | 3 / 2 | 6 / .44 | 371 / 278 | 54 |
+| W007 .45 Auto pistol | L | 6 / 3 | Medium | — | 3 / 1 | 7 / .45 | 360 / 270 | 42 |
+| W008 Hunting revolver | L | 8 / 3 | Medium | Cumbersome 3 | 2 / 2 | 5 / .45-70 | 563 / 422 | 45 |
+| W009 12.7mm pistol | L | 8 / 3 | Medium | Cumbersome 3 | 2 / 2 | 7 / 12.7mm | 840 / 630 | 84 |
+| W010 Type 80 automatic pistol | L | 5 / 3 | Medium | Auto-fire; Inaccurate 1 | 2 / 1.16 | 20 / 7.62x25 | 600 / 450 | 120 |
 
 ## SMGs
 
-| Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Restock caps |
+| Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Load caps |
 |---|---|---|---|---|---|---|---|---|
 | W011 Improvised .38 SMG | H | 5 / 4 | Short | Auto-fire; Inaccurate 1 | 2 / 3 | 24 / .38 | 135 / 101 | 72 |
 | W012 9mm SMG | H | 5 / 3 | Medium | Auto-fire | 3 / 3 | 30 / 9mm | 240 / 180 | 90 |
@@ -71,35 +67,34 @@ All new numeric profiles are explicit reskins/adjustments. At one net Success ag
 
 ## Rifles
 
-| Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Restock caps |
+| Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Load caps |
 |---|---|---|---|---|---|---|---|---|
 | W015 Pipe rifle | H | 7 / 5 | Medium | Cumbersome 2 | 1 / 5 | 12 / .38 | 90 / 68 | 36 |
-| W016 Varmint rifle | H | 7 / 4 | Long | — | 3 / 3 | 5 / 5.56 | 135 / 101 | 30 |
-| W017 Hunting rifle | H | 8 / 3 | Long | — | 3 / 4 | 5 / .308 | 165 / 124 | 45 |
-| W018 Service rifle | H | 9 / 3 | Long | — | 4 / 4 | 20 / 5.56 | 300 / 225 | 120 |
-| W019 Combat rifle (.45 semiauto) | H | 9 / 3 | Long | — | 4 / 4 | 20 / .45 | 351 / 263 | 120 |
-| W020 Assault carbine (5mm) | H | 8 / 3 | Medium | Auto-fire | 3 / 3 | 24 / 5mm | 450 / 338 | 72 |
-| W021 Assault rifle (5.56 automatic) | H | 9 / 3 | Long | Auto-fire; Cumbersome 3 | 4 / 6 | 30 / 5.56 | 600 / 450 | 180 |
-| W022 Handmade rifle (semiauto) | H | 9 / 3 | Long | — | 4 / 4 | 10 / 7.62 rifle | 408 / 306 | 60 |
-| W023 Lever-action rifle | H | 9 / 3 | Long | — | 3 / 4 | 5 / .45-70 | 603 / 452 | 45 |
+| W016 Varmint rifle | H | 7 / 4 | Long | — | 3 / 3 | 5 / 5.56 | 236 / 177 | 30 |
+| W017 Hunting rifle | H | 8 / 3 | Long | — | 3 / 4 | 5 / .308 | 289 / 217 | 45 |
+| W018 Service rifle | H | 9 / 3 | Long | — | 4 / 4 | 20 / 5.56 | 525 / 394 | 120 |
+| W019 Combat rifle (.45 semiauto) | H | 9 / 3 | Long | — | 4 / 4 | 20 / .45 | 614 / 461 | 120 |
+| W020 Assault carbine (5mm) | H | 8 / 3 | Medium | Auto-fire | 3 / 3 | 24 / 5mm | 788 / 591 | 72 |
+| W022 Handmade rifle (semiauto) | H | 9 / 3 | Long | — | 4 / 4 | 10 / 7.62 rifle | 714 / 536 | 60 |
+| W023 Lever-action rifle | H | 9 / 3 | Long | — | 3 / 4 | 5 / .45-70 | 1055 / 791 | 45 |
 | W024 Marksman carbine | H | 9 / 3 | Long | Accurate 1 | 3 / 4 | 20 / 5.56 | 570 / 428 | 120 |
 | W025 Sniper rifle (.308) | H | 10 / 3 | Extreme | Cumbersome 2; Prepare 1 | 3 / 5 | 5 / .308 | 660 / 495 | 45 |
 | W026 Anti-materiel rifle | H | 12 / 2 | Extreme | Cumbersome 3; Breach 1; Prepare 1 | 3 / 8 | 8 / .50 rifle | 1050 / 788 | 96 |
 
 ## Shotguns
 
-| Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Restock caps |
+| Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Load caps |
 |---|---|---|---|---|---|---|---|---|
-| W027 Single-barrel shotgun | H | 7 / 3 | Short | Blast 3 | 1 / 3 | 1 / 12 gauge | 75 / 56 | 9 |
-| W028 Double-barrel caravan shotgun | H | 8 / 3 | Short | Blast 4 | 2 / 4 | 2 / 12 gauge | 117 / 88 | 18 |
-| W029 Lever-action shotgun | H | 8 / 3 | Short | Blast 4 | 2 / 4 | 5 / 20 gauge | 210 / 158 | 30 |
-| W030 Hunting shotgun | H | 8 / 3 | Short | Blast 4 | 3 / 4 | 5 / 12 gauge | 255 / 191 | 45 |
-| W031 Combat shotgun | H | 8 / 3 | Short | Blast 4 | 3 / 4 | 8 / 12 gauge | 270 / 203 | 72 |
-| W032 Riot shotgun | H | 8 / 3 | Short | Blast 4 | 3 / 5 | 12 / 12 gauge | 450 / 338 | 108 |
+| W027 Single-barrel shotgun | H | 7 / 3 | Short | Blast 3 | 1 / 3 | 1 / 12 gauge | 131 / 98 | 9 |
+| W028 Double-barrel caravan shotgun | H | 8 / 3 | Short | Blast 4 | 2 / 4 | 2 / 12 gauge | 205 / 154 | 18 |
+| W029 Lever-action shotgun | H | 8 / 3 | Short | Blast 4 | 2 / 4 | 5 / 20 gauge | 368 / 276 | 30 |
+| W030 Hunting shotgun | H | 8 / 3 | Short | Blast 4 | 3 / 4 | 5 / 12 gauge | 446 / 335 | 45 |
+| W031 Combat shotgun | H | 8 / 3 | Short | Blast 4 | 3 / 4 | 8 / 12 gauge | 473 / 355 | 72 |
+| W032 Riot shotgun | H | 8 / 3 | Short | Blast 4 | 3 / 5 | 12 / 12 gauge | 788 / 591 | 108 |
 
 ## Support
 
-| Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Restock caps |
+| Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Load caps |
 |---|---|---|---|---|---|---|---|---|
 | W033 Light machine gun (5.56) | H | 11 / 3 | Long | Auto-fire; Cumbersome 3; Pierce 1 | 4 / 7 | 90 / 5.56 | 900 / 675 | 540 |
 | W034 Minigun | G | 15 / 2 | Long | Auto-fire; Cumbersome 4; Pierce 2; Vicious 1 | 4 / 9 | 500 / 5mm | 1146 / 860 | 1500 |
@@ -107,7 +102,7 @@ All new numeric profiles are explicit reskins/adjustments. At one net Success ag
 
 ## Energy
 
-| Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Restock caps |
+| Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Load caps |
 |---|---|---|---|---|---|---|---|---|
 | W036 Laser pistol | L | 6 / 3 | Medium | — | 3 / 1 | 30 / fusion cell | 207 / 155 | 270 |
 | W037 Short laser rifle | H | 9 / 3 | Medium | — | 4 / 3 | 30 / fusion cell | 231 / 173 | 270 |
@@ -119,7 +114,7 @@ All new numeric profiles are explicit reskins/adjustments. At one net Success ag
 
 ## Launchers
 
-| Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Restock caps |
+| Weapon | Skill | D / Crit | Range | Qualities | HP / kg | Capacity / ammo | New / Good caps | Load caps |
 |---|---|---|---|---|---|---|---|---|
 | W043 Grenade rifle (40mm) | H | 8 / 4 | Long | Blast 6; Limited Ammo 1 | 2 / 4 | 1 / 40mm | 540 / 405 | 60 / projectile |
 | W044 Missile launcher | G | 20 / 2 | Extreme | Blast 10; Cumbersome 3; Breach 1; Prepare 1; Limited Ammo 1 | 4 / 7 | 1 / missile | 942 / 707 | 250 / projectile |
@@ -133,7 +128,7 @@ C/S/B refer to the existing roster evidence grades; none establishes regional av
 
 **W002 Pipe revolver — Source-checked selected profile; base 25.** Anchors: FO4 pipe revolver25. Plain FO4 revolver price; additional damage and better crit over crude pipe pistol are adaptation. Mechanical basis: Slugthrower pistol: +1 damage, crit4, HP1. Proposed campaign adaptation.
 
-**W003 9mm pistol — Estimate; base 35.** Anchors: FO4 pipe pistol20; I301. P326 approved estimate between pipe20 and10mm45; preserve existing price. Mechanical basis: Light blaster pistol, no stun. Existing.
+**W003 9mm pistol — Estimate; base 35.** Anchors: FO4 pipe pistol20; I301. P326 approved estimate between pipe20 and10mm45; Historical anchor only. Mechanical basis: Light blaster pistol, no stun. Existing.
 
 **W004 10mm pistol — Roster B; base 45.** Anchors: I301. Selected45 base profile, not equipped50; P320 profile retained. Mechanical basis: Blaster pistol, no stun. Existing.
 
@@ -169,7 +164,6 @@ C/S/B refer to the existing roster evidence grades; none establishes regional av
 
 **W020 Assault carbine (5mm) — Estimate; base 150.** Anchors: I320; I307. Estimate between combat117 and assault182 for compact military automatic. Mechanical basis: Heavy blaster rifle: damage8, Medium, no Cumbersome, HP3. Proposed campaign adaptation.
 
-**W021 Assault rifle (5.56 automatic) — Estimate; base 200.** Anchors: I307; I342. Estimate: FO4 assault182 and handmade136 anchor military rifle price; automatic configuration premium18 above182 is explicit estimate. Mechanical basis: Heavy blaster rifle: damage9. Proposed campaign adaptation.
 
 **W022 Handmade rifle (semiauto) — Roster C; base 136.** Anchors: I342. FO4 handmade136; generic western example is a campaign availability decision, not a Nuka-World plot import. Mechanical basis: Blaster rifle, no stun. Proposed campaign adaptation.
 
@@ -253,8 +247,8 @@ Common/rare ammunition assignments for EDI are in the JSON. Rarity6: plasma,2mm,
 
 ## Preserved custom weapons and unresolved older proposals
 
-- **Desert Eagle .44** is already adopted: L,D7,Crit3,Medium,Cumbersome2,HP2,approx2kg,8rounds .44. Its explicitly adopted old quote remains **2,400 New /1,800 Good**,72caps per supply step. That price is a legacy exception, not a FO4-normalized anchor. Do not use it to price ordinary .44 revolvers or silently change an accepted price. A normalised replacement would need a separate explicit correction.
-- **Desert Eagle .50 AE** uses Ranged Light, Damage 8, Crit 3, Medium range, Cumbersome 3, **Pierce 3** (adopted P535), two hard points and a capacity of seven. New proposed FO4-equivalent value150 gives450New/338Good; anchors ordinary .4499 and assault rifle182, estimate for heavy semiautomatic construction. Proposed .50AE ammunition base4/retail12, anchored .443 and .50 rifle4, gives84caps/step. This ammunition is not .50BMG.
+- **Desert Eagle .44** · P805 retail 756 / 567 Good. Modifications are separate.
+- **Desert Eagle .50 AE** · P805 retail 900 / 675 Good. Modifications are separate.
 - **Hellsing firearms — adopted P529:** Casull D10/Crit2/Medium/Cumbersome4/Breach1/Vicious1, HP2,6rounds,6kg. Breach replaces Pierce. Jackal D12/Crit2/Breach1/Vicious2; remaining Jackal specifications and both commission/ammunition prices are not yet established. Both use signature fictional ammunition and personal-scale damage, without Multi-Scale. Current owner: [Hellsing Firearms.json](Hellsing%20Firearms.json), superseding the old P288 proposal. No acquisition or shop availability is implied.
 - Type80's old675Good price was a proposal based on FO3 values. The225Good FO4-normalized estimate above is a revised proposal, not a retroactive transaction. Its actual base mechanics are the IR-5 comparison; the accepted paired-Auto-fire rule does not itself prove the old Type80 price was adopted.
 - Combat shotgun and Gatling laser were expressly excluded from the668 confirmed-value benchmark because profiles disagreed. They remain **estimates with independent anchors** here, not new confirmed records. New energy entries explicitly select pistol/short-rifle configurations rather than reuse named legendary equipment values.

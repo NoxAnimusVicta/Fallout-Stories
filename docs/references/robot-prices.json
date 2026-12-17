@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "P805",
   "source": "P400",
   "researchDate": "2026-12-05",
   "storyDate": "2275-01-14 15:13",
@@ -15,7 +15,7 @@
   },
   "robots": [
     {
-      "id": "R001",
+      "id": "BOT001",
       "name": "Eyebot — communications",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 1500,
@@ -44,7 +44,7 @@
       }
     },
     {
-      "id": "R002",
+      "id": "BOT002",
       "name": "Eyebot — armed scout",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 2400,
@@ -73,7 +73,7 @@
       }
     },
     {
-      "id": "R003",
+      "id": "BOT003",
       "name": "Bare Protectron automatron",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 1800,
@@ -105,7 +105,7 @@
       }
     },
     {
-      "id": "R004",
+      "id": "BOT004",
       "name": "Protectron — utility",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 2400,
@@ -134,7 +134,7 @@
       }
     },
     {
-      "id": "R005",
+      "id": "BOT005",
       "name": "Protectron — police",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 3000,
@@ -163,7 +163,7 @@
       }
     },
     {
-      "id": "R006",
+      "id": "BOT006",
       "name": "Protectron — construction",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 3000,
@@ -192,7 +192,7 @@
       }
     },
     {
-      "id": "R007",
+      "id": "BOT007",
       "name": "Protectron — fire brigade",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 3000,
@@ -221,7 +221,7 @@
       }
     },
     {
-      "id": "R008",
+      "id": "BOT008",
       "name": "Protectron — medical responder",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 3600,
@@ -250,7 +250,7 @@
       }
     },
     {
-      "id": "R009",
+      "id": "BOT009",
       "name": "Protectron — brewing service",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 4200,
@@ -279,7 +279,7 @@
       }
     },
     {
-      "id": "R010",
+      "id": "BOT010",
       "name": "Mister Handy — domestic",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 3600,
@@ -308,7 +308,7 @@
       }
     },
     {
-      "id": "R011",
+      "id": "BOT011",
       "name": "Miss Nanny — childcare/service",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 4200,
@@ -337,7 +337,7 @@
       }
     },
     {
-      "id": "R012",
+      "id": "BOT012",
       "name": "Miss Nanny — medical conversion",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 6000,
@@ -366,7 +366,7 @@
       }
     },
     {
-      "id": "R013",
+      "id": "BOT013",
       "name": "Mister Gutsy — plasma/flame configuration",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 6000,
@@ -395,7 +395,7 @@
       }
     },
     {
-      "id": "R014",
+      "id": "BOT014",
       "name": "Robobrain — standard",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 9000,
@@ -424,7 +424,7 @@
       }
     },
     {
-      "id": "R015",
+      "id": "BOT015",
       "name": "Assaultron — standard",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 12000,
@@ -453,7 +453,7 @@
       }
     },
     {
-      "id": "R016",
+      "id": "BOT016",
       "name": "Assaultron — stealth/Dominator configuration",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 18000,
@@ -482,7 +482,7 @@
       }
     },
     {
-      "id": "R017",
+      "id": "BOT017",
       "name": "Sentry bot — standard",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 24000,
@@ -511,7 +511,7 @@
       }
     },
     {
-      "id": "R018",
+      "id": "BOT018",
       "name": "Sentry bot — heavy assault configuration",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 30000,
@@ -540,7 +540,7 @@
       }
     },
     {
-      "id": "R019",
+      "id": "BOT019",
       "name": "Securitron — Mk I",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 18000,
@@ -569,7 +569,7 @@
       }
     },
     {
-      "id": "R020",
+      "id": "BOT020",
       "name": "Securitron — Mk II equivalent",
       "status": "Estimate — adopted P400 campaign reference, not verified whole-robot game price",
       "newRetailEDI5": 27000,
@@ -854,5 +854,6 @@
   "playerApproval": {
     "exchange": "P401",
     "status": "Explicitly approved; no purchase"
-  }
+  },
+  "idRule": "BOT001–BOT020. Resolve archived R001–R020 only inside an explicitly historical robot record. No shared aliases."
 }

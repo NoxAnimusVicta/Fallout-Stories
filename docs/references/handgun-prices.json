@@ -1,15 +1,15 @@
 {
-  "sourceExchange": "P326",
-  "status": "Active: existing Fallout4-baseline economic documentation applied",
+  "sourceExchange": "P805",
+  "status": "Active P805 retail. P326 source values are provenance.",
   "document": "economy.pdf",
-  "method": "FO4 value or explicitly estimated FO4-equivalent base x3 retail x applicable EDI x SGR condition x disposition. Round final amount half up. Centro1,Good/Used.75,Neutral1.",
+  "method": "P805 • 444 models, 337 individual valuations and 99 configuration aliases. The 68 ordinary manufactured prices use the approved factors on P799 New. New rounds half up once, then condition uses this adopted integer price. The magazine column shows empty stock. Load covers contents only.",
   "scope": "Four current unmodified handguns. No new global exchange rate, no EotE-price-derived economy. Estimates remain separate from confirmed668-item roster.",
   "items": {
     "9mm pistol": {
       "baseEquivalent": 35,
-      "newRetail": 105,
-      "goodUsedCentro": 79,
-      "status": "Estimate",
+      "newRetail": 210,
+      "goodUsedCentro": 158,
+      "status": "P805",
       "anchors": [
         {
           "item": "Fallout4 pipe pistol",
@@ -20,26 +20,26 @@
           "value": 45
         }
       ],
-      "rationale": "Ordinary factory-made civilian semiautomatic; positioned above improvised pipe construction and below the base10mm service pistol.35 is GM estimate within20-45 bracket, not a conversion of NewVegas100, not proven production cost or supply shortage."
+      "rationale": "P326 is the source estimate. P805 factor on prior retail is 2."
     },
     "10mm pistol": {
       "baseEquivalent": 45,
-      "newRetail": 135,
-      "goodUsedCentro": 101,
-      "status": "Selected Fallout4 base profile",
+      "newRetail": 270,
+      "goodUsedCentro": 203,
+      "status": "P805",
       "anchors": [
         {
           "item": "Catalogue I301",
           "value": 45
         }
       ],
-      "rationale": "Restore the documented unmodified base profile; do not use equipped50 or NewVegas750."
+      "rationale": "P326 is the source estimate. P805 factor on prior retail is 2."
     },
     ".357 Magnum revolver": {
       "baseEquivalent": 40,
-      "newRetail": 120,
-      "goodUsedCentro": 90,
-      "status": "Estimate",
+      "newRetail": 150,
+      "goodUsedCentro": 113,
+      "status": "P805",
       "anchors": [
         {
           "item": "Fallout4 pipe revolver pistol",
@@ -50,20 +50,20 @@
           "value": 99
         }
       ],
-      "rationale": "Ordinary unmodified civilian single-action six-shooter; above improvised revolver construction, toward lower end of25-99 bracket rather than premium heavy .44.40 is GM estimate, not a measured manufacturing cost or a claim simpler weapons must always cost less. Base10mm45 provides an additional ordinary-sidearm cross-check."
+      "rationale": "P326 is the source estimate. P805 factor on prior retail is 5/4."
     },
     ".44 revolver": {
       "baseEquivalent": 99,
-      "newRetail": 297,
-      "goodUsedCentro": 223,
-      "status": "Source-checked Fallout4 plain .44 profile",
+      "newRetail": 371,
+      "goodUsedCentro": 278,
+      "status": "P805",
       "anchors": [
         {
           "item": "Fallout4 .44 pistol",
           "value": 99
         }
       ],
-      "rationale": "Retain verified plain .44 profile; no unique weapon or attachment premium."
+      "rationale": "P326 is the source estimate. P805 factor on prior retail is 5/4."
     }
   },
   "sources": [
@@ -71,5 +71,5 @@
     "https://fallout-archive.fandom.com/wiki/Pipe_pistol",
     "https://fallout-archive.fandom.com/wiki/Pipe_revolver_pistol"
   ],
-  "precedence": "P326 supersedes P317 mixed-game quotes and P322/P324 methods. Original PDF value baseline stays authoritative; laterSGR barter/condition/ammo rules continue superseding older PDF mechanics. No historical transaction, resources or combat changed."
+  "precedence": "P805 retail, then local market and condition once."
 }

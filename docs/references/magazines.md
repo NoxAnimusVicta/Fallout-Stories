@@ -26,9 +26,6 @@ Each row describes a campaign inventory item. Price covers the empty magazine on
 | 9mm SMG | W012 | 9mm SMG magazine | 30 | 25 |
 | A Light Shining in Darkness | R289 | A Light Shining in Darkness magazine | 6 | 12 |
 | AK-112 | W022 | AK-112 magazine (10) | 10 | 20 |
-| AK-112 (automatic) | R853 | AK-112 magazine (20) | 20 | 25 |
-| AK-112 (Exp. Mag.) | R522 | AK-112 magazine (100) | 100 | 75 |
-| AK-112 (sniper) | R854 | AK-112 magazine (20) | 20 | 25 |
 | AK47 | R016 | AK47 magazine | 24 | 23 |
 | All-American | R294 | All-American magazine | 24 | 27 |
 | Anchorage Ace | R827 | Compact 10mm SMG magazine | 30 | 25 |
@@ -36,7 +33,6 @@ Each row describes a campaign inventory item. Price covers the empty magazine on
 | Anti-Scorched 10mm Submachine Gun | R297 | Anti-Scorched 10mm SMG magazine | 30 | 25 |
 | Anti-Scorched Training Pistol | R298 | Anti-Scorched Training Pistol magazine | 12 | 12 |
 | Assault carbine (5mm) | W020 | Assault carbine (5mm) magazine | 24 | 23 |
-| Assault Rifle (automatic) | W021 | Assault Rifle (automatic) magazine | 30 | 23 |
 | Assault Rifle (base) | I307 | Assault Rifle (base) magazine | 20 | 23 |
 | Automatic Rifle | R022 | Automatic Rifle magazine | 20 | 23 |
 | Battle Rifle | R027 | Battle Rifle magazine | 8 | 18 |
@@ -52,27 +48,21 @@ Each row describes a campaign inventory item. Price covers the empty magazine on
 | Christine's COS Silencer Rifle | R314 | Christine's COS Silencer Rifle magazine | 5 | 22 |
 | Col. Autumn's 10mm Pistol | R318 | 10mm pistol magazine | 12 | 12 |
 | Colt 45 | R069 | Colt 45 magazine | 12 | 12 |
-| Combat Automatic Rifle | R868 | Combat rifle magazine | 20 | 20 |
 | Combat rifle (.45 semiauto) | W019 | Combat rifle magazine | 20 | 20 |
 | Combat shotgun | W031 | Combat shotgun magazine | 8 | 20 |
-| Combat Sniper Rifle | R807 | Combat rifle magazine | 20 | 20 |
 | Crowd Control | R324 | Combat shotgun magazine | 8 | 20 |
 | Crusader | R080 | Crusader magazine | 12 | 12 |
 | Crybaby | R845 | Crybaby magazine | 40 | 45 |
 | December's Child | I325 | December's Child magazine | 20 | 23 |
 | Deep Breath | R846 | Deep Breath magazine | 15 | 30 |
 | Deliverer | I327 | Deliverer magazine | 8 | 12 |
-| Desert Eagle (Exp. Mag.) | R530 | Desert Eagle .44 extended magazine | 20 | 35 |
 | Desert Eagle .44 | DE44 | Desert Eagle .44 magazine | 8 | 20 |
 | Desert Eagle .50 AE | DE50 | Desert Eagle .50 AE magazine | 7 | 25 |
-| Disciple SMG | R774 | AK-112 magazine (20) | 20 | 25 |
 | Doctor's Orders | R330 | Doctor's Orders magazine | 5 | 18 |
 | Dom Pedro | R331 | Dom Pedro magazine | 4 | 18 |
 | Elder's Mark | R833 | Elder's Mark magazine | 50 | 35 |
 | Flatliner | R826 | Flatliner magazine | 15 | 30 |
 | FN FAL | R107 | FN FAL magazine | 20 | 23 |
-| FN FAL (Night Sight) | R534 | FN FAL (Night Sight) magazine | 20 | 23 |
-| FN FAL HPFA | R535 | FN FAL HPFA magazine | 20 | 23 |
 | FN P90c | R108 | FN P90c magazine | 50 | 35 |
 | Follows-Chalk's .45 Auto Pistol | R352 | .45 Auto pistol magazine | 7 | 15 |
 | Gauss Pistol | R115 | Gauss Pistol magazine | 18 | 35 |
@@ -112,26 +102,17 @@ Each row describes a campaign inventory item. Price covers the empty magazine on
 | Needler Pistol | R174 | Needler Pistol magazine | 10 | 12 |
 | Ol' Painless | R408 | Ol' Painless magazine | 5 | 18 |
 | Old Guard's 10mm SMG | R410 | Compact 10mm SMG magazine | 30 | 25 |
-| Operator Sniper Rifle | R775 | AK-112 magazine (20) | 20 | 25 |
 | Overseer's Guardian | R750 | Combat rifle magazine | 20 | 20 |
 | P220 Sig Sauer | R177 | P220 Sig Sauer magazine | 9 | 12 |
 | Paciencia | R411 | Paciencia magazine | 3 | 18 |
-| Pack Assault Rifle | R776 | AK-112 magazine (20) | 20 | 25 |
 | Pancor Jackhammer | R178 | Pancor Jackhammer magazine | 10 | 20 |
 | Pepper Shaker | R179 | Pepper Shaker magazine | 50 | 45 |
 | Perfect Storm | R767 | Compact 10mm SMG magazine | 30 | 25 |
-| Pipe Automatic Pistol | R874 | Standard Pipe magazine | 12 | 10 |
-| Pipe Automatic Rifle | R875 | Standard Pipe magazine | 12 | 10 |
 | Pipe Bolt-Action | R182 | Standard Pipe magazine | 12 | 10 |
-| Pipe Bolt-Action Pistol | R861 | Standard Pipe magazine | 12 | 10 |
-| Pipe Bolt-Action Sniper Rifle | R862 | Standard Pipe magazine | 12 | 10 |
 | Pipe rifle | W015 | Standard Pipe magazine | 12 | 10 |
-| Pipe Sniper Rifle | R876 | Standard Pipe magazine | 12 | 10 |
 | PPK12 Gauss Pistol | R193 | PPK12 Gauss Pistol magazine | 12 | 30 |
 | Radical Conversion | R717 | Radium rifle magazine | 20 | 30 |
-| Radium Automatic Rifle | R851 | Radium rifle magazine | 20 | 30 |
 | Radium Rifle | I383 | Radium rifle magazine | 20 | 30 |
-| Radium Sniper Rifle | R852 | Radium rifle magazine | 20 | 30 |
 | Railway Rifle | I384 | Railway Rifle magazine | 8 | 20 |
 | Ratslayer | R421 | Ratslayer magazine | 8 | 22 |
 | Reba | R760 | Reba magazine | 5 | 18 |
@@ -141,7 +122,6 @@ Each row describes a campaign inventory item. Price covers the empty magazine on
 | Resolute Veteran | R427 | Resolute Veteran magazine | 250 | 75 |
 | Riot shotgun | W032 | Riot shotgun magazine | 12 | 20 |
 | Ruger AC556F | R208 | Ruger AC556F magazine | 20 | 25 |
-| Scoped Hunting Rifle | R567 | Scoped Hunting Rifle magazine | 10 | 22 |
 | Scorpio | R216 | Scorpio magazine | 32 | 35 |
 | Service rifle | W018 | NCR service rifle magazine | 20 | 15 |
 | Shattered Grounds | R837 | AK-112 magazine (10) | 10 | 20 |
